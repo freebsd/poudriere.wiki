@@ -6,10 +6,10 @@ These should be fixed in **trunk** and then merged back to **3.0.x** after enoug
 
   *  Possibly a ZFS ports tree issue where the tree is checked out before filesystem created - might have been operator error.
   *  Document hooks
-  *  Validate 'jail -c -v amd64' is a number!
+  *  Validate `jail -c -v amd64` is a number!
   *  jail has major issues with error handling/cleanup:
   *  jail -c does not cleanup jail on failure
-  *  failure in jail -u freebsd-update can leave '91amd64' running with no way to stop it
+  *  failure in jail -u freebsd-update can leave `91amd64` running with no way to stop it
   *  pkg bootstrap skipping sanity is no good, skips all version checks. Need to have a bootstrap mode so it reruns.
   *  This is wrong, should skip shell-meta as npm was skipped, not because node failed:
 
