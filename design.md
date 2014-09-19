@@ -11,12 +11,12 @@ The code is written 100% in shell script and has very few dependencies out of ba
 
 List of dependencies that should be installed on the box running poudriere:
 
- | Port | Optional | Description |
- |------|----------|-------------|
- | devel/subversion | yes | Used to be able to get the sources and ports from the FreeBSD svn |
- | devel/git | yes | Used to be able to get the ports from the FreeBSD github mirror |
- | ports-mgmt/portlint | yes | Used for testport or bulk -t to run portlint prior to building the packages |
- | ports-mgmt/pkg | yes | Used for sanity checking a pkgng repository (incremental building) |
+| Port | Optional | Description |
+|------|----------|-------------|
+| devel/subversion | yes | Used to be able to get the sources and ports from the FreeBSD svn |
+| devel/git | yes | Used to be able to get the ports from the FreeBSD github mirror |
+| ports-mgmt/portlint | yes | Used for testport or bulk -t to run portlint prior to building the packages |
+| ports-mgmt/pkg | yes | Used for sanity checking a pkgng repository (incremental building) |
 
 Poudriere is composed of jails and ports tree, it associates them to build packages.
 
@@ -30,13 +30,13 @@ Configuration of a jail is stored in /usr/local/etc/poudriere.d/jails/name/\*
 
 With the following files in the directory
 
- | File | Description |
- |------|-------------|
- | arch | Architecture of the jail |
- | fs | zfs dataset path if zfs is in use |
- | method | the method used to get the "sources" |
- | mnt | the path to the root of the jail on the host filesystem |
- | version | the version of the jail |
+| File | Description |
+|------|-------------|
+| arch | Architecture of the jail |
+| fs | zfs dataset path if zfs is in use |
+| method | the method used to get the "sources" |
+| mnt | the path to the root of the jail on the host filesystem |
+| version | the version of the jail |
 
 ### Creating a jail
 
