@@ -1,17 +1,8 @@
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
-<head>
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-<meta name="resource-type" content="document">
-<title>
-POUDRIERE(8)</title>
-</head>
-<body>
 <div class="mandoc">
 <table summary="Document Header" class="head" width="100%">
-<col width="30%">
-<col width="30%">
-<col width="30%">
+<col width="30%"/>
+<col width="30%"/>
+<col width="30%"/>
 <tbody>
 <tr>
 <td class="head-ltitle">
@@ -27,8 +18,8 @@ POUDRIERE(8)</td>
 <h1 id="x4e414d45">NAME</h1> <b class="name">poudriere</b> &#8212; <span class="desc">bulk package builder and port tester</span></div>
 <div class="section">
 <h1 id="x53594e4f50534953">SYNOPSIS</h1><table class="synopsis">
-<col style="width: 9.00ex;">
-<col>
+<col style="width: 9.00ex;"/>
+<col/>
 <tbody>
 <tr>
 <td>
@@ -113,8 +104,8 @@ cat/port cat/port2 ...</dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
 A list of ports can be specified directly.</dd>
 </dl>
-<p>
-See <i class="link-sec"><a class="link-sec" href="#x435553544f4d49534154494f4e">CUSTOMISATION</a></i> to know how to build binary packages with options that differs from defaults.<p>
+<p/>
+See <i class="link-sec"><a class="link-sec" href="#x435553544f4d49534154494f4e">CUSTOMISATION</a></i> to know how to build binary packages with options that differs from defaults.<p/>
 Here are the options associated with the <b class="flag">bulk</b> command.<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">&#45;B</b> <i class="arg">name</i></dt>
@@ -245,8 +236,8 @@ Rename a jail to <i class="arg">name</i>.</dd>
 <dd class="list-tag" style="margin-left: 11.00ex;">
 Update a jail.</dd>
 </dl>
-<p>
-Except for <b class="flag">&#45;l</b>, all of the subcommands require the <b class="flag">&#45;j</b> option (see below).<p>
+<p/>
+Except for <b class="flag">&#45;l</b>, all of the subcommands require the <b class="flag">&#45;j</b> option (see below).<p/>
 Here are the options associated with the <b class="flag">jail</b> command.<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">&#45;J</b> <i class="arg">number</i></dt>
@@ -271,7 +262,7 @@ Specifies which <i class="arg">architecture</i> of FreeBSD to use in the jail. (
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">&#45;m</b> <i class="arg">method</i></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
-Specifies which <i class="arg">method</i> to use to create the jail. (default: <span class="symb">ftp</span>)<p>
+Specifies which <i class="arg">method</i> to use to create the jail. (default: <span class="symb">ftp</span>)<p/>
 Pre-built distribution options:<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
 <dt class="list-tag" style="margin-top: 1.00em;">
 <span class="symb">allbsd</span></dt>
@@ -288,12 +279,12 @@ Fetch from <a class="link-ext" href="ftp-archive.freebsd.org.">ftp-archive.freeb
 <dt class="list-tag" style="margin-top: 1.00em;">
 <span class="symb">null</span></dt>
 <dd class="list-tag" style="margin-left: 17.00ex;">
-This option can be used to import an existing directory that already contains an installed system. The path must be specified with <b class="flag">&#45;M</b> <i class="arg">path</i>. It is expected that this directory be installed to with the following:<p>
+This option can be used to import an existing directory that already contains an installed system. The path must be specified with <b class="flag">&#45;M</b> <i class="arg">path</i>. It is expected that this directory be installed to with the following:<p/>
 <pre style="margin-left: 5.00ex;" class="lit display">
 /usr/src# make installworld DESTDIR=PATH DB_FROM_SRC=1 
 /usr/src# make distrib-dirs DESTDIR=PATH DB_FROM_SRC=1 
 /usr/src# make distribution DESTDIR=PATH DB_FROM_SRC=1</pre>
-<p>
+<p/>
 The path will be null-mounted during builds. It will not be copied at the time of running <b class="name">jail</b>. Deleting the jail will attempt to revert any files changed by poudriere.</dd>
 <dt class="list-tag" style="margin-top: 1.00em;">
 <span class="symb">src=PATH</span></dt>
@@ -312,7 +303,7 @@ Fetch from given <span class="symb">PATH</span>. Any URL supported by <a class="
 </blockquote>
 </dd>
 </dl>
-<p>
+<p/>
 Build from source options:<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
 <dt class="list-tag" style="margin-top: 1.00em;">
 <span class="symb">csup</span></dt>
@@ -365,8 +356,8 @@ Updates a ports tree.</dd>
 <dd class="list-tag" style="margin-left: 11.00ex;">
 List all available ports trees.</dd>
 </dl>
-<p>
-Except for <b class="flag">&#45;l</b>, all of the subcommands require the <b class="flag">&#45;p</b> switch (see below).<p>
+<p/>
+Except for <b class="flag">&#45;l</b>, all of the subcommands require the <b class="flag">&#45;p</b> switch (see below).<p/>
 Here are the options associated with the <b class="flag">ports</b> command.<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">&#45;q</b></dt>
@@ -407,14 +398,14 @@ When used with <b class="flag">&#45;d</b>, only unregister the ports tree with o
 </dl>
 </div>
 <div class="subsection">
-<h2 id="x74657374706f7274">testport</h2> The specified port will be tested for build and packaging problems. All missing dependencies will first be built in parallel. <span class="env">TRYBROKEN=yes</span> is automatically defined in the environment to test ports marked as <span class="env">BROKEN</span>.<p>
+<h2 id="x74657374706f7274">testport</h2> The specified port will be tested for build and packaging problems. All missing dependencies will first be built in parallel. <span class="env">TRYBROKEN=yes</span> is automatically defined in the environment to test ports marked as <span class="env">BROKEN</span>.<p/>
 There is only 1 subcommand for the testport command.<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">&#45;o</b> <i class="arg">origin</i></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
 Specifies an origin in the ports tree</dd>
 </dl>
-<p>
+<p/>
 Here are the options associated with the <b class="flag">testport</b> command.<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">&#45;c</b></dt>
@@ -503,7 +494,7 @@ This will show more information during the build. Specify twice to enable debug 
 </dl>
 </div>
 <div class="subsection">
-<h2 id="x706b67636c65616e">pkgclean</h2> This command is used to delete all packages not specified to build.<p>
+<h2 id="x706b67636c65616e">pkgclean</h2> This command is used to delete all packages not specified to build.<p/>
 These subcommands are mutually exclusive.<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">&#45;a</b></dt>
@@ -518,7 +509,7 @@ cat/port cat/port2 ...</dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
 A list of ports can be specified directly.</dd>
 </dl>
-<p>
+<p/>
 Here are the options associated with the <b class="flag">pkgclean</b> command. This command accepts the following options:<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">&#45;j</b> <i class="arg">name</i></dt>
@@ -569,7 +560,7 @@ cat/port cat/port2 ...</dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
 A list of ports can be specified directly.</dd>
 </dl>
-<p>
+<p/>
 This command accepts the following options:<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">&#45;c</b></dt>
@@ -604,13 +595,13 @@ Show port options instead of configuring them</dd>
 <dd class="list-tag" style="margin-left: 11.00ex;">
 This specifies which SET to use for the build. See <i class="link-sec"><a class="link-sec" href="#x435553544f4d49534154494f4e">CUSTOMISATION</a></i> for examples of how this is used.</dd>
 </dl>
-<p>
+<p/>
 The <b class="flag">options</b> subcommand can also take the list of ports to configure through command line arguments instead of the using a file list.</div>
 <div class="subsection">
-<h2 id="x7175657565">queue</h2> This command takes a <b class="name">poudriere</b> command in argument.<p>
+<h2 id="x7175657565">queue</h2> This command takes a <b class="name">poudriere</b> command in argument.<p/>
 There are no options associated with the <b class="flag">queue</b> command.</div>
 <div class="subsection">
-<h2 id="x737461747573">status</h2> <b class="name">status</b> sorts by SETNAME, PORTSTREE, JAILNAME and then BUILDNAME.<p>
+<h2 id="x737461747573">status</h2> <b class="name">status</b> sorts by SETNAME, PORTSTREE, JAILNAME and then BUILDNAME.<p/>
 This command accepts the following options:<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">&#45;a</b></dt>
@@ -687,31 +678,31 @@ This directory contains various configuration files for the different jails.</dd
 <h1 id="x4558495420535441545553">EXIT STATUS</h1> The <b class="utility">poudriere</b> utility exits 0 on success, and &gt;0 if an error occurs.</div>
 <div class="section">
 <h1 id="x4558414d504c4553">EXAMPLES</h1><div class="subsection">
-<h2 id="x62756c6b206275696c64206f662062696e617279207061636b61676573">bulk build of binary packages</h2> This first example provides a guide on how to use <b class="name">poudriere</b> for bulk build packages.<p>
-&#91;Prepare infrastructure&#93;<p>
-First you have to create a jail, which will hold all the building infrastructure needs.<p>
+<h2 id="x62756c6b206275696c64206f662062696e617279207061636b61676573">bulk build of binary packages</h2> This first example provides a guide on how to use <b class="name">poudriere</b> for bulk build packages.<p/>
+&#91;Prepare infrastructure&#93;<p/>
+First you have to create a jail, which will hold all the building infrastructure needs.<p/>
 <blockquote style="margin-top: 0.00em;margin-bottom: 0.00em;">
 <div class="display">
 <code class="lit">poudriere jail -c -v 8.2-RELEASE -a amd64 -j 82amd64</code></div>
 </blockquote>
-<p>
-A jail will take approximately 3GB of space.<p>
-Of course you can use another version of FreeBSD, regarless on what version you are running. amd64 users can choose i386 arch like in this example:<p>
+<p/>
+A jail will take approximately 3GB of space.<p/>
+Of course you can use another version of FreeBSD, regarless on what version you are running. amd64 users can choose i386 arch like in this example:<p/>
 <blockquote style="margin-top: 0.00em;margin-bottom: 0.00em;">
 <div class="display">
 <code class="lit">poudriere jail -c -v 8.1-RELEASE -a i386 -j 81i386</code></div>
 </blockquote>
-<p>
-This command will fetch and install a minimal jail, small (~400MB) so you can create a lot of them. It will install the jail under the pool you have chosen, at poudriere/jailname.<p>
-You also need to have at least one ports tree to build packages from it, so let us take the default configuration by creating a ports tree.<p>
+<p/>
+This command will fetch and install a minimal jail, small (~400MB) so you can create a lot of them. It will install the jail under the pool you have chosen, at poudriere/jailname.<p/>
+You also need to have at least one ports tree to build packages from it, so let us take the default configuration by creating a ports tree.<p/>
 <blockquote style="margin-top: 0.00em;margin-bottom: 0.00em;">
 <div class="display">
 <code class="lit">poudriere ports -c</code></div>
 </blockquote>
-<p>
-A ports tree will take approximately 4GB of space.<p>
-&#91;Specify a list of ports you want to build&#93;<p>
-Create a flat text file in which you put the ports you want to see built by poudriere.<p>
+<p/>
+A ports tree will take approximately 4GB of space.<p/>
+&#91;Specify a list of ports you want to build&#93;<p/>
+Create a flat text file in which you put the ports you want to see built by poudriere.<p/>
 <blockquote style="margin-top: 0.00em;margin-bottom: 0.00em;">
 <div class="display">
 <code class="lit">echo 'sysutils/screen' &gt; ~/pkglist</code></div>
@@ -720,42 +711,42 @@ Create a flat text file in which you put the ports you want to see built by poud
 <div class="display">
 <code class="lit">echo 'editors/vim' &gt;&gt; ~/pkglist</code></div>
 </blockquote>
-<p>
-Any line starting with the hash sign will be treated as a comment.<p>
-&#91;Launch the bulk build&#93;<p>
+<p/>
+Any line starting with the hash sign will be treated as a comment.<p/>
+&#91;Launch the bulk build&#93;<p/>
 Now you can launch the bulk build. You can specify to build for only one arch/version ; by default it will make the bulk build on all the jails created by poudriere.<blockquote style="margin-top: 0.00em;margin-bottom: 0.00em;">
 <div class="display">
 <code class="lit">poudriere bulk -f ~/pkglist -j 81i386</code></div>
 </blockquote>
-<p>
-&#91;Find your packages&#93;<p>
-Once the bulk build is over, you can meet your shiny new packages here:<p>
+<p/>
+&#91;Find your packages&#93;<p/>
+Once the bulk build is over, you can meet your shiny new packages here:<p/>
 <blockquote style="margin-top: 0.00em;margin-bottom: 0.00em;">
 <div class="display">
 <code class="lit">/usr/local/poudriere_data/packages/81i386</code></div>
 </blockquote>
-<p>
+<p/>
 with 81i386 as the name of the jail.</div>
 <div class="subsection">
-<h2 id="x7465737420612073696e676c6520706f7274">test a single port</h2> This second example show how to use <b class="name">poudriere</b> for a single port.<p>
-Let's take the example of building a single port;<p>
+<h2 id="x7465737420612073696e676c6520706f7274">test a single port</h2> This second example show how to use <b class="name">poudriere</b> for a single port.<p/>
+Let's take the example of building a single port;<p/>
 <blockquote style="margin-top: 0.00em;margin-bottom: 0.00em;">
 <div class="display">
 <code class="lit">poudriere testport -o category/port -j myjail</code></div>
 </blockquote>
-<p>
-all the tests will be done in myjail.<p>
-It starts the jail, then mount the ports tree (nullfs), then mounts the package dir (pourdriere_data/packages/&lt;jailname&gt;-&lt;tree&gt;-&lt;setname&gt;), then it mounts the ~/ports-cvs/mybeautifulporttotest (nullfs) it builds all the dependencies (except runtime ones) and log it to poudriere_data/logs/testport/jailname/default/mybeautifulporttotest.log).<p>
-If packages for the dependencies already exists it will use them<p>
-When all the dependencies are built, packages for them are created so that next time it will be faster.<p>
-All the dependency phase is done with PREFIX == LOCALBASE.<p>
-After that it will build the port itself with LOCALBASE != PREFIX and log the build to poudriere_data/logs/testport/jailname/default/mybeautifulporttotest.log<p>
-It will try to: install it, create a package from it, deinstall it, check for cruft left behind and propose the line to add to pkg-plist if needed.<p>
+<p/>
+all the tests will be done in myjail.<p/>
+It starts the jail, then mount the ports tree (nullfs), then mounts the package dir (pourdriere_data/packages/&lt;jailname&gt;-&lt;tree&gt;-&lt;setname&gt;), then it mounts the ~/ports-cvs/mybeautifulporttotest (nullfs) it builds all the dependencies (except runtime ones) and log it to poudriere_data/logs/testport/jailname/default/mybeautifulporttotest.log).<p/>
+If packages for the dependencies already exists it will use them<p/>
+When all the dependencies are built, packages for them are created so that next time it will be faster.<p/>
+All the dependency phase is done with PREFIX == LOCALBASE.<p/>
+After that it will build the port itself with LOCALBASE != PREFIX and log the build to poudriere_data/logs/testport/jailname/default/mybeautifulporttotest.log<p/>
+It will try to: install it, create a package from it, deinstall it, check for cruft left behind and propose the line to add to pkg-plist if needed.<p/>
 It is very easy to extend it so that we can easily add other tests if wanted.</div>
 </div>
 <div class="section">
 <h1 id="x435553544f4d49534154494f4e">CUSTOMISATION</h1> For bulk building, you can customize binary packages produced by <b class="name">poudriere</b> by changing build options port by port, and you can also specify building directives in a make.conf file.<div class="subsection">
-<h2 id="x437573746f6d206275696c64206f7074696f6e73">Custom build options</h2> Before building a package, <b class="name">poudriere</b> can mount a directory containing option files if available. <b class="name">poudriere</b> will check for any of these directories in this order:<p>
+<h2 id="x437573746f6d206275696c64206f7074696f6e73">Custom build options</h2> Before building a package, <b class="name">poudriere</b> can mount a directory containing option files if available. <b class="name">poudriere</b> will check for any of these directories in this order:<p/>
 <blockquote style="margin-top: 0.00em;margin-bottom: 0.00em;">
 <div class="display">
 <code class="lit">/usr/local/etc/poudriere.d/&lt;jailname&gt;-&lt;tree&gt;-&lt;setname&gt;-options</code></div>
@@ -784,10 +775,10 @@ It is very easy to extend it so that we can easily add other tests if wanted.</d
 <div class="display">
 <code class="lit">/usr/local/etc/poudriere.d/options</code></div>
 </blockquote>
-<p>
-If a directory with this name exists, it is null-mounted into the /var/db/ports/ directory of the jail, thus allowing to build package with custom OPTIONS.<p>
-The <b class="flag">options</b> subcommand can be used to easily configure options in the correct directory.<p>
-This directory has the usual layout for options: it contains one directory per port (the name of the port) containing an 'options' file with lines similar to:<p>
+<p/>
+If a directory with this name exists, it is null-mounted into the /var/db/ports/ directory of the jail, thus allowing to build package with custom OPTIONS.<p/>
+The <b class="flag">options</b> subcommand can be used to easily configure options in the correct directory.<p/>
+This directory has the usual layout for options: it contains one directory per port (the name of the port) containing an 'options' file with lines similar to:<p/>
 <blockquote style="margin-top: 0.00em;margin-bottom: 0.00em;">
 <div class="display">
 <code class="lit">WITH_FOO=true</code></div>
@@ -796,10 +787,10 @@ This directory has the usual layout for options: it contains one directory per p
 <div class="display">
 <code class="lit">WITHOUT_BAR=true</code></div>
 </blockquote>
-<p>
+<p/>
 As a starter, you may want to copy an existing /var/db/ports/ to /usr/local/etc/poudriere.d/options.</div>
 <div class="subsection">
-<h2 id="x426c61636b6c69737420706f727473">Blacklist ports</h2> You can also specify a blacklist which will disallow the lists port origins from building on the matched jail. Any of the following are allowed and will all be used in the order shown:<p>
+<h2 id="x426c61636b6c69737420706f727473">Blacklist ports</h2> You can also specify a blacklist which will disallow the lists port origins from building on the matched jail. Any of the following are allowed and will all be used in the order shown:<p/>
 <blockquote style="margin-top: 0.00em;margin-bottom: 0.00em;">
 <div class="display">
 <code class="lit">/usr/local/etc/poudriere.d/blacklist</code></div>
@@ -830,7 +821,7 @@ As a starter, you may want to copy an existing /var/db/ports/ to /usr/local/etc/
 </blockquote>
 </div>
 <div class="subsection">
-<h2 id="x437265617465206f7074696f6e616c20706f756472696572652e636f6e66">Create optional poudriere.conf</h2> You can also specify an optional poudriere.conf that is pulled in depending on the build. Any of the following are allowed and will all be used in the order shown:<p>
+<h2 id="x437265617465206f7074696f6e616c20706f756472696572652e636f6e66">Create optional poudriere.conf</h2> You can also specify an optional poudriere.conf that is pulled in depending on the build. Any of the following are allowed and will all be used in the order shown:<p/>
 <blockquote style="margin-top: 0.00em;margin-bottom: 0.00em;">
 <div class="display">
 <code class="lit">/usr/local/etc/poudriere.d/poudriere.conf</code></div>
@@ -861,7 +852,7 @@ As a starter, you may want to copy an existing /var/db/ports/ to /usr/local/etc/
 </blockquote>
 </div>
 <div class="subsection">
-<h2 id="x437265617465206f7074696f6e616c206d616b652e636f6e66">Create optional make.conf</h2> You can also specify a global make.conf which will be used for all the jails. Any of the following are allowed and will all be used in the order shown:<p>
+<h2 id="x437265617465206f7074696f6e616c206d616b652e636f6e66">Create optional make.conf</h2> You can also specify a global make.conf which will be used for all the jails. Any of the following are allowed and will all be used in the order shown:<p/>
 <blockquote style="margin-top: 0.00em;margin-bottom: 0.00em;">
 <div class="display">
 <code class="lit">/usr/local/etc/poudriere.d/make.conf</code></div>
@@ -892,7 +883,7 @@ As a starter, you may want to copy an existing /var/db/ports/ to /usr/local/etc/
 </blockquote>
 </div>
 <div class="subsection">
-<h2 id="x437265617465206f7074696f6e616c207372632e636f6e66">Create optional src.conf</h2> You can also specify a global src.conf which will be used for building jails with the <b class="flag">jail -c</b> subcommand. Any of the following are allowed and will all be used in the order shown:<p>
+<h2 id="x437265617465206f7074696f6e616c207372632e636f6e66">Create optional src.conf</h2> You can also specify a global src.conf which will be used for building jails with the <b class="flag">jail -c</b> subcommand. Any of the following are allowed and will all be used in the order shown:<p/>
 <blockquote style="margin-top: 0.00em;margin-bottom: 0.00em;">
 <div class="display">
 <code class="lit">/usr/local/etc/poudriere.d/src.conf</code></div>
@@ -907,23 +898,23 @@ As a starter, you may want to copy an existing /var/db/ports/ to /usr/local/etc/
 <h1 id="x434f4d5041544942494c495459">COMPATIBILITY</h1> The <b class="name">poudriere</b> command must be used on a recent version of FreeBSD, i.e. a version which has ZFS &gt;= v15, and a zpool.</div>
 <div class="section">
 <h1 id="x43415645415453">CAVEATS</h1><div class="subsection">
-<h2 id="x4a61696c6e616d65">Jailname</h2> <b class="flag">&#45;j</b> is the name of the jail which will also be the name of the zfs filesystem.<p>
-Be careful to respects the names supported by jail(8):<p>
+<h2 id="x4a61696c6e616d65">Jailname</h2> <b class="flag">&#45;j</b> is the name of the jail which will also be the name of the zfs filesystem.<p/>
+Be careful to respects the names supported by jail(8):<p/>
 <pre style="margin-left: 0.00ex;" class="lit display">
     "This is an arbitrary string that identifies a jail (except it 
      may not contain a '.')"</pre>
-<p>
-Be also careful to not begin the name of the jail by a number if you are not in -stable or current:<p>
+<p/>
+Be also careful to not begin the name of the jail by a number if you are not in -stable or current:<p/>
 <a class="link-ext" href="http://svn.freebsd.org/viewvc/base?view=revision&amp;revision=209820">http://svn.freebsd.org/viewvc/base?view=revision&amp;revision=209820</a></div>
 </div>
 <div class="section">
-<h1 id="x42554753">BUGS</h1> In case of bugs, feel free to fill<p>
+<h1 id="x42554753">BUGS</h1> In case of bugs, feel free to fill<p/>
 <a class="link-ext" href="http://fossil.etoilebsd.net/poudriere/reportlist">http://fossil.etoilebsd.net/poudriere/reportlist</a></div>
 <div class="section">
 <h1 id="x415554484f5253">AUTHORS</h1> <span class="author">Baptiste Daroussin</span> &#60;bapt@FreeBSD.org&#62; <span class="author">Bryan Drewery</span> &#60;bdrewery@FreeBSD.org&#62;</div>
 <table summary="Document Footer" class="foot" width="100%">
-<col width="50%">
-<col width="50%">
+<col width="50%"/>
+<col width="50%"/>
 <tbody>
 <tr>
 <td class="foot-date">
@@ -934,6 +925,3 @@ FreeBSD 10.0</td>
 </tbody>
 </table>
 </div>
-</body>
-</html>
-
