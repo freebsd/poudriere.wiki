@@ -42,9 +42,9 @@ Documentation
 *     ...create and maintain pkgng repositories
 *     ...manage poudriere ports using portshaker
 *     ...use the generated packages with portmaster
-*     [...use ccache with poudriere](../ccache)
+*     [...use ccache with poudriere](./ccache)
 *     ...easily generate options
-*     [...use the system ports tree in poudriere](../use_system_ports_tree)
+*     [...use the system ports tree in poudriere](./use_system_ports_tree)
 *     ...using testport to test ports
 
 # Hacking
