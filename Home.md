@@ -17,7 +17,7 @@ Once the package building is done, the packages will be in a layout identical to
 That is all. For more comfort, we recommend to have quite a lot of RAM in order to make the builds in a VM resident filesystem.
 # How to install it?
 
-Just type "make install" at the top-level directory.
+Just type `make install` at the top-level directory.
 What do I need to configure before being able to start using it?
 Create a mandatory configuration file
 
@@ -39,13 +39,13 @@ Documentation
 
 # How-to...
 
-*     ...create and maintain pkgng repositories
-*     ...manage poudriere ports using portshaker
-*     ...use the generated packages with portmaster
+*     [...create and maintain pkg repositories](./pkg_repos)
+*     [...manage poudriere ports using portshaker](./portshaker)
+*     [...use the generated packages with portmaster](./portmaster)
 *     [...use ccache with poudriere](./ccache)
-*     ...easily generate options
+*     [...easily generate options](./options)
 *     [...use the system ports tree in poudriere](./use_system_ports_tree)
-*     ...using testport to test ports
+*     [...using testport to test ports](./using_testport)
 
 # Hacking
 
@@ -58,7 +58,7 @@ and clone the repo:
 
 # Known Issues
 
-* Tickets
+* [Tickets](../issues)
 * [TODO](./todo)
 
 Contributing
@@ -68,7 +68,7 @@ Any of these options are available for contributing:
     Open new ticket with patch attached
     Post link to patch in #poudriere on freenode
     Post patch to freebsd-pkg@FreeBSD.org
-    Send github Pull Request (not preferred, but still accepted)
+    Send github Pull Request
 
 Happy FreeBSDing!
 
