@@ -149,11 +149,11 @@ the list of ports tree configured is located in /usr/local/poudriere.d/ports/\<p
 
 With the following files in it
 
- | File | Description |
- |------|-------------|
- | fs | zfs dataset path if zfs is in use |
- | method | the method used to get the ports |
- | mnt | the path to the root of the ports tree on the host filesystem |
+| File | Description |
+|------|-------------|
+| fs | zfs dataset path if zfs is in use |
+| method | the method used to get the ports |
+| mnt | the path to the root of the ports tree on the host filesystem |
 
 ### Creating a ports tree
 
@@ -315,17 +315,17 @@ STARTTIME begin the time of the beginning of the build is the following format: 
 
 The different statistic files are initialized in the log directory:
 
- | file | default value |
- |------|---------------|
- | .poudriere.stats\_queued | 0 |
- | .poudriere.stats\_built | 0 |
- | .poudriere.stats\_failed | 0 |
- | .poudriere.stats\_ignored | 0 |
- | .poudriere.stats\_skipped | 0 |
- | .poudriere.ports.built | "" |
- | .poudriere.ports.failed | "" |
- | .poudriere.ports.ignored | "" |
- | .poudriere.ports.skipped | "" |
+| file | default value |
+|------|---------------|
+| .poudriere.stats\_queued | 0 |
+| .poudriere.stats\_built | 0 |
+| .poudriere.stats\_failed | 0 |
+| .poudriere.stats\_ignored | 0 |
+| .poudriere.stats\_skipped | 0 |
+| .poudriere.ports.built | "" |
+| .poudriere.ports.failed | "" |
+| .poudriere.ports.ignored | "" |
+| .poudriere.ports.skipped | "" |
 
 The dependency calculation itself is done in parallel (using one process per core by default)
 
