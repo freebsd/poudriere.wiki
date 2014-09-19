@@ -44,7 +44,7 @@ Documentation
 *     ...use the generated packages with portmaster
 *     [...use ccache with poudriere](../ccache)
 *     ...easily generate options
-*     ...use the system ports tree in poudriere
+*     [...use the system ports tree in poudriere](../use_system_ports_tree)
 *     ...using testport to test ports
 
 # Hacking
