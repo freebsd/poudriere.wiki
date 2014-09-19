@@ -34,7 +34,7 @@ then edit it:
 The comments inside the configuration file should be sufficient.
 Documentation
 
-*     See poudriere(8).
+*     See [poudriere(8)](./poudriere.8).
 *     Release notes.
 
 # How-to...
