@@ -49,7 +49,7 @@ Create the list of packages you want to see built by poudriere:
 	editors/vim-lite
 	www/nginx
 
-    	# cat ~/mylist2
+	# cat ~/mylist2
 	www/firefox
 	editors/libreoffice
 
