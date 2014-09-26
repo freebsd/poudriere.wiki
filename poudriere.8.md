@@ -328,6 +328,10 @@ Gives an alternative <i class="arg">mountpoint</i> when creating jail.</dd>
 <dd class="list-tag" style="margin-left: 11.00ex;">
 This specifies which port tree to start/stop the jail with.</dd>
 <dt class="list-tag" style="margin-top: 1.00em;">
+<b class="flag">&#45;P</b> <i class="arg">patch</i></dt>
+<dd class="list-tag" style="margin-left: 11.00ex;">
+Apply the specified <i class="arg">patch</i> to the source tree before building the jail.</dd>
+<dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">&#45;t</b> <i class="arg">version</i></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
 instead of upgrading to the latest security fix of the jail version, you can jump to the new specified <i class="arg">version</i>.</dd>
@@ -920,7 +924,7 @@ Be also careful to not begin the name of the jail by a number if you are not in 
 <td class="foot-date">
 September 15, 2014</td>
 <td class="foot-os" align="right">
-FreeBSD 10.0</td>
+FreeBSD 11.0</td>
 </tr>
 </tbody>
 </table>
