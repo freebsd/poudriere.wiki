@@ -339,6 +339,10 @@ instead of upgrading to the latest security fix of the jail version, you can jum
 <b class="flag">&#45;z</b> <i class="arg">set</i></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
 This specifies which SET to start/stop the jail with.</dd>
+<dt class="list-tag" style="margin-top: 1.00em;">
+<b class="flag">&#45;x</b></dt>
+<dd class="list-tag" style="margin-left: 11.00ex;">
+Build the native-xbuild target and copy this into the jail. Used exclusively for cross building a ports set, typically via qemu-user tools.</dd>
 </dl>
 </div>
 <div class="subsection">
