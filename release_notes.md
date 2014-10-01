@@ -2,11 +2,14 @@
 
 ## 3.1 (DRAFT)
 
+### Web
  * New HTML interface. There is now a top-level and jail-level interface that
    shows all known jails and builds within those jails. This will only show
    builds done after upgrading. This requires updates to your httpd. Please
    see the examples in /usr/local/share/poudriere/examples for how to
    configure yours.
+
+### Bulk
  * New feature "ATOMIC_PACKAGE_REPOSITORY". This will avoid touching the
    repository during builds, allowing it to be continued to be served without
    having packages go missing.
@@ -19,17 +22,6 @@
    allow a rollback. Just change where the .latest/ symlink points to.
  * Bulk now supports a dry mode with -n. ATOMIC_PACKAGE_REPOSITORY is
    required.
- * New and improved 'status' command to show current and older builds.
- * Poudriere now uses color in its output. This can be disabled with
-   USE_COLOR=no or 'poudriere -N'. It is automatically disabled if not running
-   in a tty.
- * There is a new 'queue' command that uses a 'poudriered' backend. Commands
-   will automatically be queued if ran from non-root and 'poudriered' is running.
-   This is still under development though and is expected to be documented and
-   improved for 3.2.
- * The queue is now prioritized based on the depth of the dependency chain for
-   each package, rather than its direct dependencies. Ports can be boosted by
-   adding their PKGNAME (or a glob) to PRIORITY_BOOST.
  * TIMESTMAP_LOGS can be set to 'yes' to add a timestamp to every port build
    line.
  * ALLOW_MAKE_JOBS_PACKAGES can be set to a list of PKGNAME (or globs) that
@@ -41,4 +33,19 @@
    TRIM_ORPHANED_BUILD_DEPS to 'no'. Note that either way the repository will
    be inconsistent. It is recommended to always run with the list of packages
    expected, and not try to do one-off builds of 1 port.
+
+### Misc
+ * New and improved 'status' command to show current and older builds.
+ * Poudriere now uses color in its output. This can be disabled with
+   USE_COLOR=no or 'poudriere -N'. It is automatically disabled if not running
+   in a tty.
  * Many bugfixes and performance improvements.
+
+### Queue
+ * There is a new 'queue' command that uses a 'poudriered' backend. Commands
+   will automatically be queued if ran from non-root and 'poudriered' is running.
+   This is still under development though and is expected to be documented and
+   improved for 3.2.
+ * The queue is now prioritized based on the depth of the dependency chain for
+   each package, rather than its direct dependencies. Ports can be boosted by
+   adding their PKGNAME (or a glob) to PRIORITY_BOOST.
