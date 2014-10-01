@@ -384,6 +384,10 @@ When used with <b class="flag">&#45;c</b>, only create the needed ZFS file syste
 <dd class="list-tag" style="margin-left: 11.00ex;">
 Specifies the <i class="arg">filesystem</i> name (${ZPOOL}/jails/filesystem).</dd>
 <dt class="list-tag" style="margin-top: 1.00em;">
+<b class="flag">&#45;n</b></dt>
+<dd class="list-tag" style="margin-left: 11.00ex;">
+When combined with <b class="flag">&#45;l</b>, only display ports tree name.</dd>
+<dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">&#45;M</b> <i class="arg">mountpoint</i></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
 Gives an alternative <i class="arg">mountpoint</i> when creating ports tree.</dd>
@@ -926,7 +930,7 @@ Be also careful to not begin the name of the jail by a number if you are not in 
 <tbody>
 <tr>
 <td class="foot-date">
-September 15, 2014</td>
+October 1, 2014</td>
 <td class="foot-os" align="right">
 FreeBSD 11.0</td>
 </tr>
