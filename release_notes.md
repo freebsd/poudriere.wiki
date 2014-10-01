@@ -1,4 +1,4 @@
-# Release notes
+# Release Notes
 
 ## 3.1 (DRAFT)
 
