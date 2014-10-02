@@ -34,6 +34,16 @@
    be inconsistent. It is recommended to always run with the list of packages
    expected, and not try to do one-off builds of 1 port.
 
+### Jail
+  * Jail creation has learned several new options:
+    * -m null -M PATH: This is for using a pre-setup chroot to be used as the
+      jail. See poudriere(8) for setup instructions.
+    * -m src=PATH: This is for using an existing source tree with a pre-built
+      corresponding /usr/obj tree. A build will not be done, only effectively
+      `make installworld`.
+    * -m tar=PATH: This will install the jail from a given tarball. The tarball
+      should contain a /usr/src tree as well to be fully usable with Ports.
+
 ### Misc
  * New and improved 'status' command to show current and older builds.
  * Poudriere now uses color in its output. This can be disabled with
