@@ -5,9 +5,12 @@
 ### Web
  * New HTML interface. There is now a top-level and jail-level interface that
    shows all known jails and builds within those jails. This will only show
-   builds done after upgrading. This requires updates to your httpd. Please
-   see the examples in /usr/local/share/poudriere/examples for how to
+   builds done after upgrading. This requires updates to your httpd. There
+   are examples in _/usr/local/share/poudriere/examples_ for how to
    configure yours.
+
+   1. Serve _/usr/local/share/poudriere/html_ as the root for the web vhost.
+   2. Alias _/data_ to _/usr/local/poudriere/data/logs/bulk_
 
 ### Bulk
  * New feature "ATOMIC_PACKAGE_REPOSITORY". This will avoid touching the
@@ -33,16 +36,18 @@
    TRIM_ORPHANED_BUILD_DEPS to 'no'. Note that either way the repository will
    be inconsistent. It is recommended to always run with the list of packages
    expected, and not try to do one-off builds of 1 port.
+ * Qemu support has been improved. Jail has learned '-x' to build and use the
+   native-xtools to speed up cross building with Qemu.
 
 ### Jail
   * Jail creation has learned several new options:
     * -m null -M PATH: This is for using a pre-setup chroot to be used as the
       jail. See poudriere(8) for setup instructions.
     * -m src=PATH: This is for using an existing source tree with a pre-built
-      corresponding /usr/obj tree. A build will not be done, only effectively
+      corresponding _/usr/obj_ tree. A build will not be done, only effectively
       `make installworld`.
     * -m tar=PATH: This will install the jail from a given tarball. The tarball
-      should contain a /usr/src tree as well to be fully usable with Ports.
+      should contain a _/usr/src_ tree as well to be fully usable with Ports.
 
 ### Misc
  * New and improved 'status' command to show current and older builds.
@@ -59,3 +64,7 @@
  * The queue is now prioritized based on the depth of the dependency chain for
    each package, rather than its direct dependencies. Ports can be boosted by
    adding their PKGNAME (or a glob) to PRIORITY_BOOST.
+
+### Hooks
+  Poudriere now has some hooks that can be used to automate tasks during certain
+  parts of the build. See [Hooks](./hooks) for details.
