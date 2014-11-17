@@ -1,6 +1,6 @@
 # Release Notes
 
-## 3.1 (DRAFT)
+## 3.1
 
 ### Web
  * New HTML interface. There is now a top-level and jail-level interface that
