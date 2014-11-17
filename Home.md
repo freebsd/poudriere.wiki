@@ -47,6 +47,7 @@ Documentation
 *     [...use the system ports tree in poudriere](./use_system_ports_tree)
 *     [...using testport to test ports](./using_testport)
 *     [...enable parallel make (make jobs, make -j)] (./allow_make_jobs)
+*     [...use hooks to control the build](./hooks)
 
 # Hacking
 
