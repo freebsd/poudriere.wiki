@@ -66,5 +66,5 @@
    adding their PKGNAME (or a glob) to PRIORITY_BOOST.
 
 ### Hooks
-  Poudriere now has some hooks that can be used to automate tasks during certain
-  parts of the build. See [Hooks](./hooks) for details.
+ * Poudriere now has some hooks that can be used to automate tasks during certain
+   parts of the build. See [Hooks](./hooks) for details.
