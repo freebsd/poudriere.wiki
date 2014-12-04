@@ -2,6 +2,8 @@
 
 ## 3.1
 
+New command details and flags are documented in the [manpage](./poudriere.8).
+
 ### Web
  * New HTML interface. There is now a top-level and jail-level interface that
    shows all known jails and builds within those jails. This will only show
