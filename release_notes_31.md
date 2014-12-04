@@ -12,6 +12,10 @@
    1. Serve _/usr/local/share/poudriere/html_ as the root for the web vhost.
    2. Alias _/data_ to _/usr/local/poudriere/data/logs/bulk_
 
+   This setup is only required if the new top-level and jail-level interface is
+   wanted. Otherwise the build-level interface will continue to work without
+   a webserver (over file://) or by serving the log directory directly.
+
 ### Bulk
  * New feature "ATOMIC_PACKAGE_REPOSITORY". This will avoid touching the
    repository during builds, allowing it to be continued to be served without
