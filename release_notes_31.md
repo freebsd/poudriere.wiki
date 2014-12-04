@@ -38,6 +38,7 @@
    expected, and not try to do one-off builds of 1 port.
  * Qemu support has been improved. Jail has learned '-x' to build and use the
    native-xtools to speed up cross building with Qemu.
+ * Bulk learned '-i' to interactively drop to a shell like 'testport' supports.
 
 ### Jail
   * Jail creation has learned several new options:
