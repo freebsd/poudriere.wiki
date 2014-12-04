@@ -51,6 +51,7 @@
 
 ### Misc
  * New and improved 'status' command to show current and older builds.
+ * New command 'pkgclean' which removes old and unwanted packages from the repository.
  * Poudriere now uses color in its output. This can be disabled with
    USE_COLOR=no or 'poudriere -N'. It is automatically disabled if not running
    in a tty.
