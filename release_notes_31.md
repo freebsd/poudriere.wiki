@@ -45,6 +45,9 @@ New command details and flags are documented in the [manpage](./poudriere.8).
  * Qemu support has been improved. Jail has learned '-x' to build and use the
    native-xtools to speed up cross building with Qemu.
  * Bulk learned '-i' to interactively drop to a shell like 'testport' supports.
+ * The queue is now prioritized based on the depth of the dependency chain for
+   each package, rather than its direct dependencies. Ports can be boosted by
+   adding their PKGNAME (or a glob) to PRIORITY_BOOST.
 
 ### Jail
   * Jail creation has learned several new options:
@@ -64,14 +67,11 @@ New command details and flags are documented in the [manpage](./poudriere.8).
    in a tty.
  * Many bugfixes and performance improvements.
 
-### Queue
+### Poudriered/Queue
  * There is a new 'queue' command that uses a 'poudriered' backend. Commands
    will automatically be queued if ran from non-root and 'poudriered' is running.
    This is still under development though and is expected to be documented and
    improved for 3.2.
- * The queue is now prioritized based on the depth of the dependency chain for
-   each package, rather than its direct dependencies. Ports can be boosted by
-   adding their PKGNAME (or a glob) to PRIORITY_BOOST.
 
 ### Hooks
  * Poudriere now has some hooks that can be used to automate tasks during certain
