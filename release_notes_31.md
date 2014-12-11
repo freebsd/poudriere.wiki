@@ -8,7 +8,7 @@ New command details and flags are documented in the [manpage](./poudriere.8).
  * New HTML interface. There is now a top-level and jail-level interface that
    shows all known jails and builds within those jails. This will only show
    builds done after upgrading. This requires updates to your httpd. There
-   are examples in _/usr/local/share/poudriere/examples_ for how to
+   are examples in _/usr/local/share/examples/poudriere_ for how to
    configure yours.
 
    1. Serve _/usr/local/share/poudriere/html_ as the root for the web vhost.
