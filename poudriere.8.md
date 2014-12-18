@@ -902,6 +902,10 @@ As a starter, you may want to copy an existing /var/db/ports/ to /usr/local/etc/
 </blockquote>
 <blockquote style="margin-top: 0.00em;margin-bottom: 0.00em;">
 <div class="display">
+<code class="lit">/usr/local/etc/poudriere.d/&lt;setname&gt;-src.conf</code></div>
+</blockquote>
+<blockquote style="margin-top: 0.00em;margin-bottom: 0.00em;">
+<div class="display">
 <code class="lit">/usr/local/etc/poudriere.d/&lt;jailname&gt;-src.conf</code></div>
 </blockquote>
 </div>
@@ -930,7 +934,7 @@ Be also careful to not begin the name of the jail by a number if you are not in 
 <tbody>
 <tr>
 <td class="foot-date">
-October 1, 2014</td>
+December 18, 2014</td>
 <td class="foot-os" align="right">
 FreeBSD 11.0</td>
 </tr>
