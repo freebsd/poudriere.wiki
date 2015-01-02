@@ -3,7 +3,7 @@
 > __Warning!__ This can only be done on a 9.X or higher host because it needs recent jails features
 
 __DO NOT DO THIS UNLESS YOU KNOW WHAT YOU ARE DOING__  
-__IT NEEDS SOME FILESYSTEMS TO BE PATCHED TO BE JAIL READY
+__IT NEEDS SOME FILESYSTEMS TO BE PATCHED TO BE JAIL READY__
 
 Create a poudriere jail in /etc/jail.conf:
 
