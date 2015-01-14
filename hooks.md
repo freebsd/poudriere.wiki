@@ -19,13 +19,15 @@ Hooks should be installed to _/usr/local/etc/poudriere.d/hooks/HOOKNAME.sh_
 
 The following hooks currently exist:
 
-| Hook name | Event   | Description                             | Arguments
-|-----------|---------|-----------------------------------------|----------
-| jail      | start   | Called when the master jail starts.     |
-| jail      | stop    | Called when the master jail is stopped. |
-| pkgbuild  | skipped | Called for skipped port builds.         | origin pkgname dependent_origin
-| pkgbuild  | ignored | Called for ignored port builds.         | origin pkgname reason
-| pkgbuild  | failed  | Called for failed port builds.          | port pkgname phase
-| pkgbuild  | success | Called for successful port builds.      | port pkgname
-| bulk      | start   | Called when bulk starts.                |
-| bulk      | done    | Called when bulk stops.                 | #built #failed #ignored #skipped
+| Verison | Hook name | Event   | Description                             | Arguments
+|---------|-----------|---------|-----------------------------------------|----------
+| 3.1+    | jail      | start   | Called when the master jail starts.     |
+| 3.1+    | jail      | stop    | Called when the master jail is stopped. |
+| 3.1.2   | builder   | start   | Called when a builder jail is created.  | id mntpath
+| 3.1.2   | builder   | stop    | Called when a builder jail is stopped.  | id mntpath
+| 3.1+    | pkgbuild  | skipped | Called for skipped port builds.         | origin pkgname dependent_origin
+| 3.1+    | pkgbuild  | ignored | Called for ignored port builds.         | origin pkgname reason
+| 3.1+    | pkgbuild  | failed  | Called for failed port builds.          | port pkgname phase
+| 3.1+    | pkgbuild  | success | Called for successful port builds.      | port pkgname
+| 3.1+    | bulk      | start   | Called when bulk starts.                |
+| 3.1+    | bulk      | done    | Called when bulk stops.                 | #built #failed #ignored #skipped
