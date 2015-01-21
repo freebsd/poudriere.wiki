@@ -84,12 +84,12 @@ Fetch and install the latest poudriere
     # jexec -U root poudriere sh
     poudriere# fetch --no-verify-peer -o - https://github.com/freebsd/poudriere/archive/master.tar.gz | tar xf -
     poudriere# cd poudriere-master
-    poduriere# ./configure
-    poduriere# make
-    poduriere# make install
+    poudriere# ./configure
+    poudriere# make
+    poudriere# make install
 
 You can now play normally with poudriere
 
-    poudriere# poduriere ports -c -m svn
+    poudriere# poudriere ports -c -m svn
     poudriere# poudriere jails -c -j test -v HEAD -m allbsd
     ...
