@@ -1,6 +1,6 @@
-# easily generate options
+# Easily generate options
 
-Use the `options` subcommand.
+Use the `options` subcommand:
 
 	poudriere options -j JAIL -f ~/mylist
 	poudriere options -j JAIL cat/port1 cat/port2

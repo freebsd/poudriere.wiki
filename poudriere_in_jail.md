@@ -1,6 +1,6 @@
 # Run poudriere in a jail
 
-> __Warning!__ This can only be done on a 9.X or higher host because it needs recent jails features
+> __Warning!__ This can only be done on a 9.X or higher host because it needs recent jail features
 
 __DO NOT DO THIS UNLESS YOU KNOW WHAT YOU ARE DOING__  
 __IT NEEDS SOME FILESYSTEMS TO BE PATCHED TO BE JAIL READY__
@@ -29,17 +29,17 @@ Create a poudriere jail in /etc/jail.conf:
         exec.stop="umount /dev; zfs umount -a";
     }
 
-Create the jail zfs filesystem to receive the jail
+Create the jail zfs filesystem to receive the jail:
 
     # zfs create -p -o mountpoint=/jails/poudriere tank/jails/poudriere
 
-Get and install the latest HEAD base.txz
+Get and install the latest HEAD base.txz:
 
     # cd /jails/poudriere
     # fetch -q -o - https://pub.allbsd.org/FreeBSD-snapshots/amd64-amd64/10.0-HEAD-20120919-JPSNAP/ftp/base.txz | tar xpf -
     # cp /etc/resolv.conf /jails/poudriere/etc/resolv.conf
 
-Create the default dataset for poudriere
+Create the default dataset for poudriere:
 
     # zfs create -o jailed=on tank/poudriere
 
@@ -47,22 +47,22 @@ Start the jail:
 
     # jail -c poudriere
 
-Give the dataset to the jail
+Give the dataset to the jail:
 
     # zfs jail `jls -q -j poudriere jid` tank/poudriere
     # jexec -U root poudriere zfs mount -a
 
-On recent HEAD, instead of the above you can do
+On recent HEAD, instead of the above you can do:
 
     # zfs jail poudriere tank/poudriere
     # jexec -U root poudriere zfs mount -a
 
 Bootstrap pkgng and install the needed tools if you want using things that are
-not default like subversion for ports
+not default like subversion for ports:
 
-    # jexec -U root poudriere pkg ins -y devel/subversion
+    # jexec -U root poudriere pkg install -y devel/subversion
 
-Create a default poudriere.conf file /jails/poudriere/usr/local/etc/
+Create a default poudriere.conf file in /jails/poudriere/usr/local/etc/
 
     BASEFS=/poudriere
     ZPOOL=tank
@@ -71,15 +71,15 @@ Create a default poudriere.conf file /jails/poudriere/usr/local/etc/
     CHECK_CHANGED_OPTIONS=yes
     NOLINUX=1
 
-Create the distfiles cache directory
+Create the distfiles cache directory:
 
     # mkdir /jails/poudriere/distfiles
 
-Load the needed modules on the host
+Load the needed modules on the host:
 
     # kldload tmpfs linux linprocfs nullfs procfs fdescfs
 
-Fetch and install the latest poudriere
+Fetch and install the latest poudriere:
 
     # jexec -U root poudriere sh
     poudriere# fetch --no-verify-peer -o - https://github.com/freebsd/poudriere/archive/master.tar.gz | tar xf -
@@ -88,7 +88,7 @@ Fetch and install the latest poudriere
     poudriere# make
     poudriere# make install
 
-You can now play normally with poudriere
+You can now play normally with poudriere:
 
     poudriere# poudriere ports -c -m svn
     poudriere# poudriere jails -c -j test -v HEAD -m allbsd

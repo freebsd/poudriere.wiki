@@ -4,7 +4,9 @@ Install poudriere on the build host. This should be newer or the same version
 of all the target machines. Cross-building is supported with an amd64 host
 for i386 jails.
 
-	make -C /usr/ports/ports-mgmt/poudriere install clean
+```
+pkg install poudriere
+```
 
 Create a default configuration in the `${LOCALBASE}/etc/poudriere.conf`
 configuration file: 
