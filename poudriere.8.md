@@ -266,19 +266,19 @@ Specifies which <i class="arg">method</i> to use to create the jail. (default: <
 Pre-built distribution options:<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
 <dt class="list-tag" style="margin-top: 1.00em;">
 <span class="symb">allbsd</span></dt>
-<dd class="list-tag" style="margin-left: 17.00ex;">
+<dd class="list-tag" style="margin-left: 13.00ex;">
 Use <a class="link-ext" href="www.allbsd.org.">www.allbsd.org.</a></dd>
 <dt class="list-tag" style="margin-top: 1.00em;">
 <span class="symb">ftp</span> <span class="symb">http</span></dt>
-<dd class="list-tag" style="margin-left: 17.00ex;">
+<dd class="list-tag" style="margin-left: 13.00ex;">
 Fetch from configured <span class="symb">FREEBSD_HOST</span> variable from <i class="file">poudriere.conf</i>.</dd>
 <dt class="list-tag" style="margin-top: 1.00em;">
-<span class="symb">freebsd-archive</span></dt>
-<dd class="list-tag" style="margin-left: 17.00ex;">
+<span class="symb">ftp-archive</span></dt>
+<dd class="list-tag" style="margin-left: 13.00ex;">
 Fetch from <a class="link-ext" href="ftp-archive.freebsd.org.">ftp-archive.freebsd.org.</a></dd>
 <dt class="list-tag" style="margin-top: 1.00em;">
 <span class="symb">null</span></dt>
-<dd class="list-tag" style="margin-left: 17.00ex;">
+<dd class="list-tag" style="margin-left: 13.00ex;">
 This option can be used to import an existing directory that already contains an installed system. The path must be specified with <b class="flag">&#45;M</b> <i class="arg">path</i>. It is expected that this directory be installed to with the following:<p/>
 <pre style="margin-left: 5.00ex;" class="lit display">
 /usr/src# make installworld DESTDIR=PATH DB_FROM_SRC=1 
@@ -288,15 +288,15 @@ This option can be used to import an existing directory that already contains an
 The path will be null-mounted during builds. It will not be copied at the time of running <b class="name">jail</b>. Deleting the jail will attempt to revert any files changed by poudriere.</dd>
 <dt class="list-tag" style="margin-top: 1.00em;">
 <span class="symb">src=PATH</span></dt>
-<dd class="list-tag" style="margin-left: 17.00ex;">
+<dd class="list-tag" style="margin-left: 13.00ex;">
 Install from the given src directory at <span class="symb">PATH</span>. This directory will not be built from. It is expected that it is already built and maps to a corresponding <i class="file">/usr/obj</i> directory.</dd>
 <dt class="list-tag" style="margin-top: 1.00em;">
 <span class="symb">tar=PATH</span></dt>
-<dd class="list-tag" style="margin-left: 17.00ex;">
+<dd class="list-tag" style="margin-left: 13.00ex;">
 Install from the tarball at the given <span class="symb">PATH</span>. Note that this method requires the tarball contains the <i class="file">/usr/src</i> files as well if you plan to build any port containing modules.</dd>
 <dt class="list-tag" style="margin-top: 1.00em;">
 <span class="symb">url=PATH</span></dt>
-<dd class="list-tag" style="margin-left: 17.00ex;">
+<dd class="list-tag" style="margin-left: 13.00ex;">
 Fetch from given <span class="symb">PATH</span>. Any URL supported by <a class="link-man">fetch(1)</a> can be used. For example:<blockquote style="margin-top: 0.00em;margin-bottom: 0.00em;">
 <div class="display">
 <code class="lit">url=file:///mirror/10.0</code></div>
@@ -307,11 +307,11 @@ Fetch from given <span class="symb">PATH</span>. Any URL supported by <a class="
 Build from source options:<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
 <dt class="list-tag" style="margin-top: 1.00em;">
 <span class="symb">csup</span></dt>
-<dd class="list-tag" style="margin-left: 17.00ex;">
+<dd class="list-tag" style="margin-left: 13.00ex;">
 Use legacy CVS repository.</dd>
 <dt class="list-tag" style="margin-top: 1.00em;">
 <span class="symb">svn</span> <span class="symb">svn+file</span> <span class="symb">svn+http</span> <span class="symb">svn+https</span></dt>
-<dd class="list-tag" style="margin-left: 17.00ex;">
+<dd class="list-tag" style="margin-left: 13.00ex;">
 Use SVN. This will use the <span class="symb">SVN_HOST</span> variable in <i class="file">poudriere.conf</i>.</dd>
 </dl>
 </dd>
@@ -356,57 +356,57 @@ Creates a ports tree.</dd>
 <dd class="list-tag" style="margin-left: 11.00ex;">
 Deletes a ports tree.</dd>
 <dt class="list-tag" style="margin-top: 1.00em;">
-<b class="flag">&#45;u</b></dt>
-<dd class="list-tag" style="margin-left: 11.00ex;">
-Updates a ports tree.</dd>
-<dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">&#45;l</b></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
 List all available ports trees.</dd>
+<dt class="list-tag" style="margin-top: 1.00em;">
+<b class="flag">&#45;u</b></dt>
+<dd class="list-tag" style="margin-left: 11.00ex;">
+Update a ports tree.</dd>
 </dl>
 <p/>
 Except for <b class="flag">&#45;l</b>, all of the subcommands require the <b class="flag">&#45;p</b> switch (see below).<p/>
 Here are the options associated with the <b class="flag">ports</b> command.<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
 <dt class="list-tag" style="margin-top: 1.00em;">
-<b class="flag">&#45;q</b></dt>
+<b class="flag">&#45;B</b> <i class="arg">branch</i></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
-Remove the header when <b class="flag">&#45;l</b> is the specified subcommand. Otherwise, it has no effect.</dd>
+Specifies which <i class="arg">branch</i> to checkout when using the <span class="symb">svn</span> or <span class="symb">git</span> methods. (Default: head/master)</dd>
+<dt class="list-tag" style="margin-top: 1.00em;">
+<b class="flag">&#45;F</b></dt>
+<dd class="list-tag" style="margin-left: 11.00ex;">
+When used with <b class="flag">&#45;c</b>, only create the needed file systems (for ZFS) and directories, but do not populate them.</dd>
+<dt class="list-tag" style="margin-top: 1.00em;">
+<b class="flag">&#45;M</b> <i class="arg">mountpoint</i></dt>
+<dd class="list-tag" style="margin-left: 11.00ex;">
+Path to the source of a ports tree.</dd>
+<dt class="list-tag" style="margin-top: 1.00em;">
+<b class="flag">&#45;f</b> <i class="arg">filesystem</i></dt>
+<dd class="list-tag" style="margin-left: 11.00ex;">
+The name of the <i class="arg">filesystem</i> to create for the ports tree. If 'none' then do not create a filesystem. Defaults to poudriere/ports/default.</dd>
+<dt class="list-tag" style="margin-top: 1.00em;">
+<b class="flag">&#45;k</b></dt>
+<dd class="list-tag" style="margin-left: 11.00ex;">
+When used with <b class="flag">&#45;d</b>, only unregister the ports tree without removing the files.</dd>
+<dt class="list-tag" style="margin-top: 1.00em;">
+<b class="flag">&#45;m</b> <i class="arg">method</i></dt>
+<dd class="list-tag" style="margin-left: 11.00ex;">
+When used with <b class="flag">&#45;c</b>, specify which <i class="arg">method</i> to use to create the ports tree. Could be portsnap, git, svn{,+http,+https,+file,+ssh}. The default is portsnap.</dd>
+<dt class="list-tag" style="margin-top: 1.00em;">
+<b class="flag">&#45;n</b></dt>
+<dd class="list-tag" style="margin-left: 11.00ex;">
+When combined with <b class="flag">&#45;l</b>, only display the name of the ports tree.</dd>
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">&#45;p</b> <i class="arg">name</i></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
 Specifies the <i class="arg">name</i> of the ports tree to use.</dd>
 <dt class="list-tag" style="margin-top: 1.00em;">
-<b class="flag">&#45;F</b></dt>
+<b class="flag">&#45;q</b></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
-When used with <b class="flag">&#45;c</b>, only create the needed ZFS file systems and directories, but do not populate them.</dd>
-<dt class="list-tag" style="margin-top: 1.00em;">
-<b class="flag">&#45;f</b> <i class="arg">filesystem</i></dt>
-<dd class="list-tag" style="margin-left: 11.00ex;">
-Specifies the <i class="arg">filesystem</i> name (${ZPOOL}/jails/filesystem).</dd>
-<dt class="list-tag" style="margin-top: 1.00em;">
-<b class="flag">&#45;n</b></dt>
-<dd class="list-tag" style="margin-left: 11.00ex;">
-When combined with <b class="flag">&#45;l</b>, only display ports tree name.</dd>
-<dt class="list-tag" style="margin-top: 1.00em;">
-<b class="flag">&#45;M</b> <i class="arg">mountpoint</i></dt>
-<dd class="list-tag" style="margin-left: 11.00ex;">
-Gives an alternative <i class="arg">mountpoint</i> when creating ports tree.</dd>
-<dt class="list-tag" style="margin-top: 1.00em;">
-<b class="flag">&#45;m</b> <i class="arg">method</i></dt>
-<dd class="list-tag" style="margin-left: 11.00ex;">
-Specifies which <i class="arg">method</i> to use to create the ports tree. Could be portsnap, git, svn{,+http,+https,+file,+ssh} (Default: portsnap).</dd>
+When used with <b class="flag">&#45;l</b>, remove the header in the list view.</dd>
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">&#45;v</b></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
 Show more verbose output.</dd>
-<dt class="list-tag" style="margin-top: 1.00em;">
-<b class="flag">&#45;B</b> <i class="arg">branch</i></dt>
-<dd class="list-tag" style="margin-left: 11.00ex;">
-Specifies which <i class="arg">branch</i> to checkout when using the <span class="symb">svn</span> or <span class="symb">git</span> methods. (Default: head/master)</dd>
-<dt class="list-tag" style="margin-top: 1.00em;">
-<b class="flag">&#45;k</b></dt>
-<dd class="list-tag" style="margin-left: 11.00ex;">
-When used with <b class="flag">&#45;d</b>, only unregister the ports tree with out removing the files.</dd>
 </dl>
 </div>
 <div class="subsection">
@@ -735,7 +735,7 @@ Now you can launch the bulk build. You can specify to build for only one arch/ve
 Once the bulk build is over, you can meet your shiny new packages here:<p/>
 <blockquote style="margin-top: 0.00em;margin-bottom: 0.00em;">
 <div class="display">
-<code class="lit">/usr/local/poudriere_data/packages/81i386</code></div>
+<code class="lit">/usr/local/poudriere/data/packages/81i386</code></div>
 </blockquote>
 <p/>
 with 81i386 as the name of the jail.</div>
@@ -748,11 +748,11 @@ Let's take the example of building a single port;<p/>
 </blockquote>
 <p/>
 all the tests will be done in myjail.<p/>
-It starts the jail, then mount the ports tree (nullfs), then mounts the package dir (pourdriere_data/packages/&lt;jailname&gt;-&lt;tree&gt;-&lt;setname&gt;), then it mounts the ~/ports-cvs/mybeautifulporttotest (nullfs) it builds all the dependencies (except runtime ones) and log it to poudriere_data/logs/testport/jailname/default/mybeautifulporttotest.log).<p/>
+It starts the jail, then mount the ports tree (nullfs), then mounts the package dir (pourdriere/data/packages/&lt;jailname&gt;-&lt;tree&gt;-&lt;setname&gt;), then it mounts the ~/ports-cvs/mybeautifulporttotest (nullfs) it builds all the dependencies (except runtime ones) and log it to poudriere/data/logs/testport/jailname/default/mybeautifulporttotest.log).<p/>
 If packages for the dependencies already exists it will use them<p/>
 When all the dependencies are built, packages for them are created so that next time it will be faster.<p/>
 All the dependency phase is done with PREFIX == LOCALBASE.<p/>
-After that it will build the port itself with LOCALBASE != PREFIX and log the build to poudriere_data/logs/testport/jailname/default/mybeautifulporttotest.log<p/>
+After that it will build the port itself with LOCALBASE != PREFIX and log the build to poudriere/data/logs/testport/jailname/default/mybeautifulporttotest.log<p/>
 It will try to: install it, create a package from it, deinstall it, check for cruft left behind and propose the line to add to pkg-plist if needed.<p/>
 It is very easy to extend it so that we can easily add other tests if wanted.</div>
 </div>
@@ -924,8 +924,8 @@ Be also careful to not begin the name of the jail by a number if you are not in 
 <a class="link-ext" href="http://svn.freebsd.org/viewvc/base?view=revision&amp;revision=209820">http://svn.freebsd.org/viewvc/base?view=revision&amp;revision=209820</a></div>
 </div>
 <div class="section">
-<h1 id="x42554753">BUGS</h1> In case of bugs, feel free to fill<p/>
-<a class="link-ext" href="http://fossil.etoilebsd.net/poudriere/reportlist">http://fossil.etoilebsd.net/poudriere/reportlist</a></div>
+<h1 id="x42554753">BUGS</h1> In case of bugs, feel free to file a report:<p/>
+<a class="link-ext" href="https://github.com/freebsd/poudriere/issues">https://github.com/freebsd/poudriere/issues</a></div>
 <div class="section">
 <h1 id="x415554484f5253">AUTHORS</h1> <span class="author">Baptiste Daroussin</span> &#60;bapt@FreeBSD.org&#62; <span class="author">Bryan Drewery</span> &#60;bdrewery@FreeBSD.org&#62;</div>
 <table summary="Document Footer" class="foot" width="100%">
@@ -934,7 +934,7 @@ Be also careful to not begin the name of the jail by a number if you are not in 
 <tbody>
 <tr>
 <td class="foot-date">
-December 18, 2014</td>
+January 28, 2015</td>
 <td class="foot-os" align="right">
 FreeBSD 11.0</td>
 </tr>
