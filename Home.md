@@ -51,7 +51,7 @@ Documentation
 
 # Hacking
 
-To hack on poudriere you first need to use fossil
+To hack on poudriere you first need to use git
 
 and clone the repo:
 
