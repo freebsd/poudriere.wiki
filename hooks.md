@@ -21,6 +21,7 @@ The following hooks currently exist:
 
 | Verison | Hook name | Event   | Description                             | Arguments
 |---------|-----------|---------|-----------------------------------------|----------
+| 3.1.2   | jail      | mount   | Call when jail mounts are performed.    | mntpath
 | 3.1+    | jail      | start   | Called when the master jail starts.     |
 | 3.1+    | jail      | stop    | Called when the master jail is stopped. |
 | 3.1.2   | builder   | start   | Called when a builder jail is created.  | id mntpath
