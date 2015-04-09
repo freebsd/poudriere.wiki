@@ -325,6 +325,10 @@ This specifies which port tree to start/stop the jail with.</dd>
 <dd class="list-tag" style="margin-left: 11.00ex;">
 Apply the specified <i class="arg">patch</i> to the source tree before building the jail.</dd>
 <dt class="list-tag" style="margin-top: 1.00em;">
+<b class="flag">-S</b> <i class="arg">srcpath</i></dt>
+<dd class="list-tag" style="margin-left: 11.00ex;">
+Use the specified <i class="arg">srcpath</i> as the FreeBSD source tree mounted inside the jail.</dd>
+<dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">-t</b> <i class="arg">version</i></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
 instead of upgrading to the latest security fix of the jail version, you can jump to the new specified <i class="arg">version</i>.</dd>
@@ -385,7 +389,7 @@ When used with <b class="flag">-d</b>, only unregister the ports tree without re
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">-m</b> <i class="arg">method</i></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
-When used with <b class="flag">-c</b>, specify which <i class="arg">method</i> to use to create the ports tree. Could be portsnap, git, svn{,+http,+https,+file,+ssh}. The default is portsnap.</dd>
+When used with <b class="flag">-c</b>, specify which <i class="arg">method</i> to use to create the ports tree. Could be portsnap, git, none, svn{,+http,+https,+file,+ssh}. The default is portsnap.</dd>
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">-n</b></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
@@ -957,9 +961,9 @@ As a starter, you may want to copy an existing /var/db/ports/ to /usr/local/etc/
 <h1 id="x434f4d5041544942494c495459">COMPATIBILITY</h1> The <b class="name">poudriere</b> command must be used on a recent version of FreeBSD, i.e. a version which has ZFS &gt;= v15, and a zpool.</div>
 <div class="section">
 <h1 id="x43415645415453">CAVEATS</h1><div class="subsection">
-<h2 id="x4a61696c6e616d65">Jailname</h2> <b class="flag">-j</b> is the name of the jail which will also be the name of the zfs filesystem.<div class="spacer">
+<h2 id="x4a61696c6e616d65">Jailname</h2> <b class="flag">-j</b>, <b class="flag">-z</b> and <b class="flag">-p</b> are all used in the name of the jail.<div class="spacer">
 </div>
-Be careful to respects the names supported by jail(8):<div class="spacer">
+Be careful to respect the names supported by jail(8):<div class="spacer">
 </div>
 <pre style="margin-left: 0.00ex;" class="lit display">
     &quot;This is an arbitrary string that identifies a jail (except it 
