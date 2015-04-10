@@ -1,4 +1,7 @@
 # Release Notes
 
 * [3.1](./release_notes_31)
+  * 3.1.1: Fix pkg(8) crash in 8.4 jails.
   * [3.1.2](./release_notes_312)
+  * 3.1.3: Fix deleting jails when NO_ZFS+TMPFS_ALL used.
+  * [3.1.4](./release_notes_314)
