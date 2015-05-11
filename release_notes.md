@@ -5,3 +5,4 @@
   * [3.1.2](./release_notes_312)
   * 3.1.3: Fix deleting jails when NO_ZFS+TMPFS_ALL used.
   * [3.1.4](./release_notes_314)
+  * [3.1.5](./release_notes_315)
