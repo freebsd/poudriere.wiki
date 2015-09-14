@@ -25,7 +25,7 @@
   - jail -m src: Fix handling of cross-compile by setting proper TARGET/TARGET_ARCH
   - Remove use of SVN mirrors.
   - Fix need_emulation to only check TARGET_ARCH against kern.supported_archs.
-  - Let KEEP_OLD_PACKAGES work on 9.x/8.4 with sort(1) lacking -V [1]
+  - Let KEEP_OLD_PACKAGES work on 9.x/8.4 with sort(1) lacking -V
   - Fix typo in poudriere.8
   - Correct typo in poudriere -p help output
   - options: Override LOCALBASE to prevent pollution from
