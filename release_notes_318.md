@@ -33,3 +33,4 @@
     some helper tools.
   - Avoid SIGINFO crash in startup
   - Support new pkg bootstrap PUBKEY signature format.
+  - Fix crash from 'make showconfig'
