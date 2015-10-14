@@ -9,3 +9,4 @@
   * 3.1.6: jail -m src: Fix asking about removed files
   * [3.1.7](./release_notes_317)
   * [3.1.8](./release_notes_318)
+  * [3.1.9](./release_notes_319)
