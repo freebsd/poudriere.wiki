@@ -62,7 +62,7 @@ This command will cleanup old and unwanted packages</dd>
 <dt class="list-tag" style="margin-top: 1.00em;">
 queue</dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
-This command allows a non-root user to queue <b class="name">poudriere</b> commands.</dd>
+This command allows a non-root user to queue <b class="name">poudriere</b> commands. It is currently <span class="symb">EXPERIMENTAL</span>. Using it requires starting <span class="symb">poudriered</span> via the provided rc script.</dd>
 <dt class="list-tag" style="margin-top: 1.00em;">
 status</dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
@@ -153,7 +153,7 @@ Skip incremental rebuild and sanity checks. Sanity tests are made to check if th
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">-S</b></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
-Don't recrusively rebuild packages affected by other packages requiring incremental rebuild. This is a subset of <b class="flag">-s</b>. This may result in broken packages if the ones they depend on are updated and are not ABI-compatible.</dd>
+Don't recursively rebuild packages affected by other packages requiring incremental rebuild. This is a subset of <b class="flag">-s</b>. This may result in broken packages if the ones they depend on are updated and are not ABI-compatible.</dd>
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">-t</b></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
@@ -243,7 +243,7 @@ Specifies the <i class="arg">name</i> of the jail.</dd>
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">-v</b> <i class="arg">version</i></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
-Specifies which <i class="arg">version</i> of FreeBSD to use in the jail. If you are using method ftp then the <i class="arg">version</i> should in the form of: 9.0-RELEASE. If you are using method csup then the <i class="arg">version</i> should be in the form of cvs branches: RELENG_9 or . for current. If you are using method svn then the <i class="arg">version</i> should be in the form of svn branches: stable/9 or head for current.</dd>
+Specifies which <i class="arg">version</i> of FreeBSD to use in the jail. If you are using method ftp then the <i class="arg">version</i> should in the form of: 9.0-RELEASE. If you are using method svn then the <i class="arg">version</i> should be in the form of svn branches: stable/9 or head for current.</dd>
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">-a</b> <i class="arg">architecture</i></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
@@ -299,10 +299,6 @@ Fetch from given <span class="symb">PATH</span>. Any URL supported by <a class="
 </div>
 Build from source options:<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
 <dt class="list-tag" style="margin-top: 1.00em;">
-<span class="symb">csup</span></dt>
-<dd class="list-tag" style="margin-left: 13.00ex;">
-Use legacy CVS repository.</dd>
-<dt class="list-tag" style="margin-top: 1.00em;">
 <span class="symb">svn</span> <span class="symb">svn+file</span> <span class="symb">svn+http</span> <span class="symb">svn+https</span></dt>
 <dd class="list-tag" style="margin-left: 13.00ex;">
 Use SVN. This will use the <span class="symb">SVN_HOST</span> variable in <i class="file">poudriere.conf</i>.</dd>
@@ -312,6 +308,10 @@ Use SVN. This will use the <span class="symb">SVN_HOST</span> variable in <i cla
 <b class="flag">-f</b> <i class="arg">filesystem</i></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
 Specifies the <i class="arg">filesystem</i> name (${ZPOOL}/jails/filesystem).</dd>
+<dt class="list-tag" style="margin-top: 1.00em;">
+<b class="flag">-K</b> <i class="arg">kernelname</i></dt>
+<dd class="list-tag" style="margin-left: 11.00ex;">
+Install the jail with a kernel. If the <i class="arg">kernelname</i> is an empty string GENERIC will be used. If installing from ftp then the default kernel will be installed what ever the <i class="arg">kernelname</i> value is.</dd>
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">-M</b> <i class="arg">mountpoint</i></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
@@ -409,11 +409,9 @@ Show more verbose output.</dd>
 </dl>
 </div>
 <div class="subsection">
-<h2 id="x74657374706f7274">testport</h2> The specified port will be tested for build and packaging problems. All missing dependencies will first be built in parallel. <span class="env">TRYBROKEN=yes</span> is automatically defined in the environment to test ports marked as <span class="env">BROKEN</span>.<div class="spacer">
-</div>
-There is only 1 subcommand for the testport command.<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
+<h2 id="x74657374706f7274">testport</h2> The specified port will be tested for build and packaging problems. All missing dependencies will first be built in parallel. <span class="env">TRYBROKEN=yes</span> is automatically defined in the environment to test ports marked as <span class="env">BROKEN</span>.<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
 <dt class="list-tag" style="margin-top: 1.00em;">
-<b class="flag">-o</b> <i class="arg">origin</i></dt>
+<b class="flag">-</b>[<span class="opt">o</span>] <i class="arg">origin</i></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
 Specifies an origin in the ports tree</dd>
 </dl>
@@ -467,7 +465,7 @@ Skip incremental rebuild and sanity checks. Sanity tests are made to check if th
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">-S</b></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
-Don't recrusively rebuild packages affected by other packages requiring incremental rebuild. This is a subset of <b class="flag">-s</b>. This may result in broken packages if the ones they depend on are updated and are not ABI-compatible.</dd>
+Don't recursively rebuild packages affected by other packages requiring incremental rebuild. This is a subset of <b class="flag">-s</b>. This may result in broken packages if the ones they depend on are updated and are not ABI-compatible.</dd>
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">-v</b></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
@@ -874,6 +872,12 @@ As a starter, you may want to copy an existing /var/db/ports/ to /usr/local/etc/
 <blockquote style="margin-top: 0.00em;margin-bottom: 0.00em;">
 <div class="display">
 <code class="lit">/usr/local/etc/poudriere.d/&lt;jailname&gt;-&lt;tree&gt;-&lt;setname&gt;-blacklist</code></div>
+</blockquote>
+<div class="spacer">
+</div>
+If QEMU is being used then a special qemu blacklist is also loaded.<blockquote style="margin-top: 0.00em;margin-bottom: 0.00em;">
+<div class="display">
+<code class="lit">/usr/local/etc/poudriere.d/qemu-blacklist</code></div>
 </blockquote>
 </div>
 <div class="subsection">
