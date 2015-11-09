@@ -44,15 +44,6 @@ The first will create a 9.1-RELEASE amd64 jail from the official sets (fetched
 from FREEBSD_HOST) The second will create a current jail using svn and build
 from source for i386.
 
-As poudriere works for both legacy pkg_* and pkgng you need to make it pkgng
-aware: 
-
-```
-mkdir /usr/local/etc/poudriere.d
-echo "WITH_PKG=yes" > /usr/local/etc/poudriere.d/91amd64-make.conf
-echo "WITH_PKG=yes" > /usr/local/etc/poudriere.d/current-make.conf
-```
-
 Create the list of packages you want to see built by poudriere:
 
 In `~/mylist1`
