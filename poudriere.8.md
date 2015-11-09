@@ -962,8 +962,6 @@ If QEMU is being used then a special qemu blacklist is also loaded.<blockquote s
 </div>
 </div>
 <div class="section">
-<h1 id="x434f4d5041544942494c495459">COMPATIBILITY</h1> The <b class="name">poudriere</b> command must be used on a recent version of FreeBSD, i.e. a version which has ZFS &gt;= v15, and a zpool.</div>
-<div class="section">
 <h1 id="x43415645415453">CAVEATS</h1><div class="subsection">
 <h2 id="x4a61696c6e616d65">Jailname</h2> <b class="flag">-j</b>, <b class="flag">-z</b> and <b class="flag">-p</b> are all used in the name of the jail.<div class="spacer">
 </div>
