@@ -28,17 +28,14 @@ These should be fixed in **trunk** and then merged back to **3.0.x** after enoug
 
 ## 3.1
 
-  *  Allow dependency calculation to optionally not exit on first failure. Complex as errors come from many places, reporting all errors at once may be even more complex. (bulk -k)
   *  Convert+import updated `processonelog`
-  *  `options` needs to be jailed.
+  *  `options` needs to be jailed. (#214)
   *  `logclean` to cleanup old logs (bdrewery has started this). Note that not easily possible to show "free space" calc due to this involving mostly hard-links.
   *  Add hook for ports updating, before/after (status ptname path)
-  *  Allow creating jail from existing /usr/src (or other) dir.
-  *  Hooks for jail startup/end to be able to customize jail on-demand, see: https://github.com/davehayes/poudriere/commit/721d19562443d4caa61739203139f0da94e0336c
-  *  New dependency check should move to `Mk/bsd.port.mk`
-  *  "soft exit", "exit when idle" mode, SIGUSR1
-  *  Allow git method for jail
-  *  Auto fix manually running pkg-repo in the atomic dir which breaks the symlink
+  *  Add hook between various stages of startup for profiling
+  *  Allow building from existing /usr/src - currently it skips build.
+  *  Replace dependency checking with new Mk/Scripts version
+  *  "soft exit", "exit when idle" mode, SIGUSR1 (#356)
   *  Missing poudriere.conf/BASEFS checks fail due to not having msg_error defined yet.
   *  Need to run pkgclean automatically during startup. This avoids pkg-repo finding unwanted packages.
      - Needs to be configurable.
@@ -55,11 +52,8 @@ sysctl -n vm.stats.vm.v_inactive_count vm.stats.vm.v_cache_count vm.stats.vm.v_f
 
   *  [rctl(8)](http://www.freebsd.org/cgi/man.cgi?query=rctl&sektion=8&manpath=FreeBSD+9.0-RELEASE) support to limit jail memory usage. This may hurt performance, but will ensure no jail uses all RAM. ulimit -m does not work per-jail, it is only per-process.
   *  Assigning jails cpusets to ensure misbehaving ports don't hog all CPU and only use the expected *1* CPU.
-  *  `build_pkg` startup failure can "crash" a jail and all future builds on it. This can be seen by putting a false a few lines into `build_pkg`
-  *  `build_pkg`: Ports which fail to cleanup (some race where rm -rf dir/ results in "directory not empty" warnings) will cause a jail to fail to cleanup in next build and result in a crashed builder. Ignoring cleanup is not an option as we must rollback the jail on startup to avoid ports affecting later builds. Killing the jail and all processes in it may be enough to fix this. Though the code should work as is now, there seems to be a race or bug with ref counting vnodes. Not tmpfs-specific.
-  *  `build_pkg` crashing near the end and not cleaning up the current build from the queue will later end up with a "Stuck queue bug" because the build was lost and later ports think they still need to build it, but it's not in the queue itself.
   *  Fetch retrying is critical. A major port failing to fetch due to intermittent issues leads to the whole tree being skipped. This probably should be fixed in **Mk/bsd.port.mk** as currently `make checksum` does not retry to fetch on download failure, only checksum failure.
-  *  If poudriere crashes it can leave behind its `ref` jail which confuses **poudriere status** into thinking a build is still running. This is problematic for automated builds. This can be fixed by having poudriere record its pid somewhere and having **status** kill -0 the pid to see if it still running. We could `madvise` the poudriere master process to not get killed in OOM, but a panic could still lead to stale files.
+  *  If poudriere crashes it can leave behind its `ref` jail which confuses **poudriere status** into thinking a build is still running. This is problematic for automated builds. This can be fixed by having poudriere record its pid somewhere and having **status** kill -0 the pid to see if it still running.
 
 ### Poudriered
 
@@ -73,7 +67,7 @@ sysctl -n vm.stats.vm.v_inactive_count vm.stats.vm.v_cache_count vm.stats.vm.v_f
 ## Future
 
   *  Package seeding (download from elsewhere). This must be smart and check remote options/dependencies before downloading and compare to local. If the incremental build will end up deleting it right away then don't download. If we download after sanity then we need to ensure the packages download match what the build actually needs.
-  *  Main stats landing page
+  *  statsd
   *  Start building faster, during compute-deps if possible. I.e., `ports-mgmt/pkg` can build immediately before any dependency checking since it has none. Generalizing this may allow more to build as they are determined to have little dependencies.
   *  Status lacks showing `jail -cu`
   *  Speedup dep calculation more. Original idea here was to detect if ports tree changed and to cache everything. Detecting if the tree changed though is slow with stat(2) all files.
