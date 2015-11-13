@@ -1,8 +1,8 @@
 # Todo and Known Issues
 
-## 3.0
+## Release
 
-These should be fixed in **trunk** and then merged back to **3.0.x** after enough testing.
+These should be fixed in **master** and then merged back to the release branch after enough testing.
 
   *  Possibly a ZFS ports tree issue where the tree is checked out before filesystem created - might have been operator error.
   *  Document hooks
@@ -26,7 +26,7 @@ These should be fixed in **trunk** and then merged back to **3.0.x** after enoug
   *  pkgclean/options MOVED support
   *  Display DEPRECATED ports at end and UNMAINTAINED ports.
 
-## 3.1
+## Next release
 
   *  Convert+import updated `processonelog`
   *  `options` needs to be jailed. (#214)
