@@ -10,7 +10,6 @@
 - The ports 'environment' feature from Mk/Scripts/functions.sh:export_ports_env
   is used for dependency gathering now, which avoids 8 or so fork/execs for
   every make -V call.
--
 
 jail:
   - New -K [KERNCONF] flag to build and install a kernel into the jail.
