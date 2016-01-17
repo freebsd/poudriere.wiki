@@ -19,7 +19,7 @@ Hooks should be installed to _/usr/local/etc/poudriere.d/hooks/HOOKNAME.sh_
 
 The following hooks currently exist:
 
-| Verison | Hook name | Event   | Description                             | Arguments
+| Version | Hook name | Event   | Description                             | Arguments
 |---------|-----------|---------|-----------------------------------------|----------
 | 3.1.10  | jail      | mount   | Called when jail mounts are performed.  | mntpath
 | 3.1+    | jail      | start   | Called when the master jail starts.     |
