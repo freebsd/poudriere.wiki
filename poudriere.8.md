@@ -1,14 +1,26 @@
 <div class="mandoc">
+<table class="head">
+<tbody>
+<tr>
+<td class="head-ltitle">
+POUDRIERE(8)</td>
+<td class="head-vol">
+FreeBSD System Manager's Manual</td>
+<td class="head-rtitle">
+POUDRIERE(8)</td>
+</tr>
+</tbody>
+</table>
 <div class="section">
-<h1 id="x4e414d45">NAME</h1> <b class="name">poudriere</b> &#8212; <span class="desc">bulk package builder and port tester</span></div>
+<h1 id="NAME">NAME</h1> <b class="name">poudriere</b> &#8212; <span class="desc">bulk package builder and port tester</span></div>
 <div class="section">
-<h1 id="x53594e4f50534953">SYNOPSIS</h1><table class="synopsis">
+<h1 id="SYNOPSIS">SYNOPSIS</h1><table class="synopsis">
 <col style="width: 9.00ex;"/>
 <col/>
 <tbody>
 <tr>
 <td>
-poudriere</td>
+<b class="name">poudriere</b></td>
 <td>
 <b class="flag">command</b> <b class="flag">subcommand</b> [<span class="opt"><i class="arg">options</i></span>]</td>
 </tr>
@@ -16,13 +28,13 @@ poudriere</td>
 </table>
 </div>
 <div class="section">
-<h1 id="x4445534352495054494f4e">DESCRIPTION</h1> The <b class="name">poudriere</b> tool is used to build packages from the ports tree. It can also be used to test a single port.</div>
+<h1 id="DESCRIPTION">DESCRIPTION</h1> The <b class="name">poudriere</b> tool is used to build packages from the ports tree. It can also be used to test a single port.</div>
 <div class="section">
-<h1 id="x474c4f42414c204f5054494f4e53">GLOBAL OPTIONS</h1> <b class="name">poudriere</b> accepts a global option:<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
+<h1 id="GLOBAL_OPTIONS">GLOBAL OPTIONS</h1> <b class="name">poudriere</b> accepts a global option:<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">-e</b> <i class="arg">etcdir</i></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
-Path to the directory where poudriere will find its configuration data. See <i class="link-sec"><a class="link-sec" href="#x46494c4553">FILES</a></i> and <i class="link-sec"><a class="link-sec" href="#x454e5649524f4e4d454e54">ENVIRONMENT</a></i> for more information.</dd>
+Path to the directory where poudriere will find its configuration data. See <i class="link-sec"><a class="link-sec" href="#FILES">FILES</a></i> and <i class="link-sec"><a class="link-sec" href="#ENVIRONMENT">ENVIRONMENT</a></i> for more information.</dd>
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">-N</b></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
@@ -30,7 +42,7 @@ Disable color support.</dd>
 </dl>
 </div>
 <div class="section">
-<h1 id="x434f4d4d414e4453">COMMANDS</h1> The first argument to <b class="name">poudriere</b> must be a <b class="flag">command</b> from the following list:<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
+<h1 id="COMMANDS">COMMANDS</h1> The first argument to <b class="name">poudriere</b> must be a <b class="flag">command</b> from the following list:<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
 <dt class="list-tag" style="margin-top: 1.00em;">
 bulk</dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
@@ -74,8 +86,8 @@ Show version of poudriere.</dd>
 </dl>
 </div>
 <div class="section">
-<h1 id="x535542434f4d4d414e4453">SUBCOMMANDS</h1> Here are the list of subcommands and associated options supported by <b class="name">poudriere</b>, sorted by <b class="flag">command</b> order.<div class="subsection">
-<h2 id="x62756c6b">bulk</h2> These subcommands are mutually exclusive.<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
+<h1 id="SUBCOMMANDS">SUBCOMMANDS</h1> Here are the list of subcommands and associated options supported by <b class="name">poudriere</b>, sorted by <b class="flag">command</b> order.<div class="subsection">
+<h2 id="bulk">bulk</h2> These subcommands are mutually exclusive.<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">-a</b></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
@@ -91,7 +103,7 @@ A list of ports can be specified directly.</dd>
 </dl>
 <div class="spacer">
 </div>
-See <i class="link-sec"><a class="link-sec" href="#x435553544f4d49534154494f4e">CUSTOMISATION</a></i> to know how to build binary packages with options that differs from defaults.<div class="spacer">
+See <i class="link-sec"><a class="link-sec" href="#CUSTOMISATION">CUSTOMISATION</a></i> to know how to build binary packages with options that differs from defaults.<div class="spacer">
 </div>
 Here are the options associated with the <b class="flag">bulk</b> command.<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
 <dt class="list-tag" style="margin-top: 1.00em;">
@@ -181,11 +193,11 @@ This will show more information during the build. Specify twice to enable debug 
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">-z</b> <i class="arg">set</i></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
-This specifies which SET to use for the build. See <i class="link-sec"><a class="link-sec" href="#x435553544f4d49534154494f4e">CUSTOMISATION</a></i> for examples of how this is used.</dd>
+This specifies which SET to use for the build. See <i class="link-sec"><a class="link-sec" href="#CUSTOMISATION">CUSTOMISATION</a></i> for examples of how this is used.</dd>
 </dl>
 </div>
 <div class="subsection">
-<h2 id="x6a61696c">jail</h2> These subcommands are mutually exclusive.<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
+<h2 id="jail">jail</h2> These subcommands are mutually exclusive.<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">-c</b></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
@@ -309,10 +321,6 @@ Use SVN. This will use the <span class="symb">SVN_HOST</span> variable in <i cla
 <dd class="list-tag" style="margin-left: 11.00ex;">
 Specifies the <i class="arg">filesystem</i> name (${ZPOOL}/jails/filesystem).</dd>
 <dt class="list-tag" style="margin-top: 1.00em;">
-<b class="flag">-K</b> <i class="arg">kernelname</i></dt>
-<dd class="list-tag" style="margin-left: 11.00ex;">
-Install the jail with a kernel. If the <i class="arg">kernelname</i> is an empty string GENERIC will be used. If installing from ftp then the default kernel will be installed what ever the <i class="arg">kernelname</i> value is.</dd>
-<dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">-M</b> <i class="arg">mountpoint</i></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
 Gives an alternative <i class="arg">mountpoint</i> when creating jail.</dd>
@@ -324,10 +332,6 @@ This specifies which port tree to start/stop the jail with.</dd>
 <b class="flag">-P</b> <i class="arg">patch</i></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
 Apply the specified <i class="arg">patch</i> to the source tree before building the jail.</dd>
-<dt class="list-tag" style="margin-top: 1.00em;">
-<b class="flag">-S</b> <i class="arg">srcpath</i></dt>
-<dd class="list-tag" style="margin-left: 11.00ex;">
-Use the specified <i class="arg">srcpath</i> as the FreeBSD source tree mounted inside the jail.</dd>
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">-t</b> <i class="arg">version</i></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
@@ -343,7 +347,7 @@ Build the native-xbuild target and copy this into the jail. Used exclusively for
 </dl>
 </div>
 <div class="subsection">
-<h2 id="x706f727473">ports</h2> These subcommands are mutually exclusive.<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
+<h2 id="ports">ports</h2> These subcommands are mutually exclusive.<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">-c</b></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
@@ -389,7 +393,7 @@ When used with <b class="flag">-d</b>, only unregister the ports tree without re
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">-m</b> <i class="arg">method</i></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
-When used with <b class="flag">-c</b>, specify which <i class="arg">method</i> to use to create the ports tree. Could be portsnap, git, none, svn{,+http,+https,+file,+ssh}. The default is portsnap.</dd>
+When used with <b class="flag">-c</b>, specify which <i class="arg">method</i> to use to create the ports tree. Could be portsnap, git, svn{,+http,+https,+file,+ssh}. The default is portsnap.</dd>
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">-n</b></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
@@ -409,7 +413,7 @@ Show more verbose output.</dd>
 </dl>
 </div>
 <div class="subsection">
-<h2 id="x74657374706f7274">testport</h2> The specified port will be tested for build and packaging problems. All missing dependencies will first be built in parallel. <span class="env">TRYBROKEN=yes</span> is automatically defined in the environment to test ports marked as <span class="env">BROKEN</span>.<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
+<h2 id="testport">testport</h2> The specified port will be tested for build and packaging problems. All missing dependencies will first be built in parallel. <span class="env">TRYBROKEN=yes</span> is automatically defined in the environment to test ports marked as <span class="env">BROKEN</span>.<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">-</b>[<span class="opt">o</span>] <i class="arg">origin</i></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
@@ -477,11 +481,11 @@ Save WRKDIR on build failure. The WRKDIR will be tarred up into <span class="sym
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">-z</b> <i class="arg">set</i></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
-This specifies which SET to use for the build. See <i class="link-sec"><a class="link-sec" href="#x435553544f4d49534154494f4e">CUSTOMISATION</a></i> for examples of how this is used.</dd>
+This specifies which SET to use for the build. See <i class="link-sec"><a class="link-sec" href="#CUSTOMISATION">CUSTOMISATION</a></i> for examples of how this is used.</dd>
 </dl>
 </div>
 <div class="subsection">
-<h2 id="x64697374636c65616e">distclean</h2> This command accepts the following options:<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
+<h2 id="distclean">distclean</h2> This command accepts the following options:<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">-J</b> <i class="arg">number</i></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
@@ -505,7 +509,7 @@ This will show more information during the build. Specify twice to enable debug 
 </dl>
 </div>
 <div class="subsection">
-<h2 id="x706b67636c65616e">pkgclean</h2> This command is used to delete all packages not specified to build.<div class="spacer">
+<h2 id="pkgclean">pkgclean</h2> This command is used to delete all packages not specified to build.<div class="spacer">
 </div>
 These subcommands are mutually exclusive.<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
 <dt class="list-tag" style="margin-top: 1.00em;">
@@ -563,7 +567,7 @@ SET to use for the packages to inspect.</dd>
 </dl>
 </div>
 <div class="subsection">
-<h2 id="x6f7074696f6e73">options</h2> This command accepts the following parameters:<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
+<h2 id="options">options</h2> This command accepts the following parameters:<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">-f</b> <i class="arg">file</i></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
@@ -607,17 +611,17 @@ Show port options instead of configuring them</dd>
 <dt class="list-tag" style="margin-top: 1.00em;">
 <b class="flag">-z</b> <i class="arg">set</i></dt>
 <dd class="list-tag" style="margin-left: 11.00ex;">
-This specifies which SET to use for the build. See <i class="link-sec"><a class="link-sec" href="#x435553544f4d49534154494f4e">CUSTOMISATION</a></i> for examples of how this is used.</dd>
+This specifies which SET to use for the build. See <i class="link-sec"><a class="link-sec" href="#CUSTOMISATION">CUSTOMISATION</a></i> for examples of how this is used.</dd>
 </dl>
 <div class="spacer">
 </div>
 The <b class="flag">options</b> subcommand can also take the list of ports to configure through command line arguments instead of the using a file list.</div>
 <div class="subsection">
-<h2 id="x7175657565">queue</h2> This command takes a <b class="name">poudriere</b> command in argument.<div class="spacer">
+<h2 id="queue">queue</h2> This command takes a <b class="name">poudriere</b> command in argument.<div class="spacer">
 </div>
 There are no options associated with the <b class="flag">queue</b> command.</div>
 <div class="subsection">
-<h2 id="x737461747573">status</h2> <b class="name">status</b> sorts by SETNAME, PORTSTREE, JAILNAME and then BUILDNAME.<div class="spacer">
+<h2 id="status">status</h2> <b class="name">status</b> sorts by SETNAME, PORTSTREE, JAILNAME and then BUILDNAME.<div class="spacer">
 </div>
 This command accepts the following options:<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
 <dt class="list-tag" style="margin-top: 1.00em;">
@@ -668,7 +672,7 @@ This specifies which SET to filter builds by. Use <span class="symb">0</span> to
 </div>
 </div>
 <div class="section">
-<h1 id="x454e5649524f4e4d454e54">ENVIRONMENT</h1> The <b class="name">poudriere</b> command may use the following environment variable:<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
+<h1 id="ENVIRONMENT">ENVIRONMENT</h1> The <b class="name">poudriere</b> command may use the following environment variable:<dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
 <dt class="list-tag" style="margin-top: 1.00em;">
 <i class="file">POUDRIERE_ETC</i></dt>
 <dd class="list-tag" style="margin-left: 13.00ex;">
@@ -676,7 +680,7 @@ If specified, the path to poudriere's config directory. Defaults to /usr/local/e
 </dl>
 </div>
 <div class="section">
-<h1 id="x46494c4553">FILES</h1><dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
+<h1 id="FILES">FILES</h1><dl style="margin-top: 0.00em;margin-bottom: 0.00em;" class="list list-tag">
 <dt class="list-tag" style="margin-top: 0.00em;">
 <i class="file">POUDRIERE_ETC/poudriere.conf</i></dt>
 <dd class="list-tag" style="margin-left: 44.00ex;">
@@ -692,10 +696,10 @@ This directory contains various configuration files for the different jails.</dd
 </dl>
 </div>
 <div class="section">
-<h1 id="x4558495420535441545553">EXIT STATUS</h1> The <b class="utility">poudriere</b> utility exits&#160;0 on success, and&#160;&gt;0 if an error occurs.</div>
+<h1 id="EXIT_STATUS">EXIT STATUS</h1> The <b class="utility">poudriere</b> utility exits&#160;0 on success, and&#160;&gt;0 if an error occurs.</div>
 <div class="section">
-<h1 id="x4558414d504c4553">EXAMPLES</h1><div class="subsection">
-<h2 id="x62756c6b206275696c64206f662062696e617279207061636b61676573">bulk build of binary packages</h2> This first example provides a guide on how to use <b class="name">poudriere</b> for bulk build packages.<div class="spacer">
+<h1 id="EXAMPLES">EXAMPLES</h1><div class="subsection">
+<h2 id="bulk_build_of_binary_packages">bulk build of binary packages</h2> This first example provides a guide on how to use <b class="name">poudriere</b> for bulk build packages.<div class="spacer">
 </div>
 [Prepare infrastructure]<div class="spacer">
 </div>
@@ -765,7 +769,7 @@ Once the bulk build is over, you can meet your shiny new packages here:<div clas
 </div>
 with 81i386 as the name of the jail.</div>
 <div class="subsection">
-<h2 id="x7465737420612073696e676c6520706f7274">test a single port</h2> This second example show how to use <b class="name">poudriere</b> for a single port.<div class="spacer">
+<h2 id="test_a_single_port">test a single port</h2> This second example show how to use <b class="name">poudriere</b> for a single port.<div class="spacer">
 </div>
 Let's take the example of building a single port;<div class="spacer">
 </div>
@@ -792,8 +796,8 @@ It will try to: install it, create a package from it, deinstall it, check for cr
 It is very easy to extend it so that we can easily add other tests if wanted.</div>
 </div>
 <div class="section">
-<h1 id="x435553544f4d49534154494f4e">CUSTOMISATION</h1> For bulk building, you can customize binary packages produced by <b class="name">poudriere</b> by changing build options port by port, and you can also specify building directives in a make.conf file.<div class="subsection">
-<h2 id="x437573746f6d206275696c64206f7074696f6e73">Custom build options</h2> Before building a package, <b class="name">poudriere</b> can mount a directory containing option files if available. <b class="name">poudriere</b> will check for any of these directories in this order:<div class="spacer">
+<h1 id="CUSTOMISATION">CUSTOMISATION</h1> For bulk building, you can customize binary packages produced by <b class="name">poudriere</b> by changing build options port by port, and you can also specify building directives in a make.conf file.<div class="subsection">
+<h2 id="Custom_build_options">Custom build options</h2> Before building a package, <b class="name">poudriere</b> can mount a directory containing option files if available. <b class="name">poudriere</b> will check for any of these directories in this order:<div class="spacer">
 </div>
 <blockquote style="margin-top: 0.00em;margin-bottom: 0.00em;">
 <div class="display">
@@ -843,7 +847,7 @@ This directory has the usual layout for options: it contains one directory per p
 </div>
 As a starter, you may want to copy an existing /var/db/ports/ to /usr/local/etc/poudriere.d/options.</div>
 <div class="subsection">
-<h2 id="x426c61636b6c69737420706f727473">Blacklist ports</h2> You can also specify a blacklist which will disallow the lists port origins from building on the matched jail. Any of the following are allowed and will all be used in the order shown:<div class="spacer">
+<h2 id="Blacklist_ports">Blacklist ports</h2> You can also specify a blacklist which will disallow the lists port origins from building on the matched jail. Any of the following are allowed and will all be used in the order shown:<div class="spacer">
 </div>
 <blockquote style="margin-top: 0.00em;margin-bottom: 0.00em;">
 <div class="display">
@@ -881,7 +885,7 @@ If QEMU is being used then a special qemu blacklist is also loaded.<blockquote s
 </blockquote>
 </div>
 <div class="subsection">
-<h2 id="x437265617465206f7074696f6e616c20706f756472696572652e636f6e66">Create optional poudriere.conf</h2> You can also specify an optional poudriere.conf that is pulled in depending on the build. Any of the following are allowed and will all be used in the order shown:<div class="spacer">
+<h2 id="Create_optional_poudriere.conf">Create optional poudriere.conf</h2> You can also specify an optional poudriere.conf that is pulled in depending on the build. Any of the following are allowed and will all be used in the order shown:<div class="spacer">
 </div>
 <blockquote style="margin-top: 0.00em;margin-bottom: 0.00em;">
 <div class="display">
@@ -913,7 +917,7 @@ If QEMU is being used then a special qemu blacklist is also loaded.<blockquote s
 </blockquote>
 </div>
 <div class="subsection">
-<h2 id="x437265617465206f7074696f6e616c206d616b652e636f6e66">Create optional make.conf</h2> You can also specify a global make.conf which will be used for all the jails. Any of the following are allowed and will all be used in the order shown:<div class="spacer">
+<h2 id="Create_optional_make.conf">Create optional make.conf</h2> You can also specify a global make.conf which will be used for all the jails. Any of the following are allowed and will all be used in the order shown:<div class="spacer">
 </div>
 <blockquote style="margin-top: 0.00em;margin-bottom: 0.00em;">
 <div class="display">
@@ -945,7 +949,7 @@ If QEMU is being used then a special qemu blacklist is also loaded.<blockquote s
 </blockquote>
 </div>
 <div class="subsection">
-<h2 id="x437265617465206f7074696f6e616c207372632e636f6e66">Create optional src.conf</h2> You can also specify a global src.conf which will be used for building jails with the <b class="flag">jail -c</b> subcommand. Any of the following are allowed and will all be used in the order shown:<div class="spacer">
+<h2 id="Create_optional_src.conf">Create optional src.conf</h2> You can also specify a global src.conf which will be used for building jails with the <b class="flag">jail -c</b> subcommand. Any of the following are allowed and will all be used in the order shown:<div class="spacer">
 </div>
 <blockquote style="margin-top: 0.00em;margin-bottom: 0.00em;">
 <div class="display">
@@ -962,8 +966,8 @@ If QEMU is being used then a special qemu blacklist is also loaded.<blockquote s
 </div>
 </div>
 <div class="section">
-<h1 id="x43415645415453">CAVEATS</h1><div class="subsection">
-<h2 id="x4a61696c6e616d65">Jailname</h2> <b class="flag">-j</b>, <b class="flag">-z</b> and <b class="flag">-p</b> are all used in the name of the jail.<div class="spacer">
+<h1 id="CAVEATS">CAVEATS</h1><div class="subsection">
+<h2 id="Jailname">Jailname</h2> <b class="flag">-j</b>, <b class="flag">-z</b> and <b class="flag">-p</b> are all used in the name of the jail.<div class="spacer">
 </div>
 Be careful to respect the names supported by jail(8):<div class="spacer">
 </div>
@@ -977,10 +981,20 @@ Be also careful to not begin the name of the jail by a number if you are not in 
 <a class="link-ext" href="http://svn.freebsd.org/viewvc/base?view=revision&amp;revision=209820">http://svn.freebsd.org/viewvc/base?view=revision&amp;revision=209820</a></div>
 </div>
 <div class="section">
-<h1 id="x42554753">BUGS</h1> In case of bugs, feel free to file a report:<div class="spacer">
+<h1 id="BUGS">BUGS</h1> In case of bugs, feel free to file a report:<div class="spacer">
 </div>
 <a class="link-ext" href="https://github.com/freebsd/poudriere/issues">https://github.com/freebsd/poudriere/issues</a></div>
 <div class="section">
-<h1 id="x415554484f5253">AUTHORS</h1> <span class="author">Baptiste Daroussin</span> &#10216;bapt@FreeBSD.org&#10217;<br/>
+<h1 id="AUTHORS">AUTHORS</h1> <span class="author">Baptiste Daroussin</span> &#10216;bapt@FreeBSD.org&#10217;<br/>
 <span class="author">Bryan Drewery</span> &#10216;bdrewery@FreeBSD.org&#10217;</div>
+<table class="foot">
+<tbody>
+<tr>
+<td class="foot-date">
+November 9, 2015</td>
+<td class="foot-os">
+FreeBSD 11.0-CURRENT</td>
+</tr>
+</tbody>
+</table>
 </div>
