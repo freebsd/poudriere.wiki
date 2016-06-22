@@ -13,4 +13,5 @@
   * [3.1.10](./release_notes_3110)
   * [3.1.11](./release_notes_3111)
   * 3.1.12: Fix startup error when jail contains special characters such as `:`.
+  * [3.1.13](./release_notes_3113)
 * [3.2](./release_notes_32) [beta]
