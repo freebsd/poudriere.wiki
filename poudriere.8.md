@@ -269,7 +269,7 @@ Pre-built distribution options:<dl style="margin-top: 0.00em;margin-bottom: 0.00
 <dt class="list-tag" style="margin-top: 1.00em;">
 <span class="symb">allbsd</span></dt>
 <dd class="list-tag" style="margin-left: 13.00ex;">
-Use <a class="link-ext" href="www.allbsd.org.">www.allbsd.org.</a></dd>
+Use <a class="link-ext" href="http://www.allbsd.org/">www.allbsd.org</a>.</dd>
 <dt class="list-tag" style="margin-top: 1.00em;">
 <span class="symb">ftp</span> <span class="symb">http</span></dt>
 <dd class="list-tag" style="margin-left: 13.00ex;">
@@ -277,7 +277,7 @@ Fetch from configured <span class="symb">FREEBSD_HOST</span> variable from <i cl
 <dt class="list-tag" style="margin-top: 1.00em;">
 <span class="symb">ftp-archive</span></dt>
 <dd class="list-tag" style="margin-left: 13.00ex;">
-Fetch from <a class="link-ext" href="ftp-archive.freebsd.org.">ftp-archive.freebsd.org.</a></dd>
+Fetch from <a class="link-ext" href="http://ftp-archive.freebsd.org/">ftp-archive.freebsd.org</a>.</dd>
 <dt class="list-tag" style="margin-top: 1.00em;">
 <span class="symb">null</span></dt>
 <dd class="list-tag" style="margin-left: 13.00ex;">
