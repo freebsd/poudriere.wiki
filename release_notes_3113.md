@@ -9,11 +9,11 @@
 - Fix chflags crashing due to empty mount.
 - Poudriere -(j|p|z)<param>: Support without space for poudriere.conf lookups
 - hash_var_name: Quote the pattern to _gsub to avoid globbing local files.
-  This avoids obscure failures that usually relating to ports-mgmt/pkg in the queue
+  This avoids obscure failures that usually relate to ports-mgmt/pkg in the queue
 - Update sh from head @ r296813
 - Jail cleanup chflags rework
 - Fix incorrect handling of mounting null-paths (/nxb-bin issues)
-- Change mount name hashing to use linprocfs since it is longer.
+- Change mount name hashing to use shorter "linprocfs".
 - jail -m src=PATH: Fix usage output
 - jail -v: Note that non-listed methods used the value only for display.
 - bulk: Avoid redundant cleaning message with jailversion cleanup.
