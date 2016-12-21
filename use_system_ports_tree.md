@@ -3,7 +3,7 @@
 Any filesystem is supported as long as it is mounted. To add a custom tree called
 `custom` located at `/ports/custom`:
 
-	# poudriere ports -c -f none -M /ports/custom -p custom
+	# poudriere ports -c -F -f none -M /ports/custom -p custom
 
 To check that everything is correctly working:
 
