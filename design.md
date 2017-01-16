@@ -7,7 +7,7 @@ Poudriere is a port building tool, it has two main frontends:
   * testport
   * bulk
 
-Both are designed to build packages in a clean environment, and is able to handle both the legacy pkg\_install and pkg(8).
+Both are designed to build packages in a clean environment, and are able to handle both the legacy pkg\_install and pkg(8).
 
 The code is written mostly in shell and has very few dependencies outside of the FreeBSD base system.
 
