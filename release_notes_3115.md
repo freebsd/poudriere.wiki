@@ -64,7 +64,7 @@
   - options: Fix harmless warning about fetching arch
   - clean.sh: Fix SIGINFO causing spurious crashes in build_pkg.
   - bulk/status summaries: Fix build time being wildly wrong
-  - Fix very old with handling of ZFS rollback.
+  - Fix very old bug with handling of ZFS rollback.
   - nohang: Fix NFS timezone difference issue. (#401)
   - jail: Use 'http://' protocol for ftp-archive.
   - Add support for USE_TMPFS=no
