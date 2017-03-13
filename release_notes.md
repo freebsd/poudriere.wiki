@@ -15,4 +15,5 @@
   * 3.1.12: Fix startup error when jail contains special characters such as `:`.
   * [3.1.13](./release_notes_3113)
   * 3.1.14: Fix creating /nxb-bin in the root system
+  * [3.1.15](./release_notes_3115)
 * [3.2](./release_notes_32) [beta]
