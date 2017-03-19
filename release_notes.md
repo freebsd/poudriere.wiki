@@ -16,4 +16,5 @@
   * [3.1.13](./release_notes_3113)
   * 3.1.14: Fix creating /nxb-bin in the root system
   * [3.1.15](./release_notes_3115)
+  * [3.1.16](./release_notes_3116)
 * [3.2](./release_notes_32) [beta]
