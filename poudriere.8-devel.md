@@ -65,6 +65,8 @@ The first argument to <b class="Nm">poudriere</b> must be a
   <dt class="It-tag" style="margin-left: -11.00ex;">options</dt>
   <dd class="It-tag">This command allows to configure the options for a given
       port</dd>
+  <dt class="It-tag" style="margin-left: -11.00ex;">logclean</dt>
+  <dd class="It-tag">This command will cleanup old logfiles</dd>
   <dt class="It-tag" style="margin-left: -11.00ex;">distclean</dt>
   <dd class="It-tag">This command will cleanup old distfiles</dd>
   <dt class="It-tag" style="margin-left: -11.00ex;">pkgclean</dt>
@@ -431,6 +433,12 @@ The specified port will be tested for build and packaging problems. All missing
 <div class="Pp"></div>
 Here are the options associated with the <b class="Cm">testport</b> command.
 <dl class="Bl-tag" style="margin-left: 11.00ex;">
+  <dt class="It-tag" style="margin-left: -11.00ex;"><b class="Fl">-B</b>
+    <var class="Ar">name</var></dt>
+  <dd class="It-tag">Specify which buildname to use. By default
+      <var class="Ar">YYYY-MM-DD_HH:MM:SS</var> will be used. This can be used
+      to resume a previous build and use the same log and URL paths. Resuming a
+      build will not retry built/failed/skipped/ignored packages.</dd>
   <dt class="It-tag" style="margin-left: -11.00ex;"><b class="Fl">-c</b></dt>
   <dd class="It-tag">Run make config for the given port.</dd>
   <dt class="It-tag" style="margin-left: -11.00ex;"><b class="Fl">-i</b></dt>
@@ -494,6 +502,26 @@ Here are the options associated with the <b class="Cm">testport</b> command.
   <dd class="It-tag">This specifies which SET to use for the build. See
       <a class="Sx" href="#CUSTOMISATION">CUSTOMISATION</a> for examples of how
       this is used.</dd>
+</dl>
+<h2 class="Ss" id="logclean">logclean</h2>
+<dl class="Bl-tag" style="margin-left: 11.00ex;">
+  <dt class="It-tag" style="margin-left: -11.00ex;"><var class="Ar">days</var></dt>
+  <dd class="It-tag">How many days old of logfiles to keep.</dd>
+</dl>
+<div class="Pp"></div>
+This command accepts the following options:
+<dl class="Bl-tag" style="margin-left: 11.00ex;">
+  <dt class="It-tag" style="margin-left: -11.00ex;"><b class="Fl">-n</b></dt>
+  <dd class="It-tag">Dry run, do not actually delete anything.</dd>
+  <dt class="It-tag" style="margin-left: -11.00ex;"><b class="Fl">-p</b>
+    <var class="Ar">tree</var></dt>
+  <dd class="It-tag">Specifies which ports <var class="Ar">tree</var> to use.
+      This can be specified multiple times to consider multiple tress.</dd>
+  <dt class="It-tag" style="margin-left: -11.00ex;"><b class="Fl">-y</b></dt>
+  <dd class="It-tag">Assume yes, do not confirm and just delete the files.</dd>
+  <dt class="It-tag" style="margin-left: -11.00ex;"><b class="Fl">-v</b></dt>
+  <dd class="It-tag">This will show more information during the build. Specify
+      twice to enable debug output.</dd>
 </dl>
 <h2 class="Ss" id="distclean">distclean</h2>
 This command accepts the following options:
@@ -880,7 +908,7 @@ In case of bugs, feel free to file a report:
 <span class="An">Bryan Drewery</span> &#10216;bdrewery@FreeBSD.org&#10217;</div>
 <table class="foot">
   <tr>
-    <td class="foot-date">March 11, 2017</td>
+    <td class="foot-date">March 30, 2017</td>
     <td class="foot-os">FreeBSD 12.0-CURRENT</td>
   </tr>
 </table>
