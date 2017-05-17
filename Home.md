@@ -34,20 +34,20 @@ then edit it:
 The comments inside the configuration file should be sufficient.
 Documentation
 
-*     See [poudriere(8)](./poudriere.8) or [poudriere-devel(8)](./poudriere.8-devel)
-*     [Release notes](./release_notes).
+* See [poudriere(8)](./poudriere.8) or [poudriere-devel(8)](./poudriere.8-devel)
+* [Release notes](./release_notes).
 
 # How-to...
 
-*     [...create and maintain pkg repositories](./pkg_repos)
-*     [...manage poudriere ports using portshaker](./portshaker)
-*     [...use the generated packages with portmaster](./portmaster)
-*     [...use ccache with poudriere](./ccache)
-*     [...easily generate options](./options)
-*     [...use the system ports tree in poudriere](./use_system_ports_tree)
-*     [...using testport to test ports](./using_testport)
-*     [...enable parallel make (make jobs, make -j)] (./allow_make_jobs)
-*     [...use hooks to control the build](./hooks)
+* [...create and maintain pkg repositories](./pkg_repos)
+* [...manage poudriere ports using portshaker](./portshaker)
+* [...use the generated packages with portmaster](./portmaster)
+* [...use ccache with poudriere](./ccache)
+* [...easily generate options](./options)
+* [...use the system ports tree in poudriere](./use_system_ports_tree)
+* [...using testport to test ports](./using_testport)
+* [...enable parallel make (make jobs, make -j)](./allow_make_jobs)
+* [...use hooks to control the build](./hooks)
 
 # Hacking
 
