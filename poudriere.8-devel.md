@@ -360,9 +360,15 @@ Here are the options associated with the <b class="Cm">jail</b> command.
     <var class="Ar">set</var></dt>
   <dd class="It-tag">This specifies which SET to start/stop the jail with.</dd>
   <dt class="It-tag" style="margin-left: -11.00ex;"><b class="Fl">-x</b></dt>
-  <dd class="It-tag">Build the native-xbuild target and copy this into the jail.
-      Used exclusively for cross building a ports set, typically via qemu-user
-      tools.</dd>
+  <dd class="It-tag">Build the native-xtools target using the host's
+      <i class="Pa">/usr/src</i> tree and copy this into the jail. The use of
+      <i class="Pa">/usr/src</i> is due to a bug in the native-xtools build
+      which does not allow it to be built from the jail's own source. Used
+      exclusively for cross building a ports set, typically via qemu-user
+    tools.</dd>
+  <dt class="It-tag" style="margin-left: -11.00ex;"><b class="Fl">-D</b></dt>
+  <dd class="It-tag">When creating the jail from a git checkout, clone it with
+      the full history instead of a --depth=1.</dd>
 </dl>
 <h2 class="Ss" id="ports">ports</h2>
 These subcommands are mutually exclusive.
@@ -505,8 +511,15 @@ Here are the options associated with the <b class="Cm">testport</b> command.
 </dl>
 <h2 class="Ss" id="logclean">logclean</h2>
 <dl class="Bl-tag" style="margin-left: 11.00ex;">
+  <dt class="It-tag" style="margin-left: -11.00ex;"><b class="Fl">-a</b></dt>
+  <dd class="It-tag">Remove all logfiles matching the filter.</dd>
   <dt class="It-tag" style="margin-left: -11.00ex;"><var class="Ar">days</var></dt>
-  <dd class="It-tag">How many days old of logfiles to keep.</dd>
+  <dd class="It-tag">How many days old of logfiles to keep matching the
+    filter.</dd>
+  <dt class="It-tag" style="margin-left: -11.00ex;"><b class="Fl">-N</b>
+    <var class="Ar">count</var></dt>
+  <dd class="It-tag">How many logfiles to keep matching the filter per
+      jail/tree/set combination.</dd>
 </dl>
 <div class="Pp"></div>
 This command accepts the following options:
@@ -908,7 +921,7 @@ In case of bugs, feel free to file a report:
 <span class="An">Bryan Drewery</span> &#10216;bdrewery@FreeBSD.org&#10217;</div>
 <table class="foot">
   <tr>
-    <td class="foot-date">March 30, 2017</td>
+    <td class="foot-date">March 21, 2017</td>
     <td class="foot-os">FreeBSD 12.0-CURRENT</td>
   </tr>
 </table>
