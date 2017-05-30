@@ -18,4 +18,5 @@
   * [3.1.15](./release_notes_3115)
   * [3.1.16](./release_notes_3116)
   * [3.1.17](./release_notes_3117)
+  * [3.1.18](./release_notes_3118)
 * [3.2](./release_notes_32) [beta]
