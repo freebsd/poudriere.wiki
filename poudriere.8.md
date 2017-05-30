@@ -300,6 +300,9 @@ Here are the options associated with the <b class="Cm">jail</b> command.
     <div class="Pp"></div>
     Build from source options:
     <dl class="Bl-tag" style="margin-left: 13.00ex;">
+      <dt class="It-tag" style="margin-left: -13.00ex;"><b class="Sy">src=PATH</b></dt>
+      <dd class="It-tag">With the <b class="Fl">-b</b> flag, the src tree will
+          be copied into the jail and built.</dd>
       <dt class="It-tag" style="margin-left: -13.00ex;"><b class="Sy">svn</b>
         <b class="Sy">svn+file</b> <b class="Sy">svn+http</b>
         <b class="Sy">svn+https</b></dt>
@@ -332,9 +335,12 @@ Here are the options associated with the <b class="Cm">jail</b> command.
     <var class="Ar">set</var></dt>
   <dd class="It-tag">This specifies which SET to start/stop the jail with.</dd>
   <dt class="It-tag" style="margin-left: -11.00ex;"><b class="Fl">-x</b></dt>
-  <dd class="It-tag">Build the native-xbuild target and copy this into the jail.
-      Used exclusively for cross building a ports set, typically via qemu-user
-      tools.</dd>
+  <dd class="It-tag">Build the native-xtools target using the host's
+      <i class="Pa">/usr/src</i> tree and copy this into the jail. The use of
+      <i class="Pa">/usr/src</i> is due to a bug in the native-xtools build
+      which does not allow it to be built from the jail's own source. Used
+      exclusively for cross building a ports set, typically via qemu-user
+    tools.</dd>
 </dl>
 <h2 class="Ss" id="ports">ports</h2>
 These subcommands are mutually exclusive.
