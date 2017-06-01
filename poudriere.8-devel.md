@@ -561,8 +561,10 @@ This command is used to delete all packages not specified to build.
 <div class="Pp"></div>
 These subcommands are mutually exclusive.
 <dl class="Bl-tag" style="margin-left: 11.00ex;">
+  <dt class="It-tag" style="margin-left: -11.00ex;"><b class="Fl">-A</b></dt>
+  <dd class="It-tag">Remove all packages.</dd>
   <dt class="It-tag" style="margin-left: -11.00ex;"><b class="Fl">-a</b></dt>
-  <dd class="It-tag">Keep all ports in the tree.</dd>
+  <dd class="It-tag">Keep all known ports in the tree.</dd>
   <dt class="It-tag" style="margin-left: -11.00ex;"><b class="Fl">-f</b>
     <var class="Ar">file</var></dt>
   <dd class="It-tag">Absolute path to a file which contains the list of ports to
@@ -921,7 +923,7 @@ In case of bugs, feel free to file a report:
 <span class="An">Bryan Drewery</span> &#10216;bdrewery@FreeBSD.org&#10217;</div>
 <table class="foot">
   <tr>
-    <td class="foot-date">March 21, 2017</td>
+    <td class="foot-date">June 1, 2017</td>
     <td class="foot-os">FreeBSD 12.0-CURRENT</td>
   </tr>
 </table>
