@@ -6,11 +6,11 @@
      with -b
    - HTML json jail: Fix 'latest' not populating always.
    - pkgclean: Exit 0 if no packages are left to cleanup.
-   - pkgclean: Fix -a to work properly
-   - err: Don't show 'Error' if exiting 0
-   - bulk/pkgclean: Don't allow specifying '' as a package
+   - pkgclean: -a now deletes all packages (**This is a bug and is fixed in [3.1.19](https://github.com/freebsd/poudriere/wiki/release_notes_3119)**)
    - pkgclean -a: Remove pkg repository as well
    - pkgclean -a: Add a note about manually removing the PACKAGES directory
+   - err: Don't show 'Error' if exiting 0
+   - bulk/pkgclean: Don't allow specifying '' as a package
    - Don't fail if 'ulimit -a' fails somehow
    - sh: Use C99 to build sh as head does.
    - sh: Update from FreeBSD head @ r318502
