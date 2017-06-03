@@ -895,6 +895,15 @@ You can also specify a global src.conf which will be used for building jails
 <div class="D1"><code class="Li">/usr/local/etc/poudriere.d/src.conf</code></div>
 <div class="D1"><code class="Li">/usr/local/etc/poudriere.d/&lt;setname&gt;-src.conf</code></div>
 <div class="D1"><code class="Li">/usr/local/etc/poudriere.d/&lt;jailname&gt;-src.conf</code></div>
+<h2 class="Ss" id="Create_optional_src-env.conf">Create optional
+  src-env.conf</h2>
+You can also specify a global src-env.conf which will be used for building jails
+  with the <b class="Cm">jail -c</b> subcommand. Any of the following are
+  allowed and will all be used in the order shown:
+<div class="Pp"></div>
+<div class="D1"><code class="Li">/usr/local/etc/poudriere.d/src-env.conf</code></div>
+<div class="D1"><code class="Li">/usr/local/etc/poudriere.d/&lt;setname&gt;-src-env.conf</code></div>
+<div class="D1"><code class="Li">/usr/local/etc/poudriere.d/&lt;jailname&gt;-src-env.conf</code></div>
 <h1 class="Sh" id="CAVEATS">CAVEATS</h1>
 <h2 class="Ss" id="Jailname">Jailname</h2>
 <b class="Fl">-j</b>, <b class="Fl">-z</b> and <b class="Fl">-p</b> are all used
@@ -923,7 +932,7 @@ In case of bugs, feel free to file a report:
 <span class="An">Bryan Drewery</span> &#10216;bdrewery@FreeBSD.org&#10217;</div>
 <table class="foot">
   <tr>
-    <td class="foot-date">June 1, 2017</td>
+    <td class="foot-date">June 3, 2017</td>
     <td class="foot-os">FreeBSD 12.0-CURRENT</td>
   </tr>
 </table>
