@@ -31,5 +31,6 @@ The following hooks currently exist:
 | 3.1+    | pkgbuild  | failed  | Called for failed port builds.          | port pkgname phase
 | 3.1+    | pkgbuild  | success | Called for successful port builds.      | port pkgname
 | 3.2+    | pkgclean  | done    | Called when pkgclean is done.           | deleted_packages (0\|1) built_repository (0\|1)
+| 3.2+    | pkgrepo   | sign    | Called right before pkg-repo is called. | PACKAGES PKG_REPO_SIGNING_KEY PKG_REPO_FROM_HOST PKG_REPO_META_FILE  
 | 3.1+    | bulk      | start   | Called when bulk starts.                |
 | 3.1+    | bulk      | done    | Called when bulk stops.                 | #built #failed #ignored #skipped
