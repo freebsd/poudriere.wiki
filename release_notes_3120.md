@@ -1,8 +1,8 @@
 # Release Notes
 
 ## 3.1.20
- - jail -c: Do not create a filesystem with *-m none* **[may come out #469]**
- - ports -c: Don't try removing a filesystem that was not created **[may come out #469]**
+ - jail -c: Do not create a filesystem with *-m none* **[may come out [#469](https://github.com/freebsd/poudriere/pull/469)]**
+ - ports -c: Don't try removing a filesystem that was not created **[may come out [#469](https://github.com/freebsd/poudriere/pull/469)]**
  - pwait: Fix *kern.randompid* hangs
  - queue: Fix for sending commands to poudriered [not well supported]
  - jail -u: Don't run freebsd-update update for PRERELEASE, STABLE or CURRENT jails.
