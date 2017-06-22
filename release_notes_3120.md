@@ -6,6 +6,7 @@
  - pwait: Fix *kern.randompid* hangs
  - queue: Fix for sending commands to poudriered [not well supported]
  - jail -u: Don't run freebsd-update update for PRERELEASE, STABLE or CURRENT jails.
+ - jail -c -m ftp: Avoid bad number comparison with '12-CURRENT'
  - jail -c: Don't allow creating a jail when its mountpoint already exists
  - XDEV: Attempt to link /usr/bin/makewhatis
  - sh: Update from FreeBSD head r319826
