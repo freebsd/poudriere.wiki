@@ -9,7 +9,9 @@
 - DISTFILES_CACHES may be 'no' to use distfiles/ from ports tree.
 - A cache daemon has been added in, off by default, for experimentation.
 - Switch BUILD_AS_NON_ROOT as default to on.
-- Rewritten dependency lookups to utilize parallelization better
+- Rewritten dependency lookups to utilize parallelization better and avoid more fork/execs.
+  More is fetched from Ports during the initial phase vs continuously querying ports
+  later on.
 - HTML now tracks queued ports
 - HTML now tracked remaining ports with _HTML_TRACK_REMAINING=yes_
 - Limited DEPENDS_ARGS support for py3 slave ports.
