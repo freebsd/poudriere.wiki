@@ -14,6 +14,7 @@
  - jail -u: Only run freebsd-install if needed
  - bulk CHECK_CHANGED_DEPS: Only run `ldconfig -r` once for the entire build rather than for every package.
  - poudriere: Allow _MAKEOBJDIRPREFIX_ from command environment.
+ - jail: Support src-env.conf
  - poudriere: Force umask 022 and allow override with UMASK in poudriere.conf
  - Default RESOLV_CONF to host's /etc/resolv.conf
  - jail -k: Don't force having a portstree for cleanup
