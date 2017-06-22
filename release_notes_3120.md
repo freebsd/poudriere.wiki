@@ -17,8 +17,8 @@
  - Default RESOLV_CONF to host's /etc/resolv.conf
  - jail -k: Don't force having a portstree for cleanup
  - Fix MNAMELEN check consistency (2 different length paths were being used for calculations)
- - Jails: Don't use allow.socket_af, allow.raw_sockets in the no-networking jail.
  - bulk -n: Fix .building directory sticking around on early exit.
+ - Jails: Don't use allow.socket_af, allow.raw_sockets in the no-networking jail.
  - Nested jails:
    - Don't force allow.socket_af, allow.raw_sockets, allow.chflags, allow.sysvipc
    - Check for and error if the follow flags are not enabled:
