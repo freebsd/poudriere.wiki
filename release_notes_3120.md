@@ -21,8 +21,8 @@
  - bulk -n: Fix .building directory sticking around on early exit.
  - Jails: Don't use allow.socket_af, allow.raw_sockets in the no-networking jail.
  - Nested jails:
-   - Don't force allow.socket_af, allow.raw_sockets, allow.chflags, allow.sysvipc
+   - Don't force allow.socket_af, allow.raw_sockets, allow.chflags, and allow.sysvipc
    - Check for and error if the follow flags are not enabled:
-     - enforce_statfs=1, allow.mount, allow.mount.devfs, allow.mount.nullfs, allow.mount.tmpfs
+     - enforce_statfs=1, allow.mount, allow.mount.devfs, allow.mount.nullfs, and allow.mount.tmpfs
      - children.max is not properly exposed in a nested jail and so is not checked.
    - Fix trying to add loopback address in nested jail when there is none.
