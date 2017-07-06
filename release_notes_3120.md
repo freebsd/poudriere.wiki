@@ -11,7 +11,7 @@
  - XDEV: Attempt to link /usr/bin/makewhatis
  - sh: Update from FreeBSD head r319826
  - sh: Enable nofork for clock, dirempty and realpath commands.
- - jail -u: Only run freebsd-install if needed
+ - jail -u: Only run freebsd-update if needed
  - bulk CHECK_CHANGED_DEPS: Only run `ldconfig -r` once for the entire build rather than for every package.
  - poudriere: Allow _MAKEOBJDIRPREFIX_ from command environment.
  - jail: Support src-env.conf
