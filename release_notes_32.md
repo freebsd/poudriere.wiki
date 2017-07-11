@@ -1,5 +1,7 @@
 # Release Notes
 
+**This is a beta release only in ports-mgmt/poudriere-devel currently**
+
 ## 3.2
 
 - New sub-command 'image' which is still in development, for generating
