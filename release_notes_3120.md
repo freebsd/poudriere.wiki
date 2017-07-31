@@ -6,6 +6,7 @@
  - ports -d: Fix some cases where trees were not deleted when expected to be.
    This is only for trees created after this fix.
  - ports -c -F: The -m method is now respected with -F.
+ - bulk/testport: Link a _latest-done_ symlink in the log dir when a build completes.
  - pwait: Fix *kern.randompid* hangs
  - queue: Fix for sending commands to poudriered [not well supported]
  - jail -u: Don't run freebsd-update update for PRERELEASE, STABLE or CURRENT jails.
