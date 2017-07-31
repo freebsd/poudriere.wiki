@@ -9,7 +9,7 @@ To check that everything is correctly working:
 
 	# poudriere ports -l
 	PORTSTREE            METHOD        PATH
-	custom               -             /ports/custom
+	custom               none          /ports/custom
 
 You can now use it with `bulk` and `testport` with the `-p` option:
 
