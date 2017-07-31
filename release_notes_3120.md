@@ -1,7 +1,10 @@
 # Release Notes
 
 ## 3.1.20
- - ports -c: Don't try removing a filesystem that was not created **[may come out [#469](https://github.com/freebsd/poudriere/pull/469)]**
+ - ports -c: Don't try removing a filesystem that was not created
+ - ports -c: Add new '-m null -M path' syntax for system ports trees
+ - ports -d: Fix some cases where trees were not deleted when expected to be.
+   This is only for trees created after this fix.
  - pwait: Fix *kern.randompid* hangs
  - queue: Fix for sending commands to poudriered [not well supported]
  - jail -u: Don't run freebsd-update update for PRERELEASE, STABLE or CURRENT jails.
