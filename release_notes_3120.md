@@ -28,6 +28,7 @@
  - bulk: Store build name in PACKAGES/.buildname
  - jail -x: Add back a default for NXBDESTDIR for older base branches
  - jail -cu -m ftp: Fix jail and mounts lingering on failure.
+ - testport: Fix handling of broken ports.
  - Jails: Don't use allow.socket_af, allow.raw_sockets in the no-networking jail.
  - Nested jails:
    - Don't force allow.socket_af, allow.raw_sockets, allow.chflags, and allow.sysvipc
