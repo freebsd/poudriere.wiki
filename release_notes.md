@@ -20,5 +20,5 @@
   * [3.1.17](./release_notes_3117)
   * [3.1.18](./release_notes_3118) **breaks pkgclean -a**
   * [3.1.19](./release_notes_3119)
-  * [3.1.20](./release_notes_3120) [staged notes]
+  * [3.1.20](./release_notes_3120)
 * [3.2](./release_notes_32) [beta]
