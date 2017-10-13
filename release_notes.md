@@ -21,4 +21,5 @@
   * [3.1.18](./release_notes_3118) **breaks pkgclean -a**
   * [3.1.19](./release_notes_3119)
   * [3.1.20](./release_notes_3120)
+  * 3.1.21: Fix 'clear_dep_fatal_error' function error with bulk -c/-C
 * [3.2](./release_notes_32) [beta]
