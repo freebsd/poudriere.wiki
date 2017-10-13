@@ -47,7 +47,5 @@ The following hooks are mostly only for debugging Poudriere itself and are less 
 | 3.2+    | delete_old_pkgs  | stop  | Called when incremental build checks on existing packages finishes |
 | 3.2+    | start_builders   | start | Called when builders begin populating/starting |
 | 3.2+    | start_builders   | stop  | Called when builders are finished starting |
-| 3.2+    | build_pkg        | start | Called when ports-mgmt/pkg build starts |
-| 3.2+    | build_pkg        | stop  | Called when ports-mgmt/pkg build finishes |
-| 3.2+    | build_queue      | start | Called after ports-mgmt/pkg builds at the start of building the rest of the package queue |
+| 3.2+    | build_queue      | start | Called at the start of building the package queue |
 | 3.2+    | build_queue      | stop  | Called when the package queue is done building |
