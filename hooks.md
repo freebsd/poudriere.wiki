@@ -34,3 +34,20 @@ The following hooks currently exist:
 | 3.2+    | pkgrepo   | sign    | Called right before pkg-repo is called. | PACKAGES PKG_REPO_SIGNING_KEY PKG_REPO_FROM_HOST PKG_REPO_META_FILE  
 | 3.1+    | bulk      | start   | Called when bulk starts.                |
 | 3.1+    | bulk      | done    | Called when bulk stops.                 | #built #failed #ignored #skipped
+
+The following hooks are mostly only for debugging Poudriere itself and are less useful in general:
+
+| Version | Hook name | Event   | Description                             | Arguments
+|---------|-----------|---------|-----------------------------------------|----------
+| 3.2+    | gather_port_vars | start | Called when fetching ports metadata starts |
+| 3.2+    | gather_port_vars | stop  | Called when fetching ports metadata finishes |
+| 3.2+    | compute_deps     | start | Called when dep calculation starts |
+| 3.2+    | compute_deps     | stop  | Called when dep calculation finishes |
+| 3.2+    | delete_old_pkgs  | start | Called when incremental build checks on existing packages starts |
+| 3.2+    | delete_old_pkgs  | stop  | Called when incremental build checks on existing packages finishes |
+| 3.2+    | start_builders   | start | Called when builders begin populating/starting |
+| 3.2+    | start_builders   | stop  | Called when builders are finished starting |
+| 3.2+    | build_pkg        | start | Called when ports-mgmt/pkg build starts |
+| 3.2+    | build_pkg        | stop  | Called when ports-mgmt/pkg build finishes |
+| 3.2+    | build_queue      | start | Called after ports-mgmt/pkg builds at the start of building the rest of the package queue |
+| 3.2+    | build_queue      | stop  | Called when the package queue is done building |
