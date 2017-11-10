@@ -39,7 +39,7 @@
 - Poudriere now uses more builtins in *sh* for optimization.
 - options: -p flag support fixed.
 - options: -a flag support added (for when not using -j).
-- <tree>-<jailname> customized files support added.
+- `<tree>-<jailname>` customized files support added.
 
 jail:
   - New -K [KERNCONF] flag to build and install a kernel into the jail.
