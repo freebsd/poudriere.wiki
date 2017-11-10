@@ -29,12 +29,13 @@
     the expected version.  Note this support is disabled once FLAVORS
     is committed to Ports so expect it to change soon without any kind of
     MOVED entries.
-- FLAVORS support [experimental, needs documentation, syntax may change]
-  - Queued origin like 'devel/libtrue' will build all available FLAVORS.
+  - **Note that when FLAVORS is committed it disables all of this**.
+- FLAVORS support
+  - Queued origin like 'devel/libtrue' will build the default FLAVOR for that port.
   - Queued origin like 'devel/libtrue@TRUTH' will only build the TRUTH flavor.
-  - Queued origin like 'devel/libtrue@-' will only build the first FLAVOR.
+  - Queued origin like 'devel/libtrue@all' will only all FLAVORS for the port.
+  - `bulk -a` will always build all FLAVORS for all ports.
   - FLAVORS support requires ports advertises PORTS_FEATURES+=FLAVORS.
-  - No support is currently committed in ports.
 - PKGNAME now shown in more places for disambiguation.
 - Poudriere now uses more builtins in *sh* for optimization.
 - options: -p flag support fixed.
