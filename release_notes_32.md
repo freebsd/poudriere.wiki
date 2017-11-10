@@ -4,6 +4,10 @@
 
 ## 3.2
 
+- A lot of various tweaks, optimizations and new features for each sub-command that are not documented here. Also see [[release notes|release_notes]] for 3.1.* for bugfixes since 3.1.0.
+- Poudriere now has a limited internal test suite for critical functions and FLAVORS dependency calculations.
+
+Major changes:
 - New sub-command 'image' for generating install images.
 - New sub-command 'logclean' for cleaning up logs.
 - DISTFILES_CACHES may be 'no' to use distfiles/ from ports tree.
@@ -71,5 +75,3 @@ Experimental:
     using a pipe.  This is intended to lessen the jail locking contention,
     allow more easily cleaning up processes, and limiting of TTY.  It is
     still considered experimental.
-
-A lot of various tweaks, optimizations and new features for each sub-command.
