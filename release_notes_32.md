@@ -1,8 +1,6 @@
 # Release Notes
 
-**This is a beta release only in ports-mgmt/poudriere-devel currently**
-
-## 3.2
+## 3.2.0
 
 - A lot of various tweaks, optimizations and new features for each sub-command that are not documented here. Also see [[release notes|release_notes]] for 3.1.* for bugfixes since 3.1.0.
 - Poudriere now has a limited internal test suite for critical functions and FLAVORS dependency calculations.
