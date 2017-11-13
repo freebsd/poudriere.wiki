@@ -10,7 +10,7 @@ Major changes:
 - New sub-command 'logclean' for cleaning up logs.
 - DISTFILES_CACHES may be 'no' to use distfiles/ from ports tree.
 - Switch BUILD_AS_NON_ROOT as default to on.
-  This also requires that 'security.bsd.hardlink_check_uid' and 'security.hardlink_check_gid' are both 0.
+  This also requires that 'security.bsd.hardlink_check_uid' and 'security.bsd.hardlink_check_gid' are both 0.
 - Rewritten dependency lookups to utilize parallelization better and avoid more fork/execs.
   More is fetched from Ports during the initial phase vs continuously querying ports
   later on.
