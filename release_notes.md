@@ -27,6 +27,7 @@
 
 ## 3.2
   * [3.2.0](./release_notes_32)
+  * [3.2.1](./release_notes_321)
 
 ## Devel
 * [3.3](./release_notes_33)
