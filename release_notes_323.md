@@ -1,0 +1,9 @@
+# Release Notes
+
+## 3.2.3
+
+ - bulk: Fix MOVED origin not causing a package rebuild.  This
+   could result in a reverse dependency continuing to rebuild
+   due to a "new dependency" now with FLAVORS support.
+ - jail -c -m null: Fix this to work rather than error about
+   having an existing directory already.
