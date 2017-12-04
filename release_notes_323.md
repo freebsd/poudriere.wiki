@@ -9,3 +9,4 @@
    having an existing directory already.
  - jail -c -m src: Respect existing _/usr/src/.cpignore_
  - jail -c -m null -S: Respect the `-S path` rather than assume the jail has a _/usr/src_.
+ - jail -c -m null: Assert that the jail is populated already.
