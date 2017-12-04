@@ -7,3 +7,4 @@
    due to a "new dependency" now with FLAVORS support.
  - jail -c -m null: Fix this to work rather than error about
    having an existing directory already.
+ - jail -c -m src: Respect existing _/usr/src/.cpignore_
