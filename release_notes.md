@@ -29,6 +29,7 @@
   * [3.2.0](./release_notes_32)
   * [3.2.1](./release_notes_321)
   * 3.2.2: Fix updating of jails.
+  * [3.2.3](./release_notes_323)
 
 ## Devel
 * [3.3](./release_notes_33)
