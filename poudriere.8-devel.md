@@ -444,8 +444,9 @@ Here are the options associated with the <b class="Cm" title="Cm">jail</b>
   <dt class="It-tag" style="margin-left: -16.20ex;"><a class="selflink" href="#S"><b class="Fl" title="Fl" id="S">-S</b></a>
     <var class="Ar" title="Ar">srcpath</var></dt>
   <dd class="It-tag">Use the specified <var class="Ar" title="Ar">srcpath</var>
-      as the <span class="Ux">FreeBSD</span> source tree mounted inside the
-      jail.</dd>
+      as the <span class="Ux">FreeBSD</span> source tree mounted inside the jail
+      or from the host for <b class="Fl" title="Fl">-m</b>
+      <var class="Ar" title="Ar">null</var>.</dd>
   <dt class="It-tag" style="margin-left: -16.20ex;"><a class="selflink" href="#t"><b class="Fl" title="Fl" id="t">-t</b></a>
     <var class="Ar" title="Ar">version</var></dt>
   <dd class="It-tag">instead of upgrading to the latest security fix of the jail
@@ -1142,7 +1143,7 @@ In case of bugs, feel free to file a report:
   &#x27E8;bdrewery@FreeBSD.org&#x27E9;</div>
 <table class="foot">
   <tr>
-    <td class="foot-date">November 8, 2017</td>
+    <td class="foot-date">December 4, 2017</td>
     <td class="foot-os">FreeBSD 12.0-CURRENT</td>
   </tr>
 </table>
