@@ -5,3 +5,4 @@
  - testport: Allow -B to work.
  - testport -n: Repurpose this as dry-run (the old flag was renamed to -P years ago).
  - bulk: Properly error on invalid FLAVOR rather than silently dropping the port from the queue.
+ - Document FLAVORS syntax in poudriere.8
