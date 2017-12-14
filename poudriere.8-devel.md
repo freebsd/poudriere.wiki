@@ -104,6 +104,9 @@ These subcommands are mutually exclusive.
   <dd class="It-tag">A list of ports can be specified directly.</dd>
 </dl>
 <div class="Pp"></div>
+See <a class="Sx" title="Sx" href="#FLAVORS">FLAVORS</a> for supported FLAVORS
+  syntax.
+<div class="Pp"></div>
 See <a class="Sx" title="Sx" href="#CUSTOMISATION">CUSTOMISATION</a> to know how
   to build binary packages with options that differs from defaults.
 <div class="Pp"></div>
@@ -560,9 +563,11 @@ The specified port will be tested for build and packaging problems. All missing
   the environment to test ports marked as
   <code class="Ev" title="Ev">BROKEN</code>.
 <dl class="Bl-tag" style="margin-left: 16.20ex;">
-  <dt class="It-tag" style="margin-left: -16.20ex;"><b class="Fl" title="Fl">-</b>[<span class="Op">o</span>]
+  <dt class="It-tag" style="margin-left: -16.20ex;">[<span class="Op"><b class="Fl" title="Fl">-o</b></span>]
     <var class="Ar" title="Ar">origin</var></dt>
-  <dd class="It-tag">Specifies an origin in the ports tree</dd>
+  <dd class="It-tag">Specifies an origin in the ports tree. See
+      <a class="Sx" title="Sx" href="#FLAVORS">FLAVORS</a> for supported FLAVORS
+      syntax.</dd>
 </dl>
 <div class="Pp"></div>
 Here are the options associated with the <b class="Cm" title="Cm">testport</b>
@@ -609,11 +614,14 @@ Here are the options associated with the <b class="Cm" title="Cm">testport</b>
       the value of the build value.</dd>
   <dt class="It-tag" style="margin-left: -16.20ex;"><a class="selflink" href="#k"><b class="Fl" title="Fl" id="k">-k</b></a></dt>
   <dd class="It-tag">Do not consider failures as fatal. Find all failures.</dd>
-  <dt class="It-tag" style="margin-left: -16.20ex;"><a class="selflink" href="#P"><b class="Fl" title="Fl" id="P">-P</b></a></dt>
-  <dd class="It-tag">Use custom prefix.</dd>
+  <dt class="It-tag" style="margin-left: -16.20ex;"><a class="selflink" href="#n"><b class="Fl" title="Fl" id="n">-n</b></a></dt>
+  <dd class="It-tag">Dry run. Show what would be done, but do not actually build
+      or delete any packages.</dd>
   <dt class="It-tag" style="margin-left: -16.20ex;"><a class="selflink" href="#N"><b class="Fl" title="Fl" id="N">-N</b></a></dt>
   <dd class="It-tag">Do not build package repository or INDEX when build of
       dependencies is completed.</dd>
+  <dt class="It-tag" style="margin-left: -16.20ex;"><a class="selflink" href="#P"><b class="Fl" title="Fl" id="P">-P</b></a></dt>
+  <dd class="It-tag">Use custom prefix.</dd>
   <dt class="It-tag" style="margin-left: -16.20ex;"><a class="selflink" href="#p"><b class="Fl" title="Fl" id="p">-p</b></a>
     <var class="Ar" title="Ar">tree</var></dt>
   <dd class="It-tag">Specifies which ports <var class="Ar" title="Ar">tree</var>
@@ -1003,6 +1011,45 @@ It will try to: install it, create a package from it, deinstall it, check for
   cruft left behind and propose the line to add to pkg-plist if needed.
 <div class="Pp"></div>
 It is very easy to extend it so that we can easily add other tests if wanted.
+<h1 class="Sh" title="Sh" id="FLAVORS"><a class="selflink" href="#FLAVORS">FLAVORS</a></h1>
+<b class="Cm" title="Cm">bulk -a</b> will build all FLAVORS for each port.
+  Otherwise <b class="Cm" title="Cm">bulk</b> and
+  <b class="Cm" title="Cm">testport</b> use the following rules:
+<ul class="Bl-bullet Bl-compact">
+  <li class="It-bullet">A FLAVOR of <b class="Sy" title="Sy">bar</b> for port
+      <i class="Pa" title="Pa">devel/foo</i> is specified as
+      <b class="Sy" title="Sy">devel/foo@bar</b>.</li>
+</ul>
+<div class="Pp"></div>
+If <var class="Va" title="Va">FLAVOR_DEFAULT_ALL</var> is not set, or is set to
+  <b class="Sy" title="Sy">no</b> (the default), in
+  <i class="Pa" title="Pa">poudriere.conf,</i> then:
+<ul class="Bl-bullet Bl-compact">
+  <li class="It-bullet">All FLAVORS for a port, without a specified FLAVOR, will
+      be built using the FLAVOR <b class="Sy" title="Sy">all</b>:
+      <b class="Sy" title="Sy">devel/foo@all</b>.</li>
+  <li class="It-bullet">The first (default) FLAVOR for a port is built by not
+      specifying a FLAVOR: <b class="Sy" title="Sy">devel/foo</b>.</li>
+</ul>
+<div class="Pp"></div>
+If <var class="Va" title="Va">FLAVOR_DEFAULT_ALL</var> is set to
+  <b class="Sy" title="Sy">yes</b> in
+  <i class="Pa" title="Pa">poudriere.conf,</i> then:
+<ul class="Bl-bullet Bl-compact">
+  <li class="It-bullet">All FLAVORS for a port, without a specified FLAVOR, will
+      be built: <b class="Sy" title="Sy">devel/foo</b>.</li>
+  <li class="It-bullet">The first (default) FLAVOR for a port is built by
+      specifying the FLAVOR <b class="Sy" title="Sy">-</b>:
+      <b class="Sy" title="Sy">devel/foo@-</b></li>
+</ul>
+<h2 class="Ss" title="Ss" id="KNOWN_ISSUES"><a class="selflink" href="#KNOWN_ISSUES">KNOWN
+  ISSUES</a></h2>
+<ul class="Bl-bullet">
+  <li class="It-bullet">An invalid FLAVOR for a port will cause an error during
+      dependency calculation.</li>
+  <li class="It-bullet">MOVED entries do not support a source FLAVOR, only a
+      target one.</li>
+</ul>
 <h1 class="Sh" title="Sh" id="CUSTOMISATION"><a class="selflink" href="#CUSTOMISATION">CUSTOMISATION</a></h1>
 For bulk building, you can customize binary packages produced by
   <b class="Nm" title="Nm">poudriere</b> by changing build options port by port,
@@ -1143,7 +1190,7 @@ In case of bugs, feel free to file a report:
   &#x27E8;bdrewery@FreeBSD.org&#x27E9;</div>
 <table class="foot">
   <tr>
-    <td class="foot-date">December 4, 2017</td>
+    <td class="foot-date">December 13, 2017</td>
     <td class="foot-os">FreeBSD 12.0-CURRENT</td>
   </tr>
 </table>
