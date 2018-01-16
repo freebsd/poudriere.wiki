@@ -208,32 +208,41 @@ Here are the options associated with the <b class="Cm" title="Cm">bulk</b>
 <h2 class="Ss" title="Ss" id="image"><a class="selflink" href="#image">image</a></h2>
 WARNING: This is still considered as ALPHA.
 <dl class="Bl-tag" style="margin-left: 19.80ex;">
-  <dt class="It-tag" style="margin-left: -19.80ex;"><a class="selflink" href="#o"><b class="Fl" title="Fl" id="o">-o</b></a>
-    <var class="Ar" title="Ar">outputdir</var></dt>
-  <dd class="It-tag">This argument specifies directory where the resulting image
-      will be created.</dd>
-  <dt class="It-tag" style="margin-left: -19.80ex;"><a class="selflink" href="#j"><b class="Fl" title="Fl" id="j">-j</b></a>
-    <var class="Ar" title="Ar">name</var></dt>
-  <dd class="It-tag">This argument specifies the name of the jail that is
-    used.</dd>
-  <dt class="It-tag" style="margin-left: -19.80ex;"><a class="selflink" href="#p"><b class="Fl" title="Fl" id="p">-p</b></a>
-    <var class="Ar" title="Ar">tree</var></dt>
-  <dd class="It-tag">This argument specifies the name of the ports tree that is
-      used.</dd>
-  <dt class="It-tag" style="margin-left: -19.80ex;"><a class="selflink" href="#z"><b class="Fl" title="Fl" id="z">-z</b></a>
-    <var class="Ar" title="Ar">set</var></dt>
-  <dd class="It-tag">This specifies which SET to use for the build.</dd>
-  <dt class="It-tag" style="margin-left: -19.80ex;"><a class="selflink" href="#s"><b class="Fl" title="Fl" id="s">-s</b></a>
-    <var class="Ar" title="Ar">size</var></dt>
-  <dd class="It-tag">This specifies the maximum size of the image that gets
-      build.</dd>
-  <dt class="It-tag" style="margin-left: -19.80ex;"><a class="selflink" href="#n"><b class="Fl" title="Fl" id="n">-n</b></a>
-    <var class="Ar" title="Ar">name</var></dt>
-  <dd class="It-tag">This specifies the name of the resulting image.</dd>
+  <dt class="It-tag" style="margin-left: -19.80ex;"><a class="selflink" href="#c"><b class="Fl" title="Fl" id="c">-c</b></a>
+    <var class="Ar" title="Ar">overlaydir</var></dt>
+  <dd class="It-tag">This specifies an extra directory whose contents will be
+      copied directly into the final image, starting from the root.</dd>
+  <dt class="It-tag" style="margin-left: -19.80ex;"><a class="selflink" href="#f"><b class="Fl" title="Fl" id="f">-f</b></a>
+    <var class="Ar" title="Ar">packagelist</var></dt>
+  <dd class="It-tag">This specifies a list of packages to be pre-installed in
+      the final image.</dd>
   <dt class="It-tag" style="margin-left: -19.80ex;"><a class="selflink" href="#h"><b class="Fl" title="Fl" id="h">-h</b></a>
     <var class="Ar" title="Ar">hostname</var></dt>
   <dd class="It-tag">This specifies the hostname used for the image. Defaults to
       <var class="Ar" title="Ar">poudriere-image</var>.</dd>
+  <dt class="It-tag" style="margin-left: -19.80ex;"><a class="selflink" href="#j"><b class="Fl" title="Fl" id="j">-j</b></a>
+    <var class="Ar" title="Ar">name</var></dt>
+  <dd class="It-tag">This argument specifies the name of the jail that is
+    used.</dd>
+  <dt class="It-tag" style="margin-left: -19.80ex;"><a class="selflink" href="#m"><b class="Fl" title="Fl" id="m">-m</b></a>
+    <var class="Ar" title="Ar">overlaydir</var></dt>
+  <dd class="It-tag">Build a miniroot image as well (for tar type images), and
+      copy this directory into the miniroot image.</dd>
+  <dt class="It-tag" style="margin-left: -19.80ex;"><a class="selflink" href="#n"><b class="Fl" title="Fl" id="n">-n</b></a>
+    <var class="Ar" title="Ar">name</var></dt>
+  <dd class="It-tag">This specifies the name of the resulting image.</dd>
+  <dt class="It-tag" style="margin-left: -19.80ex;"><a class="selflink" href="#o"><b class="Fl" title="Fl" id="o">-o</b></a>
+    <var class="Ar" title="Ar">outputdir</var></dt>
+  <dd class="It-tag">This argument specifies directory where the resulting image
+      will be created.</dd>
+  <dt class="It-tag" style="margin-left: -19.80ex;"><a class="selflink" href="#p"><b class="Fl" title="Fl" id="p">-p</b></a>
+    <var class="Ar" title="Ar">tree</var></dt>
+  <dd class="It-tag">This argument specifies the name of the ports tree that is
+      used.</dd>
+  <dt class="It-tag" style="margin-left: -19.80ex;"><a class="selflink" href="#s"><b class="Fl" title="Fl" id="s">-s</b></a>
+    <var class="Ar" title="Ar">size</var></dt>
+  <dd class="It-tag">This specifies the maximum size of the image that gets
+      build.</dd>
   <dt class="It-tag" style="margin-left: -19.80ex;"><a class="selflink" href="#t"><b class="Fl" title="Fl" id="t">-t</b></a>
     <var class="Ar" title="Ar">type</var></dt>
   <dd class="It-tag">This specifies the type of image to create:
@@ -275,14 +284,9 @@ WARNING: This is still considered as ALPHA.
     <var class="Ar" title="Ar">excludefile</var></dt>
   <dd class="It-tag">This specifies a list of files to exclude from the final
       image.</dd>
-  <dt class="It-tag" style="margin-left: -19.80ex;"><a class="selflink" href="#f"><b class="Fl" title="Fl" id="f">-f</b></a>
-    <var class="Ar" title="Ar">packagelist</var></dt>
-  <dd class="It-tag">This specifies a list of packages to be pre-installed in
-      the final image.</dd>
-  <dt class="It-tag" style="margin-left: -19.80ex;"><a class="selflink" href="#c"><b class="Fl" title="Fl" id="c">-c</b></a>
-    <var class="Ar" title="Ar">overlaydir</var></dt>
-  <dd class="It-tag">This specifies an extra directory whose contents will be
-      copied directly into the final image, starting from the root.</dd>
+  <dt class="It-tag" style="margin-left: -19.80ex;"><a class="selflink" href="#z"><b class="Fl" title="Fl" id="z">-z</b></a>
+    <var class="Ar" title="Ar">set</var></dt>
+  <dd class="It-tag">This specifies which SET to use for the build.</dd>
 </dl>
 <h2 class="Ss" title="Ss" id="jail"><a class="selflink" href="#jail">jail</a></h2>
 These subcommands are mutually exclusive.
