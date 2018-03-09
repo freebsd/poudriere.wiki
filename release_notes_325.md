@@ -29,3 +29,4 @@
  - Always nullmount /usr/share and /usr/tests since they won't change and are infrequently used.
  - jail -x: Fix error installing /nxb-bin with HEAD host 11 jail
  - Fix double error when a dependency error is found.
+ - testport: Trim away excess '/' as done for bulk and dependencies.
