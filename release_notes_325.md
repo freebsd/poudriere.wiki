@@ -31,3 +31,4 @@
  - Fix double error when a dependency error is found.
  - testport: Trim away excess '/' as done for bulk and dependencies.
  - Fix a dependency lookup bug with FLAVORS by adding a metadata queue.
+ - Fix finding aarch64 binutils for <head after ports r461058.
