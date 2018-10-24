@@ -34,6 +34,7 @@
   * [3.2.5](./release_notes_325)
   * [3.2.6](./release_notes_326)
   * [3.2.7](./release_notes_327)
+  * [3.2.8](./release_notes_328)
 
 ## Devel
 * [3.3](./release_notes_33)
