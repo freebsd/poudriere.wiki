@@ -37,3 +37,4 @@
  - image: Add bytes to bibytes conversion regarding image size (#638)
  - image: Add dump support (#644)
  - Update zsh completion
+ - Fix symlinked `POUDRIERE_DATA` unmount bug.
