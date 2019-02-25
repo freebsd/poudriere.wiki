@@ -38,3 +38,4 @@
  - image: Add dump support (#644)
  - Update zsh completion
  - Fix symlinked `POUDRIERE_DATA` unmount bug. (#654)
+ - bulk/status now show progress for some ports (#658)
