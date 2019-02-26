@@ -1,4 +1,4 @@
-### This page is auto-generated from src/bin/poudriere.8  src/bin/poudriere-bulk.8  src/bin/poudriere-distclean.8  src/bin/poudriere-image.8  src/bin/poudriere-jail.8  src/bin/poudriere-logclean.8  src/bin/poudriere-options.8  src/bin/poudriere-pkgclean.8  src/bin/poudriere-ports.8  src/bin/poudriere-queue.8  src/bin/poudriere-status.8  src/bin/poudriere-testport.8  src/bin/poudriere-version.8
+### This page is auto-generated from src/bin/poudriere-version.8
 <table class="head">
   <tr>
     <td class="head-ltitle">POUDRIERE-VERSION(8)</td>
