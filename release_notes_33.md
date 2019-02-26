@@ -1,6 +1,6 @@
 # Release Notes
 
-## 3.3.0 [WIP]
+## 3.3.0
 
  - poudriere -vv: Show which poudriere.conf files are loaded.
  - timestamp tool rewritten/reworked.
