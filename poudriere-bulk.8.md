@@ -38,11 +38,12 @@ This command makes a ready-to-export package tree, and fills it with binary
   the build.
 <div class="Pp"></div>
 See <a class="Sx" title="Sx" href="#FLAVORS">FLAVORS</a> in
-  <a class="Xr" title="Xr">poudriere(8)</a> for supported FLAVORS syntax.
+  <a class="Xr" title="Xr" href="poudriere.8">poudriere(8)</a> for supported
+  FLAVORS syntax.
 <div class="Pp"></div>
 See <a class="Sx" title="Sx" href="#CUSTOMISATION">CUSTOMISATION</a> in
-  <a class="Xr" title="Xr">poudriere(8)</a> to know how to build binary packages
-  with options that differs from defaults.
+  <a class="Xr" title="Xr" href="poudriere.8">poudriere(8)</a> to know how to
+  build binary packages with options that differs from defaults.
 <div class="Pp"></div>
 Either a subcommand or a list of port origins must be supplied.
 <h1 class="Sh" title="Sh" id="SUBCOMMANDS"><a class="permalink" href="#SUBCOMMANDS">SUBCOMMANDS</a></h1>
@@ -93,11 +94,12 @@ Either a subcommand or a list of port origins must be supplied.
       the value of the build value.</dd>
   <dt><a class="permalink" href="#i"><code class="Fl" title="Fl" id="i">-i</code></a></dt>
   <dd>Interactive mode. Enter jail for interactive testing and automatically
-      cleanup when done. A local <a class="Xr" title="Xr">pkg.conf(5)</a>
-      repository configuration will be installed to
+      cleanup when done. A local
+      <a class="Xr" title="Xr" href="pkg.conf.5">pkg.conf(5)</a> repository
+      configuration will be installed to
       <span class="Pa" title="Pa">LOCALBASE/etc/pkg/repos/local.conf</span> so
-      that <a class="Xr" title="Xr">pkg(8)</a> can be used with any existing
-      packages built for the jail. The <span class="Ux">FreeBSD</span>
+      that <a class="Xr" title="Xr" href="pkg.8">pkg(8)</a> can be used with any
+      existing packages built for the jail. The <span class="Ux">FreeBSD</span>
       repository will be disabled by default.</dd>
   <dt><a class="permalink" href="#I"><code class="Fl" title="Fl" id="I">-I</code></a></dt>
   <dd>Advanced Interactive mode. Leaves jail running with ports installed after
@@ -105,8 +107,8 @@ Either a subcommand or a list of port origins must be supplied.
     <div class="Bd Bd-indent"><code class="Li">poudriere jail -k -j
       JAILNAME.</code></div>
     As with <code class="Fl" title="Fl">-i</code> this will install a
-      <a class="Xr" title="Xr">pkg.conf(5)</a> file for
-      <a class="Xr" title="Xr">pkg(8)</a> usage.</dd>
+      <a class="Xr" title="Xr" href="pkg.conf.5">pkg.conf(5)</a> file for
+      <a class="Xr" title="Xr" href="pkg.8">pkg(8)</a> usage.</dd>
   <dt><a class="permalink" href="#n"><code class="Fl" title="Fl" id="n">-n</code></a></dt>
   <dd>Dry run. Show what would be done, but do not actually build or delete any
       packages.</dd>
@@ -148,23 +150,23 @@ Either a subcommand or a list of port origins must be supplied.
     <var class="Ar" title="Ar">set</var></dt>
   <dd>This specifies which SET to use for the build. See
       <a class="Sx" title="Sx" href="#CUSTOMISATION">CUSTOMISATION</a> in
-      <a class="Xr" title="Xr">poudriere(8)</a> for examples of how this is
-      used.</dd>
+      <a class="Xr" title="Xr" href="poudriere.8">poudriere(8)</a> for examples
+      of how this is used.</dd>
 </dl>
 <h1 class="Sh" title="Sh" id="SEE_ALSO"><a class="permalink" href="#SEE_ALSO">SEE
   ALSO</a></h1>
-<a class="Xr" title="Xr">poudriere(8)</a>,
-  <a class="Xr" title="Xr">poudriere-distclean(8)</a>,
-  <a class="Xr" title="Xr">poudriere-image(8)</a>,
-  <a class="Xr" title="Xr">poudriere-jail(8)</a>,
-  <a class="Xr" title="Xr">poudriere-logclean(8)</a>,
-  <a class="Xr" title="Xr">poudriere-options(8)</a>,
-  <a class="Xr" title="Xr">poudriere-pkgclean(8)</a>,
-  <a class="Xr" title="Xr">poudriere-ports(8)</a>,
-  <a class="Xr" title="Xr">poudriere-queue(8)</a>,
-  <a class="Xr" title="Xr">poudriere-status(8)</a>,
-  <a class="Xr" title="Xr">poudriere-testport(8)</a>,
-  <a class="Xr" title="Xr">poudriere-version(8)</a>
+<a class="Xr" title="Xr" href="poudriere.8">poudriere(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-distclean.8">poudriere-distclean(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-image.8">poudriere-image(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-jail.8">poudriere-jail(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-logclean.8">poudriere-logclean(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-options.8">poudriere-options(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-pkgclean.8">poudriere-pkgclean(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-ports.8">poudriere-ports(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-queue.8">poudriere-queue(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-status.8">poudriere-status(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-testport.8">poudriere-testport(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-version.8">poudriere-version(8)</a>
 <h1 class="Sh" title="Sh" id="AUTHORS"><a class="permalink" href="#AUTHORS">AUTHORS</a></h1>
 <span class="An" title="An">Baptiste Daroussin</span>
   &#x27E8;bapt@FreeBSD.org&#x27E9;

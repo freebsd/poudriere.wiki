@@ -47,49 +47,49 @@ The first argument to <code class="Nm" title="Nm">poudriere</code> must be a
   <code class="Cm" title="Cm">command</code> from the following list:
 <dl class="Bl-tag">
   <dt><a class="permalink" href="#bulk"><code class="Cm" title="Cm" id="bulk">bulk</code></a>
-    (<a class="Xr" title="Xr">poudriere-bulk(8)</a>)</dt>
+    (<a class="Xr" title="Xr" href="poudriere-bulk.8">poudriere-bulk(8)</a>)</dt>
   <dd>This command makes a ready-to-export package tree, and fills it with
       binary packages built from a given list of ports. During the build, hit ^T
       to send <code class="Dv" title="Dv">SIGINFO</code> and show stats and
       progress about the build.</dd>
   <dt><a class="permalink" href="#image"><code class="Cm" title="Cm" id="image">image</code></a>
-    (<a class="Xr" title="Xr">poudriere-image(8)</a>)</dt>
+    (<a class="Xr" title="Xr" href="poudriere-image.8">poudriere-image(8)</a>)</dt>
   <dd>This command creates images.</dd>
   <dt><a class="permalink" href="#jail"><code class="Cm" title="Cm" id="jail">jail</code></a>
-    (<a class="Xr" title="Xr">poudriere-jail(8)</a>)</dt>
+    (<a class="Xr" title="Xr" href="poudriere-jail.8">poudriere-jail(8)</a>)</dt>
   <dd>This command manages the <code class="Nm" title="Nm">poudriere</code>
       jails which are used as different building environments.</dd>
   <dt><a class="permalink" href="#ports"><code class="Cm" title="Cm" id="ports">ports</code></a>
-    (<a class="Xr" title="Xr">poudriere-ports(8)</a>)</dt>
+    (<a class="Xr" title="Xr" href="poudriere-ports.8">poudriere-ports(8)</a>)</dt>
   <dd>This command provides management of different portstrees which will be
       used by <code class="Nm" title="Nm">poudriere</code>.</dd>
   <dt><a class="permalink" href="#testport"><code class="Cm" title="Cm" id="testport">testport</code></a>
-    (<a class="Xr" title="Xr">poudriere-testport(8)</a>)</dt>
+    (<a class="Xr" title="Xr" href="poudriere-testport.8">poudriere-testport(8)</a>)</dt>
   <dd>This command, mainly targeted at ports developers, launches a test on a
       given port (useful before submitting/committing a port).</dd>
   <dt><a class="permalink" href="#options"><code class="Cm" title="Cm" id="options">options</code></a>
-    (<a class="Xr" title="Xr">poudriere-options(8)</a>)</dt>
+    (<a class="Xr" title="Xr" href="poudriere-options.8">poudriere-options(8)</a>)</dt>
   <dd>This command configures the options for a given port</dd>
   <dt><a class="permalink" href="#logclean"><code class="Cm" title="Cm" id="logclean">logclean</code></a>
-    (<a class="Xr" title="Xr">poudriere-logclean(8)</a>)</dt>
+    (<a class="Xr" title="Xr" href="poudriere-logclean.8">poudriere-logclean(8)</a>)</dt>
   <dd>This command will cleanup old logfiles</dd>
   <dt><a class="permalink" href="#distclean"><code class="Cm" title="Cm" id="distclean">distclean</code></a>
-    (<a class="Xr" title="Xr">poudriere-distclean(8)</a>)</dt>
+    (<a class="Xr" title="Xr" href="poudriere-distclean.8">poudriere-distclean(8)</a>)</dt>
   <dd>This command will cleanup old distfiles</dd>
   <dt><a class="permalink" href="#pkgclean"><code class="Cm" title="Cm" id="pkgclean">pkgclean</code></a>
-    (<a class="Xr" title="Xr">poudriere-pkgclean(8)</a>)</dt>
+    (<a class="Xr" title="Xr" href="poudriere-pkgclean.8">poudriere-pkgclean(8)</a>)</dt>
   <dd>This command will cleanup old and unwanted packages</dd>
   <dt><a class="permalink" href="#queue"><code class="Cm" title="Cm" id="queue">queue</code></a>
-    (<a class="Xr" title="Xr">poudriere-queue(8)</a>)</dt>
+    (<a class="Xr" title="Xr" href="poudriere-queue.8">poudriere-queue(8)</a>)</dt>
   <dd>This command allows a non-root user to queue
       <code class="Nm" title="Nm">poudriere</code> commands. It is currently
       <b class="Sy" title="Sy">EXPERIMENTAL</b>. Using it requires starting
       <b class="Sy" title="Sy">poudriered</b> via the provided rc script.</dd>
   <dt><a class="permalink" href="#status"><code class="Cm" title="Cm" id="status">status</code></a>
-    (<a class="Xr" title="Xr">poudriere-status(8)</a>)</dt>
+    (<a class="Xr" title="Xr" href="poudriere-status.8">poudriere-status(8)</a>)</dt>
   <dd>This command shows status of current and previous builds</dd>
   <dt><a class="permalink" href="#version"><code class="Cm" title="Cm" id="version">version</code></a>
-    (<a class="Xr" title="Xr">poudriere-version(8)</a>)</dt>
+    (<a class="Xr" title="Xr" href="poudriere-version.8">poudriere-version(8)</a>)</dt>
   <dd>Show version of <code class="Nm" title="Nm">poudriere</code>.</dd>
 </dl>
 <h1 class="Sh" title="Sh" id="ENVIRONMENT"><a class="permalink" href="#ENVIRONMENT">ENVIRONMENT</a></h1>
@@ -97,14 +97,16 @@ The <code class="Nm" title="Nm">poudriere</code> command may use the following
   environment variable:
 <dl class="Bl-tag">
   <dt><b class="Sy" title="Sy">FETCH_BIND_ADDRESS</b></dt>
-  <dd>The bind address used by <a class="Xr" title="Xr">fetch(1)</a> for
+  <dd>The bind address used by
+      <a class="Xr" title="Xr" href="fetch.1">fetch(1)</a> for
       <code class="Nm" title="Nm">jail</code>. See
-      <a class="Xr" title="Xr">fetch(3)</a> for more details.</dd>
+      <a class="Xr" title="Xr" href="fetch.3">fetch(3)</a> for more
+    details.</dd>
   <dt><b class="Sy" title="Sy">HTTP_PROXY FTP_PROXY</b></dt>
   <dd>The proxy configuration for <code class="Nm" title="Nm">ports</code> and
       <code class="Nm" title="Nm">jail</code>. See
-      <a class="Xr" title="Xr">fetch(3)</a> for other supported proxy
-      environment variables.</dd>
+      <a class="Xr" title="Xr" href="fetch.3">fetch(3)</a> for other supported
+      proxy environment variables.</dd>
   <dt><b class="Sy" title="Sy">MAKEOBJDIRPREFIX</b></dt>
   <dd>Passes through for <code class="Nm" title="Nm">jail</code> builds.</dd>
   <dt><b class="Sy" title="Sy">POUDRIERE_ETC</b></dt>
@@ -415,19 +417,19 @@ For specific hook documentation see:
   <a class="Lk" title="Lk" href="https://github.com/freebsd/poudriere/wiki/hooks">https://github.com/freebsd/poudriere/wiki/hooks</a>
 <h1 class="Sh" title="Sh" id="SEE_ALSO"><a class="permalink" href="#SEE_ALSO">SEE
   ALSO</a></h1>
-<a class="Xr" title="Xr">jail(8)</a>,
-  <a class="Xr" title="Xr">poudriere-bulk(8)</a>,
-  <a class="Xr" title="Xr">poudriere-distclean(8)</a>,
-  <a class="Xr" title="Xr">poudriere-image(8)</a>,
-  <a class="Xr" title="Xr">poudriere-jail(8)</a>,
-  <a class="Xr" title="Xr">poudriere-logclean(8)</a>,
-  <a class="Xr" title="Xr">poudriere-options(8)</a>,
-  <a class="Xr" title="Xr">poudriere-pkgclean(8)</a>,
-  <a class="Xr" title="Xr">poudriere-ports(8)</a>,
-  <a class="Xr" title="Xr">poudriere-queue(8)</a>,
-  <a class="Xr" title="Xr">poudriere-status(8)</a>,
-  <a class="Xr" title="Xr">poudriere-testport(8)</a>,
-  <a class="Xr" title="Xr">poudriere-version(8)</a>
+<a class="Xr" title="Xr" href="jail.8">jail(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-bulk.8">poudriere-bulk(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-distclean.8">poudriere-distclean(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-image.8">poudriere-image(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-jail.8">poudriere-jail(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-logclean.8">poudriere-logclean(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-options.8">poudriere-options(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-pkgclean.8">poudriere-pkgclean(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-ports.8">poudriere-ports(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-queue.8">poudriere-queue(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-status.8">poudriere-status(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-testport.8">poudriere-testport(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-version.8">poudriere-version(8)</a>
 <h1 class="Sh" title="Sh" id="BUGS"><a class="permalink" href="#BUGS">BUGS</a></h1>
 In case of bugs, feel free to file a report:
 <div class="Pp"></div>

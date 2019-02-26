@@ -66,18 +66,18 @@ This command shows status of current and previous builds. The
 </dl>
 <h1 class="Sh" title="Sh" id="SEE_ALSO"><a class="permalink" href="#SEE_ALSO">SEE
   ALSO</a></h1>
-<a class="Xr" title="Xr">poudriere(8)</a>,
-  <a class="Xr" title="Xr">poudriere-bulk(8)</a>,
-  <a class="Xr" title="Xr">poudriere-distclean(8)</a>,
-  <a class="Xr" title="Xr">poudriere-image(8)</a>,
-  <a class="Xr" title="Xr">poudriere-jail(8)</a>,
-  <a class="Xr" title="Xr">poudriere-logclean(8)</a>,
-  <a class="Xr" title="Xr">poudriere-options(8)</a>,
-  <a class="Xr" title="Xr">poudriere-pkgclean(8)</a>,
-  <a class="Xr" title="Xr">poudriere-ports(8)</a>,
-  <a class="Xr" title="Xr">poudriere-queue(8)</a>,
-  <a class="Xr" title="Xr">poudriere-testport(8)</a>,
-  <a class="Xr" title="Xr">poudriere-version(8)</a>
+<a class="Xr" title="Xr" href="poudriere.8">poudriere(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-bulk.8">poudriere-bulk(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-distclean.8">poudriere-distclean(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-image.8">poudriere-image(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-jail.8">poudriere-jail(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-logclean.8">poudriere-logclean(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-options.8">poudriere-options(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-pkgclean.8">poudriere-pkgclean(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-ports.8">poudriere-ports(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-queue.8">poudriere-queue(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-testport.8">poudriere-testport(8)</a>,
+  <a class="Xr" title="Xr" href="poudriere-version.8">poudriere-version(8)</a>
 <h1 class="Sh" title="Sh" id="AUTHORS"><a class="permalink" href="#AUTHORS">AUTHORS</a></h1>
 <span class="An" title="An">Baptiste Daroussin</span>
   &#x27E8;bapt@FreeBSD.org&#x27E9;
