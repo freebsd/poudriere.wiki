@@ -4,3 +4,4 @@
  * Fix status sed/regex error on 11/head.
  * Fix some bogus 'pwait: No such process' warnings.
  * image -t firmware: Fix installation of /usr/local/etc files (#637).
+ * image -f: Fix @flavor support.
