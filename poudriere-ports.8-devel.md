@@ -93,6 +93,22 @@ Except for <code class="Fl" title="Fl">-l</code>, all of the subcommands require
   <dt><a class="permalink" href="#v"><code class="Fl" title="Fl" id="v">-v</code></a></dt>
   <dd>Show more verbose output.</dd>
 </dl>
+<h1 class="Sh" title="Sh" id="ENVIRONMENT"><a class="permalink" href="#ENVIRONMENT">ENVIRONMENT</a></h1>
+The <code class="Nm" title="Nm">port</code> subcommand may use the following
+  environment variables:
+<dl class="Bl-tag">
+  <dt><b class="Sy" title="Sy">FETCH_BIND_ADDRESS</b></dt>
+  <dd>The bind address used by
+      <a class="Xr" title="Xr" href="fetch.1-devel">fetch(1)</a>. See
+      <a class="Xr" title="Xr" href="fetch.3-devel">fetch(3)</a> for more
+      details.</dd>
+  <dt><b class="Sy" title="Sy">HTTP_PROXY HTTP_* http_* FTP_PROXY FTP_* http_*
+    SSL_* NO_PROXY no_proxy</b></dt>
+  <dd>The proxy configuration for
+      <a class="Xr" title="Xr" href="fetch.1-devel">fetch(1)</a>. See
+      <a class="Xr" title="Xr" href="fetch.3-devel">fetch(3)</a> for other
+      supported proxy environment variables.</dd>
+</dl>
 <h1 class="Sh" title="Sh" id="SEE_ALSO"><a class="permalink" href="#SEE_ALSO">SEE
   ALSO</a></h1>
 <a class="Xr" title="Xr" href="poudriere.8-devel">poudriere(8)</a>,
@@ -115,7 +131,7 @@ Except for <code class="Fl" title="Fl">-l</code>, all of the subcommands require
   &#x27E8;bdrewery@FreeBSD.org&#x27E9;</div>
 <table class="foot">
   <tr>
-    <td class="foot-date">November 26, 2018</td>
+    <td class="foot-date">March 4, 2019</td>
     <td class="foot-os">FreeBSD 13.0-CURRENT</td>
   </tr>
 </table>

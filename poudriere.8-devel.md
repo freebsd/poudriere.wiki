@@ -94,21 +94,8 @@ The first argument to <code class="Nm" title="Nm">poudriere</code> must be a
 </dl>
 <h1 class="Sh" title="Sh" id="ENVIRONMENT"><a class="permalink" href="#ENVIRONMENT">ENVIRONMENT</a></h1>
 The <code class="Nm" title="Nm">poudriere</code> command may use the following
-  environment variable:
+  environment variables:
 <dl class="Bl-tag">
-  <dt><b class="Sy" title="Sy">FETCH_BIND_ADDRESS</b></dt>
-  <dd>The bind address used by
-      <a class="Xr" title="Xr" href="fetch.1-devel">fetch(1)</a> for
-      <code class="Nm" title="Nm">jail</code>. See
-      <a class="Xr" title="Xr" href="fetch.3-devel">fetch(3)</a> for more
-      details.</dd>
-  <dt><b class="Sy" title="Sy">HTTP_PROXY FTP_PROXY</b></dt>
-  <dd>The proxy configuration for <code class="Nm" title="Nm">ports</code> and
-      <code class="Nm" title="Nm">jail</code>. See
-      <a class="Xr" title="Xr" href="fetch.3-devel">fetch(3)</a> for other
-      supported proxy environment variables.</dd>
-  <dt><b class="Sy" title="Sy">MAKEOBJDIRPREFIX</b></dt>
-  <dd>Passes through for <code class="Nm" title="Nm">jail</code> builds.</dd>
   <dt><b class="Sy" title="Sy">POUDRIERE_ETC</b></dt>
   <dd>If specified, the path to poudriere's config directory. Defaults to
       <span class="Pa" title="Pa">/usr/local/etc</span>.</dd>
@@ -116,6 +103,30 @@ The <code class="Nm" title="Nm">poudriere</code> command may use the following
   <dd>The umask for files created by
       <code class="Nm" title="Nm">poudriere</code>. Defaults to
       <b class="Sy" title="Sy">022.</b></dd>
+</dl>
+<div class="Pp"></div>
+The <code class="Nm" title="Nm">jail</code> and
+  <code class="Nm" title="Nm">ports</code> subcommands may additionally use the
+  following environment variables:
+<dl class="Bl-tag">
+  <dt><b class="Sy" title="Sy">FETCH_BIND_ADDRESS</b></dt>
+  <dd>The bind address used by
+      <a class="Xr" title="Xr" href="fetch.1-devel">fetch(1)</a>. See
+      <a class="Xr" title="Xr" href="fetch.3-devel">fetch(3)</a> for more
+      details.</dd>
+  <dt><b class="Sy" title="Sy">HTTP_PROXY HTTP_* http_* FTP_PROXY FTP_* http_*
+    SSL_* NO_PROXY no_proxy</b></dt>
+  <dd>The proxy configuration for
+      <a class="Xr" title="Xr" href="fetch.1-devel">fetch(1)</a>. See
+      <a class="Xr" title="Xr" href="fetch.3-devel">fetch(3)</a> for other
+      supported proxy environment variables.</dd>
+</dl>
+<div class="Pp"></div>
+The <code class="Nm" title="Nm">jail</code> subcommand may additionally use the
+  following environment variable:
+<dl class="Bl-tag">
+  <dt><b class="Sy" title="Sy">MAKEOBJDIRPREFIX</b></dt>
+  <dd style="width: auto;">&#x00A0;</dd>
 </dl>
 <h1 class="Sh" title="Sh" id="FILES"><a class="permalink" href="#FILES">FILES</a></h1>
 <dl class="Bl-tag Bl-compact">
@@ -442,7 +453,7 @@ In case of bugs, feel free to file a report:
   &#x27E8;bdrewery@FreeBSD.org&#x27E9;</div>
 <table class="foot">
   <tr>
-    <td class="foot-date">June 19, 2018</td>
+    <td class="foot-date">March 4, 2019</td>
     <td class="foot-os">FreeBSD 13.0-CURRENT</td>
   </tr>
 </table>

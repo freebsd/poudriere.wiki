@@ -118,9 +118,9 @@ Except for <code class="Fl" title="Fl">-l</code>, all of the subcommands require
         </pre>
         </div>
         <div class="Pp"></div>
-        The path will be null-mounted during builds. It will not be copied at
-          the time of running <code class="Nm" title="Nm">jail</code>. Deleting
-          the jail will attempt to revert any files changed by poudriere.</dd>
+        It will not be copied at the time of running
+          <code class="Nm" title="Nm">jail</code>. Deleting the jail will
+          attempt to revert any files changed by poudriere.</dd>
       <dt><b class="Sy" title="Sy">src=PATH</b></dt>
       <dd>Install from the given src directory at
           <b class="Sy" title="Sy">PATH</b>. This directory will not be built
@@ -238,6 +238,24 @@ Be careful to respect the names supported by jail(8):
      may not contain a '.')&quot;
 </pre>
 </div>
+<h1 class="Sh" title="Sh" id="ENVIRONMENT"><a class="permalink" href="#ENVIRONMENT">ENVIRONMENT</a></h1>
+The <code class="Nm" title="Nm">jail</code> subcommand may use the following
+  environment variables:
+<dl class="Bl-tag">
+  <dt><b class="Sy" title="Sy">FETCH_BIND_ADDRESS</b></dt>
+  <dd>The bind address used by
+      <a class="Xr" title="Xr" href="fetch.1-devel">fetch(1)</a>. See
+      <a class="Xr" title="Xr" href="fetch.3-devel">fetch(3)</a> for more
+      details.</dd>
+  <dt><b class="Sy" title="Sy">HTTP_PROXY HTTP_* http_* FTP_PROXY FTP_* http_*
+    SSL_* NO_PROXY no_proxy</b></dt>
+  <dd>The proxy configuration for
+      <a class="Xr" title="Xr" href="fetch.1-devel">fetch(1)</a>. See
+      <a class="Xr" title="Xr" href="fetch.3-devel">fetch(3)</a> for other
+      supported proxy environment variables.</dd>
+  <dt><b class="Sy" title="Sy">MAKEOBJDIRPREFIX</b></dt>
+  <dd style="width: auto;">&#x00A0;</dd>
+</dl>
 <h1 class="Sh" title="Sh" id="SEE_ALSO"><a class="permalink" href="#SEE_ALSO">SEE
   ALSO</a></h1>
 <a class="Xr" title="Xr" href="jail.8-devel">jail(8)</a>,
@@ -261,7 +279,7 @@ Be careful to respect the names supported by jail(8):
   &#x27E8;bdrewery@FreeBSD.org&#x27E9;</div>
 <table class="foot">
   <tr>
-    <td class="foot-date">October 22, 2018</td>
+    <td class="foot-date">March 4, 2019</td>
     <td class="foot-os">FreeBSD 13.0-CURRENT</td>
   </tr>
 </table>
