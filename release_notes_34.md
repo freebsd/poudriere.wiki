@@ -1,6 +1,8 @@
 # Release Notes
 
 ## 3.4.0 [WIP]
+* bulk: IGNORED and BLACKLISTED ports are now trimmed before build. This reduces queue size
+  and avoids building dependencies that are not needed.
 * jail -cu: Stop modifying /etc/login.conf in the jail. This is done at bulk jail startup now.
 * Add DISALLOW_NETWORKING, fixes #689
 * qemu: Add /usr/bin/wc and /usr/bin/head to HLINK_FILES.
