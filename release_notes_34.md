@@ -13,3 +13,4 @@
 * ports -l: Fix error when no ports trees exist yet.
 * testport -c: Fix make.conf not being respected for `make config`.
 * image: Add sleep, ls, and ping to miniroot.
+* ports -u: Add hook 'ports_update done' call.
