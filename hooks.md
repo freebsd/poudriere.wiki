@@ -34,7 +34,7 @@ The following hooks currently exist:
 | 3.2+    | pkgrepo   | sign    | Called right before pkg-repo is called. | PACKAGES PKG_REPO_SIGNING_KEY PKG_REPO_FROM_HOST PKG_REPO_META_FILE  
 | 3.1+    | bulk      | start   | Called when bulk starts.                |
 | 3.1+    | bulk      | done    | Called when bulk stops.                 | #built #failed #ignored #skipped
-| 3.4+    | port_update | done  | Called when ports -u stops.             |
+| 3.4+    | ports_update | done  | Called when ports -u stops.            |
 
 The following hooks are mostly only for debugging Poudriere itself and are less useful in general:
 
