@@ -13,3 +13,4 @@
 * image: Add sleep, ls, and ping to miniroot.
 * ports -u: Add hook 'ports_update done' call.
 * Add status for saving workdir on failure.
+* Expand securelevel check to handle MUTABLE_BASE=schg and TMPFS_WRKDIR/TMPFS_LOCALBASE.
