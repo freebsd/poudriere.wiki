@@ -1,5 +1,7 @@
 # Run poudriere in a jail
 
+This guide is stale. See https://dan.langille.org/2019/10/23/moving-poudriere-from-the-host-into-a-jail/ for 3.x.
+
 > __Warning!__ This can only be done on a 9.X or higher host because it needs recent jail features
 
 __DO NOT DO THIS UNLESS YOU KNOW WHAT YOU ARE DOING__  
