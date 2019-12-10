@@ -16,3 +16,4 @@
 * Expand securelevel check to handle MUTABLE_BASE=schg and TMPFS_WRKDIR/TMPFS_LOCALBASE.
 * bulk/testport: Initial support for ports OVERLAYS
 * testport: Show log info on failure exit
+* Always export `LC_COLLATE=C`
