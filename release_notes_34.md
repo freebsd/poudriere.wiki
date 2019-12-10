@@ -14,3 +14,8 @@
 * ports -u: Add hook 'ports_update done' call.
 * Add status for saving workdir on failure.
 * Expand securelevel check to handle MUTABLE_BASE=schg and TMPFS_WRKDIR/TMPFS_LOCALBASE.
+* bulk/testport: Initial support for ports OVERLAYS
+* testport: Show log info on failure exit
+* jail -d: Don't confirm if the jail doesn't exist
+* jail -c: Fix NO_LIB32 support
+* jail -i: Don't show ports tree info if not requested
