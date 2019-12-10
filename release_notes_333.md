@@ -15,3 +15,6 @@
  - bulk: Fix WRKDIR saving with FLAVOR'd origins
  - Expand securelevel support with `MUTABLE_BASE=schg`
  - jail: Pass MAKEWORLDARGS during installworld too
+ - jail -c: Fix NO_LIB32 support
+ - jail -d: Don't confirm if the jail doesn't exist
+ - jail -i: Don't show ports tree info if not requested
