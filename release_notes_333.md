@@ -14,3 +14,4 @@
  - bulk: Allow overriding default nullfs paths with NULLFS_PATHS.
  - bulk: Fix WRKDIR saving with FLAVOR'd origins
  - Expand securelevel support with `MUTABLE_BASE=schg`
+ - jail: Pass MAKEWORLDARGS during installworld too
