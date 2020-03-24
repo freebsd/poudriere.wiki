@@ -17,3 +17,6 @@
 * bulk/testport: Initial support for ports OVERLAYS
 * testport: Show log info on failure exit
 * Always export `LC_COLLATE=C`
+* testport / bulk -t: Set DEVELOPER in patch phase.
+* image: Make iso images bootable in UEFI
+* Fix html with port named "latest".
