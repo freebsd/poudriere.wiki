@@ -6,7 +6,6 @@
 * jail -cu: Stop modifying /etc/login.conf in the jail. This is done at bulk jail startup now.
 * Add DISALLOW_NETWORKING, fixes #689
 * image: Add zsnapshot imagetype.
-* Fix pkg 1.11 issue with devfs mount.
 * bulk -a: Don't print ports in summary unless -v is used.
 * Show FLAVOR in more places.
 * ports -l: Fix error when no ports trees exist yet.
@@ -17,6 +16,4 @@
 * bulk/testport: Initial support for ports OVERLAYS
 * testport: Show log info on failure exit
 * Always export `LC_COLLATE=C`
-* testport / bulk -t: Set DEVELOPER in patch phase.
 * image: Make iso images bootable in UEFI
-* Fix html with port named "latest".
