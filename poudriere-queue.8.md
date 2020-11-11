@@ -7,44 +7,51 @@
   </tr>
 </table>
 <div class="manual-text">
-<h1 class="Sh" title="Sh" id="NAME"><a class="permalink" href="#NAME">NAME</a></h1>
-<code class="Nm" title="Nm">poudriere-queue</code> &#x2014;
-<div class="Nd" title="Nd">queue poudriere commands</div>
-<h1 class="Sh" title="Sh" id="SYNOPSIS"><a class="permalink" href="#SYNOPSIS">SYNOPSIS</a></h1>
+<section class="Sh">
+<h1 class="Sh" id="NAME"><a class="permalink" href="#NAME">NAME</a></h1>
+<code class="Nm">poudriere-queue</code> &#x2014;
+<div class="Nd">queue poudriere commands</div>
+</section>
+<section class="Sh">
+<h1 class="Sh" id="SYNOPSIS"><a class="permalink" href="#SYNOPSIS">SYNOPSIS</a></h1>
 <table class="Nm">
   <tr>
-    <td><code class="Nm" title="Nm">poudriere</code></td>
-    <td>[<div class="Op"><var class="Ar" title="Ar">poudriere-options</var></div>]
-      <code class="Cm" title="Cm">queue</code>
-      <var class="Ar" title="Ar">command</var>
-      [<div class="Op"><var class="Ar" title="Ar">command-options</var></div>]</td>
+    <td><code class="Nm">poudriere</code></td>
+    <td>[<var class="Ar">poudriere-options</var>] <code class="Cm">queue</code>
+      <var class="Ar">command</var> [<var class="Ar">command-options</var>]</td>
   </tr>
 </table>
-<h1 class="Sh" title="Sh" id="DESCRIPTION"><a class="permalink" href="#DESCRIPTION">DESCRIPTION</a></h1>
+</section>
+<section class="Sh">
+<h1 class="Sh" id="DESCRIPTION"><a class="permalink" href="#DESCRIPTION">DESCRIPTION</a></h1>
 This command allows a non-root user to queue
-  <code class="Nm" title="Nm">poudriere-queue</code> commands. It is currently
-  <b class="Sy" title="Sy">EXPERIMENTAL</b>. Using it requires starting
-  <b class="Sy" title="Sy">poudriered</b> via the provided rc script.
-<h1 class="Sh" title="Sh" id="SEE_ALSO"><a class="permalink" href="#SEE_ALSO">SEE
+  <code class="Nm">poudriere-queue</code> commands. It is currently
+  <b class="Sy">EXPERIMENTAL</b>. Using it requires starting
+  <b class="Sy">poudriered</b> via the provided rc script.
+</section>
+<section class="Sh">
+<h1 class="Sh" id="SEE_ALSO"><a class="permalink" href="#SEE_ALSO">SEE
   ALSO</a></h1>
-<a class="Xr" title="Xr" href="poudriere.8">poudriere(8)</a>,
-  <a class="Xr" title="Xr" href="poudriere-bulk.8">poudriere-bulk(8)</a>,
-  <a class="Xr" title="Xr" href="poudriere-distclean.8">poudriere-distclean(8)</a>,
-  <a class="Xr" title="Xr" href="poudriere-image.8">poudriere-image(8)</a>,
-  <a class="Xr" title="Xr" href="poudriere-jail.8">poudriere-jail(8)</a>,
-  <a class="Xr" title="Xr" href="poudriere-logclean.8">poudriere-logclean(8)</a>,
-  <a class="Xr" title="Xr" href="poudriere-options.8">poudriere-options(8)</a>,
-  <a class="Xr" title="Xr" href="poudriere-pkgclean.8">poudriere-pkgclean(8)</a>,
-  <a class="Xr" title="Xr" href="poudriere-ports.8">poudriere-ports(8)</a>,
-  <a class="Xr" title="Xr" href="poudriere-status.8">poudriere-status(8)</a>,
-  <a class="Xr" title="Xr" href="poudriere-testport.8">poudriere-testport(8)</a>,
-  <a class="Xr" title="Xr" href="poudriere-version.8">poudriere-version(8)</a>
-<h1 class="Sh" title="Sh" id="AUTHORS"><a class="permalink" href="#AUTHORS">AUTHORS</a></h1>
-<span class="An" title="An">Baptiste Daroussin</span>
-  &#x27E8;bapt@FreeBSD.org&#x27E9;
+<a class="Xr" href="poudriere.8">poudriere(8)</a>,
+  <a class="Xr" href="poudriere-bulk.8">poudriere-bulk(8)</a>,
+  <a class="Xr" href="poudriere-distclean.8">poudriere-distclean(8)</a>,
+  <a class="Xr" href="poudriere-image.8">poudriere-image(8)</a>,
+  <a class="Xr" href="poudriere-jail.8">poudriere-jail(8)</a>,
+  <a class="Xr" href="poudriere-logclean.8">poudriere-logclean(8)</a>,
+  <a class="Xr" href="poudriere-options.8">poudriere-options(8)</a>,
+  <a class="Xr" href="poudriere-pkgclean.8">poudriere-pkgclean(8)</a>,
+  <a class="Xr" href="poudriere-ports.8">poudriere-ports(8)</a>,
+  <a class="Xr" href="poudriere-status.8">poudriere-status(8)</a>,
+  <a class="Xr" href="poudriere-testport.8">poudriere-testport(8)</a>,
+  <a class="Xr" href="poudriere-version.8">poudriere-version(8)</a>
+</section>
+<section class="Sh">
+<h1 class="Sh" id="AUTHORS"><a class="permalink" href="#AUTHORS">AUTHORS</a></h1>
+<span class="An">Baptiste Daroussin</span> &#x27E8;bapt@FreeBSD.org&#x27E9;
 <br/>
-<span class="An" title="An">Bryan Drewery</span>
-  &#x27E8;bdrewery@FreeBSD.org&#x27E9;</div>
+<span class="An">Bryan Drewery</span> &#x27E8;bdrewery@FreeBSD.org&#x27E9;
+</section>
+</div>
 <table class="foot">
   <tr>
     <td class="foot-date">March 8, 2018</td>
