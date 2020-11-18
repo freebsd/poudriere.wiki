@@ -24,6 +24,7 @@ The following hooks currently exist:
 | 3.1.10  | jail      | mount   | Called when jail mounts are performed.  | mntpath
 | 3.1+    | jail      | start   | Called when the master jail starts.     |
 | 3.1+    | jail      | stop    | Called when the master jail is stopped. |
+| 3.4+    | jail      | pkgbase | Called after the package base are created | repopath
 | 3.1.2   | builder   | start   | Called when a builder jail is created.  | id mntpath
 | 3.1.2   | builder   | stop    | Called when a builder jail is stopped.  | id mntpath
 | 3.1+    | pkgbuild  | skipped | Called for skipped port builds.         | origin pkgname dependent_origin
