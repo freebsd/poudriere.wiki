@@ -17,3 +17,29 @@
 * testport: Show log info on failure exit
 * Always export `LC_COLLATE=C`
 * image: Make iso images bootable in UEFI
+* ports: move away from portsnap as default
+* zfs rollback: Try harder to rollback snapshots.
+* bulk -n: Don't remove .building dir unless this ran made it
+* common.sh: use new URL for base system
+* jail: Fix git checkout during jail update to operate within SRC_BASE.
+* image: Add -w (swap size) and -b (swap position)
+* image: Support pre and post build scripts
+* image: remove unneeded vfs.root.mountfrom that might cause problems
+* image: Fix usb and usb+mfs
+* image: Add pkgbase support
+* image: Fix loader.efi name for arm and arm64
+* image: Don't install pmbr and gptboot on !x86
+* image: Enable zfs in rc.conf
+* testport: Support overlay
+* jail: Support PKG_REPO_SIGNING_KEY/KERNCONF for pkgbase
+* bulk|testport -i: Mount ports rw
+* jail -u: Fix git not running from the src dir on update
+* MOVED: Support from overlays
+* bulk: Always build repo even if no packages build
+* distclean: Don't delete .hidden files.
+* bulk: Delete FORBIDDEN packages during incremental check.
+* pkgclean: Delete FORBIDDEN packages.
+* bulk: Delete corrupted packages like pkgclean does.
+* bulk -af: Delete unqueued packages like pkgclean.
+* Many test improvements
+* Many fixes for builtin helpers
