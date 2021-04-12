@@ -21,7 +21,6 @@
 * zfs rollback: Try harder to rollback snapshots.
 * bulk -n: Don't remove .building dir unless this ran made it
 * common.sh: use new URL for base system
-* jail: Fix git checkout during jail update to operate within SRC_BASE.
 * image: Add -w (swap size) and -b (swap position)
 * image: Support pre and post build scripts
 * image: remove unneeded vfs.root.mountfrom that might cause problems
@@ -33,7 +32,6 @@
 * testport: Support overlay
 * jail: Support PKG_REPO_SIGNING_KEY/KERNCONF for pkgbase
 * bulk|testport -i: Mount ports rw
-* jail -u: Fix git not running from the src dir on update
 * MOVED: Support from overlays
 * bulk: Always build repo even if no packages build
 * distclean: Don't delete .hidden files.
