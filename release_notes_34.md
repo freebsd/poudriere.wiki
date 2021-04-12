@@ -21,6 +21,7 @@
 * zfs rollback: Try harder to rollback snapshots.
 * bulk -n: Don't remove .building dir unless this ran made it
 * common.sh: use new URL for base system
+* jail: Fix git checkout during jail update to operate within SRC_BASE.
 * image: Add -w (swap size) and -b (swap position)
 * image: Support pre and post build scripts
 * image: remove unneeded vfs.root.mountfrom that might cause problems
@@ -41,3 +42,5 @@
 * bulk -af: Delete unqueued packages like pkgclean.
 * Many test improvements
 * Many fixes for builtin helpers
+* jail -m http|ftp: freebsd-update(8) now uses -b rather than running inside of the jail.
+* clonefs: Fix cpignore handling to not race with other bulks.
