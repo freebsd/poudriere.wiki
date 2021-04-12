@@ -22,4 +22,4 @@
 * jail -cm git: Allow -v to be excluded to default to remote branch
 * ports -u -m git: Support switching branch with -B
 * jail -u -m git: Support switching branch with -t branch
-* jail/ports -m git -u: Allow changing -m/-U when updating.
+* jail/ports -m git -u: Support changing -m/-U when updating
