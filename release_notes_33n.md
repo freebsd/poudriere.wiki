@@ -1,13 +1,12 @@
 # Release Notes
 
 ## 3.3.7
-* ports: move away from portsnap as default
+* ports now defaults to using FreeBSD's git repository for checkout when no method is specified.
 * zfs rollback: Try harder to rollback snapshots.
 * bulk -n: Don't remove .building dir unless this ran made it
 * common.sh: use new URL for base system
 * jail: Fix git checkout during jail update to operate within SRC_BASE.
 * A lot of manpage updates.
-* ports now defaults to using FreeBSD's git repository for checkout when no method is specified.
 * jail: Add support for fetching from artifact.ci.freebsd.org
 * ports -m git: Remove default --single-branch.
 * ports: Support -D to not shallow clone with git
