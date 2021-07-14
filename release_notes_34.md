@@ -45,3 +45,4 @@
 * Many fixes for builtin helpers
 * jail -m http|ftp: freebsd-update(8) now uses -b rather than running inside of the jail.
 * clonefs: Fix cpignore handling to not race with other bulks.
+* bulk: Package notes, and build logs, now include ports top checkout git revision and port dir git revision
