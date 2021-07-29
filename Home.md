@@ -68,10 +68,10 @@ Contributing
 Any of these options are available for contributing:
 
     Open new ticket with patch attached
-    Post link to patch in #poudriere on freenode
+    Post link to patch in #poudriere on EFNet
     Post patch to freebsd-pkg@FreeBSD.org
     Send github Pull Request
 
 Happy FreeBSDing!
 
-Join us on IRC: #poudriere on Freenode 
+Join us on IRC: #poudriere on EFNet
