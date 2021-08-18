@@ -19,6 +19,11 @@
 * ports/jail -m git: Support -U/-v /local/path.
 * jail: Allow poudriere -v to override -q for git/svn
 * jail -cm git: Allow -v to be excluded to default to remote branch
+* misc fixes for pkg-1.17's new PKG_SUFX of .pkg
+* testport: build the repo if -N is not specified
+* Some PORTBUILD_UID/GID fixes and display changes
+* ports -c: Disallow using - in new trees as it causes parsing issues
+* ALLOW_MAKE_JOBS: Explicitly compare to 'yes'
 
 # XXX
 * ports -u -m git: Support switching branch with -B
