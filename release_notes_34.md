@@ -58,3 +58,4 @@
 * CCACHE_DIR_NON_ROOT_SAFE: Chmod /root to 755 to allow non-root to access
 * CCACHE + BUILD_AS_NON_ROOT: Give detailed information on proper setup for this.
   See https://github.com/freebsd/poudriere/commit/8c36dfe5cca92
+* bulk: Rebuild packages with changed ABI
