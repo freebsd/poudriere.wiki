@@ -13,7 +13,7 @@
 * image: Add sleep, ls, and ping to miniroot.
 * ports -u: Add hook 'ports_update done' call.
 * Add status for saving workdir on failure.
-* Expand securelevel check to handle MUTABLE_BASE=schg and TMPFS_WRKDIR/TMPFS_LOCALBASE.
+* Expand securelevel check to handle IMMUTABLE_BASE=schg and TMPFS_WRKDIR/TMPFS_LOCALBASE.
 * bulk/testport: Initial support for ports OVERLAYS
 * testport: Show log info on failure exit
 * Always export `LC_COLLATE=C`
@@ -45,4 +45,16 @@
 * Many fixes for builtin helpers
 * jail -m http|ftp: freebsd-update(8) now uses -b rather than running inside of the jail.
 * clonefs: Fix cpignore handling to not race with other bulks.
-* bulk: Package notes, and build logs, now include ports top checkout git revision and port dir git revision
+* bulk: Package notes, and build logs, now include ports top checkout git revision and port dir git revision.
+  If PKG_REPRODUCIBLE is not set then a timestamp and poudriere's version is also added in.
+* bulk/testport -i: If POUDRIERE_INTERACTIVE_NO_INSTALL is set don't install the packages
+* Allow zstd in WRKDIR_ARCHIVE_FORMAT
+* jail: Automatically set XDEV as needed
+* Rename MUTABLE_BASE to clearer IMMUTABLE_BASE
+* bulk/testport -i: Many improvements and /etc/motd populated with env hints
+* bulk: Rebuild all packages if the pkg bootstrap is missing
+* Disallow /dev/bpf in the jails
+* bulk: Do not process dependencies of IGNORED ports.
+* CCACHE_DIR_NON_ROOT_SAFE: Chmod /root to 755 to allow non-root to access
+* CCACHE + BUILD_AS_NON_ROOT: Give detailed information on proper setup for this.
+  See https://github.com/freebsd/poudriere/commit/8c36dfe5cca92
