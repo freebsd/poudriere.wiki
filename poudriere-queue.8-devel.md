@@ -1,4 +1,4 @@
-### This page is auto-generated from src/bin/poudriere-queue.8
+### This page is auto-generated from src/man/poudriere-queue.8
 <table class="head">
   <tr>
     <td class="head-ltitle">POUDRIERE-QUEUE(8)</td>
@@ -9,23 +9,22 @@
 <div class="manual-text">
 <section class="Sh">
 <h1 class="Sh" id="NAME"><a class="permalink" href="#NAME">NAME</a></h1>
-<code class="Nm">poudriere-queue</code> &#x2014;
+<code class="Nm">poudriere queue</code> &#x2014;
 <div class="Nd">queue poudriere commands</div>
 </section>
 <section class="Sh">
 <h1 class="Sh" id="SYNOPSIS"><a class="permalink" href="#SYNOPSIS">SYNOPSIS</a></h1>
 <table class="Nm">
   <tr>
-    <td><code class="Nm">poudriere</code></td>
-    <td>[<var class="Ar">poudriere-options</var>] <code class="Cm">queue</code>
-      <var class="Ar">command</var> [<var class="Ar">command-options</var>]</td>
+    <td><code class="Nm">poudriere queue</code></td>
+    <td><var class="Ar">command</var>
+      [<var class="Ar">command-options</var>]</td>
   </tr>
 </table>
 </section>
 <section class="Sh">
 <h1 class="Sh" id="DESCRIPTION"><a class="permalink" href="#DESCRIPTION">DESCRIPTION</a></h1>
-This command allows a non-root user to queue
-  <code class="Nm">poudriere-queue</code> commands. It is currently
+This command allows a non-root user to queue poudriere commands. It is currently
   <b class="Sy">EXPERIMENTAL</b>. Using it requires starting
   <b class="Sy">poudriered</b> via the provided rc script.
 </section>
@@ -55,6 +54,6 @@ This command allows a non-root user to queue
 <table class="foot">
   <tr>
     <td class="foot-date">March 8, 2018</td>
-    <td class="foot-os">FreeBSD 13.0-CURRENT</td>
+    <td class="foot-os">FreeBSD 14.0-CURRENT</td>
   </tr>
 </table>

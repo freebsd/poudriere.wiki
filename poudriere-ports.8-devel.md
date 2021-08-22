@@ -1,4 +1,4 @@
-### This page is auto-generated from src/bin/poudriere-ports.8
+### This page is auto-generated from src/man/poudriere-ports.8
 <table class="head">
   <tr>
     <td class="head-ltitle">POUDRIERE-PORTS(8)</td>
@@ -9,23 +9,22 @@
 <div class="manual-text">
 <section class="Sh">
 <h1 class="Sh" id="NAME"><a class="permalink" href="#NAME">NAME</a></h1>
-<code class="Nm">poudriere-ports</code> &#x2014;
+<code class="Nm">poudriere ports</code> &#x2014;
 <div class="Nd">manage ports trees</div>
 </section>
 <section class="Sh">
 <h1 class="Sh" id="SYNOPSIS"><a class="permalink" href="#SYNOPSIS">SYNOPSIS</a></h1>
 <table class="Nm">
   <tr>
-    <td><code class="Nm">poudriere</code></td>
-    <td>[<var class="Ar">poudriere-options</var>] <code class="Cm">ports</code>
-      <var class="Ar">subcommand</var> [<var class="Ar">options</var>]</td>
+    <td><code class="Nm">poudriere ports</code></td>
+    <td><var class="Ar">subcommand</var> [<var class="Ar">options</var>]</td>
   </tr>
 </table>
 </section>
 <section class="Sh">
 <h1 class="Sh" id="DESCRIPTION"><a class="permalink" href="#DESCRIPTION">DESCRIPTION</a></h1>
 This command provides management of different ports trees which will be used by
-  <code class="Nm">poudriere</code>.
+  poudriere.
 <p class="Pp">One subcommand must be supplied.</p>
 </section>
 <section class="Sh">
@@ -49,14 +48,10 @@ Except for <code class="Fl">-l</code>, all of the subcommands require the
   <dt><a class="permalink" href="#B"><code class="Fl" id="B">-B</code></a>
     <var class="Ar">branch</var></dt>
   <dd>Specifies which <var class="Ar">branch</var> to checkout when using the
-      <code class="Cm">svn</code> or <code class="Cm">git</code> methods.
-      (Default: &#x201C;head/master&#x201D;)</dd>
+      <code class="Cm">git</code> or <code class="Cm">svn</code> methods.</dd>
   <dt><a class="permalink" href="#F"><code class="Fl" id="F">-F</code></a></dt>
   <dd>When used with <code class="Fl">-c</code>, only create the needed file
       systems (for ZFS) and directories, but do not populate them.</dd>
-  <dt><a class="permalink" href="#M"><code class="Fl" id="M">-M</code></a>
-    <var class="Ar">mountpoint</var></dt>
-  <dd>Path to the source of a ports tree.</dd>
   <dt><a class="permalink" href="#f"><code class="Fl" id="f">-f</code></a>
     <var class="Ar">filesystem</var></dt>
   <dd>The name of the <var class="Ar">filesystem</var> to create for the ports
@@ -65,22 +60,56 @@ Except for <code class="Fl">-l</code>, all of the subcommands require the
   <dt><a class="permalink" href="#k"><code class="Fl" id="k">-k</code></a></dt>
   <dd>When used with <code class="Fl">-d</code>, only unregister the ports tree
       without removing the files.</dd>
+  <dt><a class="permalink" href="#M"><code class="Fl" id="M">-M</code></a>
+    <var class="Ar">mountpoint</var></dt>
+  <dd>Path to the source of a ports tree.</dd>
   <dt><a class="permalink" href="#m"><code class="Fl" id="m">-m</code></a>
     <var class="Ar">method</var></dt>
-  <dd>When used with <code class="Fl">-c</code>, specify which
-      <var class="Ar">method</var> to use to create the ports tree. Could be
-      <code class="Cm">portsnap</code>, <code class="Cm">git</code>,
-      <code class="Cm">null</code>,
-      <code class="Cm">svn</code><span class="No">{,</span>
-      <code class="Cm">+http</code> ,
-      <code class="Cm">+https</code>,<code class="Cm">+file</code>,<code class="Cm">+ssh</code><span class="No">}.</span>
-      The default is <code class="Cm">portsnap</code>.
+  <dd>Specify which <var class="Ar">method</var> to use to create the ports
+      tree. The default is <code class="Cm">git+https</code>.
     <dl class="Bl-tag">
-      <dt><b class="Sy">null</b></dt>
+      <dt><a class="permalink" href="#portsnap"><code class="Cm" id="portsnap">portsnap</code></a></dt>
+      <dd>Uses <a class="Xr" href="portsnap.8-devel">portsnap(8)</a>
+          (deprecated).</dd>
+      <dt><a class="permalink" href="#null"><code class="Cm" id="null">null</code></a></dt>
       <dd>This option can be used to import an existing directory that already
           contains a manually managed ports tree. The path must be specified
           with <code class="Fl">-M</code> <var class="Ar">path</var>. The path
           will be null-mounted during builds.</dd>
+      <dt><a class="permalink" href="#git"><code class="Cm" id="git">git</code></a>[<code class="Cm">+</code><var class="Ar">protocol</var>]</dt>
+      <dd>Use Git to download the sources.
+        <p class="Pp">Sources will be cloned shallowly unless
+            <code class="Fl">-D</code> is specified.</p>
+        <p class="Pp">Output will mostly be hidden unless
+            <code class="Cm">poudriere -v ports</code>, or
+            <code class="Fl">-v</code>, are used.</p>
+        <p class="Pp">Use the <code class="Fl">-B</code>
+            <var class="Ar">branch</var> parameter to set the branch name. The
+            Git server address is derived from the
+            <var class="Va">GIT_PORTSURL</var> variable in
+            <span class="Pa">poudriere.conf</span>. <code class="Fl">-U</code>
+            <var class="Ar">url</var> may be used to override that value.</p>
+        <p class="Pp">The following protocols are supported:
+            <code class="Cm">git</code> <span class="No">(default),</span>
+            <code class="Cm">+http</code>, <code class="Cm">+https</code>,
+            <code class="Cm">+file</code>, <code class="Cm">+ssh</code>.</p>
+      </dd>
+      <dt><a class="permalink" href="#svn"><code class="Cm" id="svn">svn</code></a>[<code class="Cm">+</code><var class="Ar">protocol</var>]</dt>
+      <dd>Use SVN to download the sources.
+        <p class="Pp">Output will mostly be hidden unless
+            <code class="Cm">poudriere -v ports</code>, or
+            <code class="Fl">-v</code>, are used.</p>
+        <p class="Pp">Use the <code class="Fl">-B</code>
+            <var class="Ar">branch</var> parameter to set the branch name.</p>
+        <p class="Pp">The SVN host address is derived from the
+            <var class="Va">SVN_HOST</var> variable in
+            <span class="Pa">poudriere.conf</span>. <code class="Fl">-U</code>
+            <var class="Ar">url</var> may be used to override that value.</p>
+        <p class="Pp">The following protocols are supported:
+            <code class="Cm">svn</code> <span class="No">(default),</span>
+            <code class="Cm">+http</code>, <code class="Cm">+https</code>,
+            <code class="Cm">+file</code>, <code class="Cm">+ssh</code>.</p>
+      </dd>
     </dl>
   </dd>
   <dt><a class="permalink" href="#n"><code class="Fl" id="n">-n</code></a></dt>
@@ -88,24 +117,71 @@ Except for <code class="Fl">-l</code>, all of the subcommands require the
       the ports tree.</dd>
   <dt><a class="permalink" href="#p"><code class="Fl" id="p">-p</code></a>
     <var class="Ar">name</var></dt>
-  <dd>Specifies the <var class="Ar">name</var> of the ports tree to use.</dd>
+  <dd>Specifies the <var class="Ar">name</var> of the ports tree to use.
+      (Default: &#x201C;<code class="Li">default</code>&#x201D;)</dd>
   <dt><a class="permalink" href="#q"><code class="Fl" id="q">-q</code></a></dt>
   <dd>When used with <code class="Fl">-l</code>, remove the header in the list
       view.</dd>
+  <dt><a class="permalink" href="#U"><code class="Fl" id="U">-U</code></a>
+    <var class="Ar">url</var></dt>
+  <dd>Specifies which url to checkout from when using the
+      <code class="Cm">git</code> or <code class="Cm">svn</code> methods.</dd>
   <dt><a class="permalink" href="#v"><code class="Fl" id="v">-v</code></a></dt>
   <dd>Show more verbose output.</dd>
 </dl>
 </section>
 <section class="Sh">
+<h1 class="Sh" id="EXAMPLES"><a class="permalink" href="#EXAMPLES">EXAMPLES</a></h1>
+<ul class="Bl-item">
+  <li>Creates a new checkout from Git called <b class="Sy">default</b> from
+      FreeBSD's official ports tree branch <b class="Sy">main</b>.
+    <div class="Bd Pp Bd-indent">
+    <pre>
+<code class="Li">#
+</code> <code class="Ic">poudriere ports -c
+</code>
+    </pre>
+    </div>
+  </li>
+  <li>Creates a new checkout from Git called <b class="Sy">quarterly</b> from
+      FreeBSD's official ports tree branch <b class="Sy">2021Q1</b>.
+    <div class="Bd Pp Bd-indent">
+    <pre>
+<code class="Li">#
+</code> <code class="Ic">poudriere ports -c -p quarterly -B 2021Q1
+</code>
+    </pre>
+    </div>
+  </li>
+  <li>Updates ports tree named <b class="Sy">quarterly</b>.
+    <div class="Bd Pp Bd-indent">
+    <pre>
+<code class="Li">#
+</code> <code class="Ic">poudriere ports -u -p quarterly
+</code>
+    </pre>
+    </div>
+  </li>
+  <li>Import a local manually-managed ports tree named <b class="Sy">local</b>
+      from <span class="Pa">/usr/ports</span>.
+    <div class="Bd Pp Bd-indent">
+    <pre>
+<code class="Li">#
+</code> <code class="Ic">poudriere ports -c -p local -m null -M /usr/ports
+</code>
+    </pre>
+    </div>
+  </li>
+</ul>
+</section>
+<section class="Sh">
 <h1 class="Sh" id="ENVIRONMENT"><a class="permalink" href="#ENVIRONMENT">ENVIRONMENT</a></h1>
-The <code class="Nm">port</code> subcommand may use the following environment
-  variables:
 <dl class="Bl-tag">
-  <dt><b class="Sy">FETCH_BIND_ADDRESS</b></dt>
+  <dt><a class="permalink" href="#FETCH_BIND_ADDRESS"><code class="Ev" id="FETCH_BIND_ADDRESS">FETCH_BIND_ADDRESS</code></a></dt>
   <dd>The bind address used by <a class="Xr" href="fetch.1-devel">fetch(1)</a>.
       See <a class="Xr" href="fetch.3-devel">fetch(3)</a> for more details.</dd>
-  <dt><b class="Sy">HTTP_PROXY HTTP_* http_* FTP_PROXY FTP_* http_* SSL_*
-    NO_PROXY no_proxy</b></dt>
+  <dt><a class="permalink" href="#HTTP_PROXY_HTTP_*_http_*_FTP_PROXY_FTP_*_http_*_SSL_*_NO_PROXY_no_proxy"><code class="Ev" id="HTTP_PROXY_HTTP_*_http_*_FTP_PROXY_FTP_*_http_*_SSL_*_NO_PROXY_no_proxy">HTTP_PROXY
+    HTTP_* http_* FTP_PROXY FTP_* http_* SSL_* NO_PROXY no_proxy</code></a></dt>
   <dd>The proxy configuration for
       <a class="Xr" href="fetch.1-devel">fetch(1)</a>. See
       <a class="Xr" href="fetch.3-devel">fetch(3)</a> for other supported proxy
@@ -137,7 +213,7 @@ The <code class="Nm">port</code> subcommand may use the following environment
 </div>
 <table class="foot">
   <tr>
-    <td class="foot-date">March 4, 2019</td>
-    <td class="foot-os">FreeBSD 13.0-CURRENT</td>
+    <td class="foot-date">April 26, 2021</td>
+    <td class="foot-os">FreeBSD 14.0-CURRENT</td>
   </tr>
 </table>

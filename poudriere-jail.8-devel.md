@@ -1,4 +1,4 @@
-### This page is auto-generated from src/bin/poudriere-jail.8
+### This page is auto-generated from src/man/poudriere-jail.8
 <table class="head">
   <tr>
     <td class="head-ltitle">POUDRIERE-JAIL(8)</td>
@@ -9,35 +9,34 @@
 <div class="manual-text">
 <section class="Sh">
 <h1 class="Sh" id="NAME"><a class="permalink" href="#NAME">NAME</a></h1>
-<code class="Nm">poudriere-jail</code> &#x2014;
+<code class="Nm">poudriere jail</code> &#x2014;
 <div class="Nd">manage jails used to build ports</div>
 </section>
 <section class="Sh">
 <h1 class="Sh" id="SYNOPSIS"><a class="permalink" href="#SYNOPSIS">SYNOPSIS</a></h1>
 <table class="Nm">
   <tr>
-    <td><code class="Nm">poudriere</code></td>
-    <td><code class="Cm">jail</code> <code class="Fl">-c</code>
-      <code class="Fl">-j</code> <var class="Ar">name</var>
-      [<code class="Fl">-bDx</code>] [<code class="Fl">-a</code>
-      <var class="Ar">architecture</var>] [<code class="Fl">-f</code>
-      <var class="Ar">filesystem</var>] [<code class="Fl">-J</code>
-      <var class="Ar">maxjobs</var>] [<code class="Fl">-K</code>
-      <var class="Ar">kernelname</var>] [<code class="Fl">-M</code>
-      <var class="Ar">mountpoint</var>] [<code class="Fl">-m</code>
-      <var class="Ar">method</var>] [<code class="Fl">-P</code>
-      <var class="Ar">patch</var>] [<code class="Fl">-p</code>
-      <var class="Ar">portstree</var>] [<code class="Fl">-S</code>
-      <var class="Ar">srcpath</var>] [<code class="Fl">-z</code>
-      <var class="Ar">set</var>]</td>
+    <td><code class="Nm">poudriere jail</code></td>
+    <td><code class="Fl">-c</code> <code class="Fl">-j</code>
+      <var class="Ar">name</var> [<code class="Fl">-bDx</code>]
+      [<code class="Fl">-a</code> <var class="Ar">architecture</var>]
+      [<code class="Fl">-f</code> <var class="Ar">filesystem</var>]
+      [<code class="Fl">-J</code> <var class="Ar">maxjobs</var>]
+      [<code class="Fl">-K</code> <var class="Ar">kernelname</var>]
+      [<code class="Fl">-M</code> <var class="Ar">mountpoint</var>]
+      [<code class="Fl">-m</code> <var class="Ar">method</var>]
+      [<code class="Fl">-P</code> <var class="Ar">patch</var>]
+      [<code class="Fl">-p</code> <var class="Ar">portstree</var>]
+      [<code class="Fl">-S</code> <var class="Ar">srcpath</var>]
+      [<code class="Fl">-z</code> <var class="Ar">set</var>]</td>
   </tr>
 </table>
 <br/>
 <table class="Nm">
   <tr>
-    <td><code class="Nm">poudriere</code></td>
-    <td><code class="Cm">jail</code> <code class="Fl">-d</code>
-      <code class="Fl">-j</code> <var class="Ar">name</var>
+    <td><code class="Nm">poudriere jail</code></td>
+    <td><code class="Fl">-d</code> <code class="Fl">-j</code>
+      <var class="Ar">name</var> [<code class="Fl">-y</code>]
       [<code class="Fl">-C</code> <var class="Ar">data</var>]
       [<code class="Fl">-p</code> <var class="Ar">portstree</var>]
       [<code class="Fl">-z</code> <var class="Ar">set</var>]</td>
@@ -46,36 +45,8 @@
 <br/>
 <table class="Nm">
   <tr>
-    <td><code class="Nm">poudriere</code></td>
-    <td><code class="Cm">jail</code> <code class="Fl">-i</code>
-      <code class="Fl">-j</code> <var class="Ar">name</var>
-      [<code class="Fl">-z</code> <var class="Ar">set</var>]</td>
-  </tr>
-</table>
-<br/>
-<table class="Nm">
-  <tr>
-    <td><code class="Nm">poudriere</code></td>
-    <td><code class="Cm">jail</code> <code class="Fl">-k</code>
-      <code class="Fl">-j</code> <var class="Ar">name</var>
-      [<code class="Fl">-z</code> <var class="Ar">set</var>]</td>
-  </tr>
-</table>
-<br/>
-<table class="Nm">
-  <tr>
-    <td><code class="Nm">poudriere</code></td>
-    <td><code class="Cm">jail</code> <code class="Fl">-l</code>
-      [<var class="Ar">nq</var>] [<code class="Fl">-z</code>
-      <var class="Ar">set</var>]</td>
-  </tr>
-</table>
-<br/>
-<table class="Nm">
-  <tr>
-    <td><code class="Nm">poudriere</code></td>
-    <td><code class="Cm">jail</code> <code class="Fl">-r</code>
-      <var class="Ar">name</var> <code class="Fl">-j</code>
+    <td><code class="Nm">poudriere jail</code></td>
+    <td><code class="Fl">-i</code> <code class="Fl">-j</code>
       <var class="Ar">name</var> [<code class="Fl">-z</code>
       <var class="Ar">set</var>]</td>
   </tr>
@@ -83,8 +54,25 @@
 <br/>
 <table class="Nm">
   <tr>
-    <td><code class="Nm">poudriere</code></td>
-    <td><code class="Cm">jail</code> <code class="Fl">-s</code>
+    <td><code class="Nm">poudriere jail</code></td>
+    <td><code class="Fl">-k</code> <code class="Fl">-j</code>
+      <var class="Ar">name</var> [<code class="Fl">-z</code>
+      <var class="Ar">set</var>]</td>
+  </tr>
+</table>
+<br/>
+<table class="Nm">
+  <tr>
+    <td><code class="Nm">poudriere jail</code></td>
+    <td><code class="Fl">-l</code> [<var class="Ar">nq</var>]
+      [<code class="Fl">-z</code> <var class="Ar">set</var>]</td>
+  </tr>
+</table>
+<br/>
+<table class="Nm">
+  <tr>
+    <td><code class="Nm">poudriere jail</code></td>
+    <td><code class="Fl">-r</code> <var class="Ar">name</var>
       <code class="Fl">-j</code> <var class="Ar">name</var>
       [<code class="Fl">-z</code> <var class="Ar">set</var>]</td>
   </tr>
@@ -92,20 +80,28 @@
 <br/>
 <table class="Nm">
   <tr>
-    <td><code class="Nm">poudriere</code></td>
-    <td><code class="Cm">jail</code> <code class="Fl">-u</code>
-      <code class="Fl">-j</code> <var class="Ar">name</var>
-      [<code class="Fl">-x</code>] [<code class="Fl">-J</code>
-      <var class="Ar">maxjobs</var>] [<code class="Fl">-t</code>
-      <var class="Ar">version</var>] [<code class="Fl">-z</code>
+    <td><code class="Nm">poudriere jail</code></td>
+    <td><code class="Fl">-s</code> <code class="Fl">-j</code>
+      <var class="Ar">name</var> [<code class="Fl">-z</code>
       <var class="Ar">set</var>]</td>
+  </tr>
+</table>
+<br/>
+<table class="Nm">
+  <tr>
+    <td><code class="Nm">poudriere jail</code></td>
+    <td><code class="Fl">-u</code> <code class="Fl">-j</code>
+      <var class="Ar">name</var> [<code class="Fl">-X</code>]
+      [<code class="Fl">-J</code> <var class="Ar">maxjobs</var>]
+      [<code class="Fl">-t</code> <var class="Ar">version</var>]
+      [<code class="Fl">-z</code> <var class="Ar">set</var>]</td>
   </tr>
 </table>
 </section>
 <section class="Sh">
 <h1 class="Sh" id="DESCRIPTION"><a class="permalink" href="#DESCRIPTION">DESCRIPTION</a></h1>
-This command manages the <code class="Nm">poudriere-jail</code> jails which are
-  used as different building environments.
+This command manages the poudriere jails which are used as different building
+  environments.
 </section>
 <section class="Sh">
 <h1 class="Sh" id="SUBCOMMANDS"><a class="permalink" href="#SUBCOMMANDS">SUBCOMMANDS</a></h1>
@@ -204,6 +200,9 @@ Except for <code class="Fl">-l</code>, all of the subcommands require the
           <a class="Lk" href="http://ftp-archive.freebsd.org">http://ftp-archive.freebsd.org</a>.</dd>
       <dt><a class="permalink" href="#http"><code class="Cm" id="http">http</code></a></dt>
       <dd>See <code class="Cm">ftp</code>.</dd>
+      <dt><a class="permalink" href="#freebsdci"><code class="Cm" id="freebsdci">freebsdci</code></a></dt>
+      <dd>Fetch from
+          <a class="Lk" href="https://artifact.ci.freebsd.org">https://artifact.ci.freebsd.org</a>.</dd>
       <dt><a class="permalink" href="#null"><code class="Cm" id="null">null</code></a></dt>
       <dd>This option can be used to import an existing directory that already
           contains an installed system. The path must be specified with
@@ -234,9 +233,9 @@ Except for <code class="Fl">-l</code>, all of the subcommands require the
       </dd>
       <dt><a class="permalink" href="#src="><code class="Cm" id="src=">src=</code></a><var class="Ar">path</var></dt>
       <dd>Install from the given directory at <var class="Ar">path</var>. This
-          directory will not be built from. It is expected that it is already
-          built and maps to a corresponding <span class="Pa">/usr/obj</span>
-          directory.</dd>
+          directory will not be built unless <code class="Fl">-b</code> is
+          given. It is expected that it is already built and maps to a
+          corresponding <span class="Pa">/usr/obj</span> directory.</dd>
       <dt><a class="permalink" href="#tar="><code class="Cm" id="tar=">tar=</code></a><var class="Ar">path</var></dt>
       <dd>Install from the tarball located at the given
           <var class="Ar">path</var>.
@@ -255,30 +254,46 @@ Except for <code class="Fl">-l</code>, all of the subcommands require the
     <dl class="Bl-tag">
       <dt><a class="permalink" href="#git"><code class="Cm" id="git">git</code></a>[<code class="Cm">+</code><var class="Ar">protocol</var>]</dt>
       <dd>Use Git to download the sources.
-        <p class="Pp">Use the <code class="Fl">-v</code> flag to set the branch
-            name. The Git server address is derived from the
+        <p class="Pp">Sources will be cloned shallowly unless
+            <code class="Fl">-D</code> is specified.</p>
+        <p class="Pp">Output will mostly be hidden unless
+            <code class="Cm">poudriere -v jail</code> is used.</p>
+        <p class="Pp">Use the <code class="Fl">-v</code>
+            <var class="Ar">branch</var> parameter to set the branch name when
+            creating a jail.</p>
+        <p class="Pp">Use the <code class="Fl">-t</code>
+            <var class="Ar">branch</var> parameter to switch the branch when
+            updating a jail.</p>
+        <p class="Pp">The Git server address is derived from the
             <var class="Va">GIT_BASEURL</var> variable in
-            <span class="Pa">poudriere.conf</span>.</p>
+            <span class="Pa">poudriere.conf</span>. <code class="Fl">-U</code>
+            <var class="Ar">url</var> may be used to override that value.</p>
         <p class="Pp">The following protocols are supported:
-            <code class="Cm">git</code> <span class="No">(default)</span>,
-            <code class="Cm">http</code>, <code class="Cm">https</code>,
-            <span class="No">and</span> <code class="Cm">ssh</code>.</p>
+            <code class="Cm">git</code> <span class="No">(default),</span>
+            <code class="Cm">+http</code>, <code class="Cm">+https</code>,
+            <code class="Cm">+file</code>, <code class="Cm">+ssh</code>.</p>
       </dd>
       <dt><a class="permalink" href="#src=_2"><code class="Cm" id="src=_2">src=</code></a><var class="Ar">path</var></dt>
       <dd>Copy the source tree from <var class="Ar">path</var> into the jail,
           and build it. This option is meant to be used with the
           <code class="Fl">-b</code> flag.</dd>
       <dt><a class="permalink" href="#svn"><code class="Cm" id="svn">svn</code></a>[<code class="Cm">+</code><var class="Ar">protocol</var>]</dt>
-      <dd>Will use SVN and the <code class="Ev">SVN_HOST</code> variable in
-          <span class="Pa">poudriere.conf</span>. Use SVN to download the
-          sources.
+      <dd>Use SVN to download the sources.
+        <p class="Pp">Output will mostly be hidden unless
+            <code class="Cm">poudriere -v jail</code> is used.</p>
+        <p class="Pp">Use the <code class="Fl">-v</code>
+            <var class="Ar">branch</var> parameter to set the branch name.</p>
+        <p class="Pp">Use the <code class="Fl">-t</code>
+            <var class="Ar">branch</var> parameter to switch the branch when
+            updating a jail.</p>
         <p class="Pp">The SVN host address is derived from the
             <var class="Va">SVN_HOST</var> variable in
-            <span class="Pa">poudriere.conf</span>.</p>
+            <span class="Pa">poudriere.conf</span>. <code class="Fl">-U</code>
+            <var class="Ar">url</var> may be used to override that value.</p>
         <p class="Pp">The following protocols are supported:
-            <code class="Cm">svn</code> <span class="No">(default)</span>,
-            <code class="Cm">file</code>, <code class="Cm">http</code>,
-            <span class="No">and</span> <code class="Cm">https</code>.</p>
+            <code class="Cm">svn</code> <span class="No">(default),</span>
+            <code class="Cm">+http</code>, <code class="Cm">+https</code>,
+            <code class="Cm">+file</code>, <code class="Cm">+ssh</code>.</p>
       </dd>
     </dl>
   </dd>
@@ -291,7 +306,8 @@ Except for <code class="Fl">-l</code>, all of the subcommands require the
       building the jail.</dd>
   <dt><a class="permalink" href="#p"><code class="Fl" id="p">-p</code></a>
     <var class="Ar">portstree</var></dt>
-  <dd>Specify the ports tree to start/stop the jail with.</dd>
+  <dd>Specify the ports tree to start/stop the jail with. (Default:
+      &#x201C;<code class="Li">default</code>&#x201D;)</dd>
   <dt><a class="permalink" href="#q"><code class="Fl" id="q">-q</code></a></dt>
   <dd>Remove the header when <code class="Fl">-l</code> is the specified
       mandatory option. Otherwise, it has no effect.</dd>
@@ -305,72 +321,50 @@ Except for <code class="Fl">-l</code>, all of the subcommands require the
     <var class="Ar">version</var></dt>
   <dd>Upgrade the jail to the specified <var class="Ar">version</var> instead of
       upgrading to the latest security fix.</dd>
+  <dt><a class="permalink" href="#U"><code class="Fl" id="U">-U</code></a>
+    <var class="Ar">url</var></dt>
+  <dd>Specifies which url to checkout from when using the
+      <code class="Cm">git</code> or <code class="Cm">svn</code> methods.</dd>
   <dt><a class="permalink" href="#v"><code class="Fl" id="v">-v</code></a>
     <var class="Ar">version</var></dt>
   <dd>Specify the <var class="Ar">version</var> of
-      <span class="Ux">FreeBSD</span> to use in the jail. If you are using
-      <code class="Fl">-m</code> <code class="Cm">ftp</code> then the
+      <span class="Ux">FreeBSD</span> to use in the jail. For most methods, and
+      by default if no <code class="Fl">-m</code> is specified,
       <var class="Ar">version</var> should in the form of
       &#x201C;<code class="Cm">12.0-RELEASE</code>&#x201D;. If you are using
-      <code class="Fl">-m</code> <code class="Cm">svn</code> then the
+      <code class="Fl">-m</code> <code class="Cm">git</code>, or
+      <code class="Fl">-m</code> <code class="Cm">svn</code>, then the
       <var class="Ar">version</var> should be in the form of Git or SVN
       branches, which is usually in the form of
-      &#x201C;<code class="Cm">stable/9</code>&#x201D; or just
-      &#x201C;<code class="Cm">head</code>&#x201D; for CURRENT. Other methods
-      only use the <var class="Ar">version</var> value for display.</dd>
-  <dt><a class="permalink" href="#x"><code class="Fl" id="x">-x</code></a></dt>
-  <dd>Build the native-xtools target using the host's
-      <span class="Pa">/usr/src</span> tree and copy this into the jail. The use
-      of <span class="Pa">/usr/src</span> is due to a bug in the native-xtools
-      build which does not allow it to be built from the jail's own source. Used
-      exclusively for cross building a ports set, typically via the qemu-user
-      tools.</dd>
+      &#x201C;<code class="Cm">stable/9</code>&#x201D; or
+      &#x201C;<code class="Cm">main</code>&#x201D; for CURRENT from git. Other
+      methods only use the <var class="Ar">version</var> value for display.</dd>
+  <dt><a class="permalink" href="#X"><code class="Fl" id="X">-X</code></a></dt>
+  <dd>Do not build and setup native-xtools cross compile tools in jail when
+      building for a different TARGET ARCH than the host. Only applies if
+      TARGET_ARCH and HOST_ARCH are different.</dd>
+  <dt><a class="permalink" href="#y"><code class="Fl" id="y">-y</code></a></dt>
+  <dd>Do not prompt for confirmation when deleting a jail.</dd>
   <dt><a class="permalink" href="#z"><code class="Fl" id="z">-z</code></a>
     <var class="Ar">set</var></dt>
   <dd>This specifies which set to start/stop the jail with.</dd>
 </dl>
-</section>
-<section class="Sh">
-<h1 class="Sh" id="ENVIRONMENT"><a class="permalink" href="#ENVIRONMENT">ENVIRONMENT</a></h1>
-The <code class="Nm">jail</code> subcommand may use the following environment
-  variables:
 <dl class="Bl-tag">
   <dt><a class="permalink" href="#FETCH_BIND_ADDRESS"><code class="Ev" id="FETCH_BIND_ADDRESS">FETCH_BIND_ADDRESS</code></a></dt>
   <dd>The bind address used by <a class="Xr" href="fetch.1-devel">fetch(1)</a>.
       See <a class="Xr" href="fetch.3-devel">fetch(3)</a> for more details.</dd>
-  <dt><a class="permalink" href="#FTP_"><code class="Ev" id="FTP_">FTP_</code></a>&#x27E8;<var class="Ar">*</var>&#x27E9;</dt>
+  <dt><a class="permalink" href="#HTTP_PROXY_HTTP_*_http_*_FTP_PROXY_FTP_*_http_*_SSL_*_NO_PROXY_no_proxy"><code class="Ev" id="HTTP_PROXY_HTTP_*_http_*_FTP_PROXY_FTP_*_http_*_SSL_*_NO_PROXY_no_proxy">HTTP_PROXY
+    HTTP_* http_* FTP_PROXY FTP_* http_* SSL_* NO_PROXY no_proxy</code></a></dt>
   <dd>The proxy configuration for
       <a class="Xr" href="fetch.1-devel">fetch(1)</a>. See
       <a class="Xr" href="fetch.3-devel">fetch(3)</a> for other supported proxy
       environment variables.</dd>
-  <dt><a class="permalink" href="#ftp_"><code class="Ev" id="ftp_">ftp_</code></a>&#x27E8;<var class="Ar">*</var>&#x27E9;</dt>
-  <dd>See
-    <code class="Ev">FTP_</code>&#x27E8;<var class="Ar">*</var>&#x27E9;.</dd>
-  <dt><a class="permalink" href="#FTP_PROXY"><code class="Ev" id="FTP_PROXY">FTP_PROXY</code></a></dt>
-  <dd>See
-    <code class="Ev">FTP_</code>&#x27E8;<var class="Ar">*</var>&#x27E9;.</dd>
-  <dt><a class="permalink" href="#HTTP_"><code class="Ev" id="HTTP_">HTTP_</code></a>&#x27E8;<var class="Ar">*</var>&#x27E9;</dt>
-  <dd>See
-    <code class="Ev">FTP_</code>&#x27E8;<var class="Ar">*</var>&#x27E9;.</dd>
-  <dt><a class="permalink" href="#http_"><code class="Ev" id="http_">http_</code></a>&#x27E8;<var class="Ar">*</var>&#x27E9;</dt>
-  <dd>See
-    <code class="Ev">FTP_</code>&#x27E8;<var class="Ar">*</var>&#x27E9;.</dd>
-  <dt><a class="permalink" href="#HTTP_PROXY"><code class="Ev" id="HTTP_PROXY">HTTP_PROXY</code></a></dt>
-  <dd>See
-    <code class="Ev">FTP_</code>&#x27E8;<var class="Ar">*</var>&#x27E9;.</dd>
-  <dt><a class="permalink" href="#NO_PROXY"><code class="Ev" id="NO_PROXY">NO_PROXY</code></a></dt>
-  <dd>See
-    <code class="Ev">FTP_</code>&#x27E8;<var class="Ar">*</var>&#x27E9;.</dd>
-  <dt><a class="permalink" href="#no_proxy"><code class="Ev" id="no_proxy">no_proxy</code></a></dt>
-  <dd>See
-    <code class="Ev">FTP_</code>&#x27E8;<var class="Ar">*</var>&#x27E9;.</dd>
-  <dt><a class="permalink" href="#SSL_"><code class="Ev" id="SSL_">SSL_</code></a>&#x27E8;<var class="Ar">*</var>&#x27E9;</dt>
-  <dd>See
-    <code class="Ev">FTP_</code>&#x27E8;<var class="Ar">*</var>&#x27E9;.</dd>
   <dt><a class="permalink" href="#MAKEOBJDIRPREFIX"><code class="Ev" id="MAKEOBJDIRPREFIX">MAKEOBJDIRPREFIX</code></a></dt>
-  <dd>Related to the <code class="Fl">-x</code> flag. See
-      <a class="Xr" href="build.7-devel">build(7)</a> and the implementation of
-      the <code class="Nm">jail</code> subcommand for more details.</dd>
+  <dd>See <a class="Xr" href="build.7-devel">build(7)</a> and the implementation
+      of the <code class="Nm">poudriere jail</code> command for more
+    details.</dd>
+  <dt><a class="permalink" href="#TERM"><code class="Ev" id="TERM">TERM</code></a></dt>
+  <dd>Passed through for interactive modes.</dd>
 </dl>
 </section>
 <section class="Sh">
@@ -449,7 +443,7 @@ may not contain a '.').
 </div>
 <table class="foot">
   <tr>
-    <td class="foot-date">March 8, 2019</td>
-    <td class="foot-os">FreeBSD 13.0-CURRENT</td>
+    <td class="foot-date">August 19, 2021</td>
+    <td class="foot-os">FreeBSD 14.0-CURRENT</td>
   </tr>
 </table>

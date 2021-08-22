@@ -1,4 +1,4 @@
-### This page is auto-generated from src/bin/poudriere.8
+### This page is auto-generated from src/man/poudriere.8
 <table class="head">
   <tr>
     <td class="head-ltitle">POUDRIERE(8)</td>
@@ -32,14 +32,14 @@ The <code class="Nm">poudriere</code> tool is used to build packages from the
   OPTIONS</a></h1>
 <code class="Nm">poudriere</code> accepts the following global options.
 <dl class="Bl-tag">
+  <dt><a class="permalink" href="#A"><code class="Fl" id="A">-A</code></a></dt>
+  <dd>Force color support, even if not in a TTY.</dd>
   <dt><a class="permalink" href="#e"><code class="Fl" id="e">-e</code></a>
     <var class="Ar">etcdir</var></dt>
   <dd>Path to the directory where <code class="Nm">poudriere</code> will find
       its configuration data. See <a class="Sx" href="#FILES">FILES</a> and
       <a class="Sx" href="#ENVIRONMENT">ENVIRONMENT</a> for more
     information.</dd>
-  <dt><a class="permalink" href="#A"><code class="Fl" id="A">-A</code></a></dt>
-  <dd>Force color support, even if not in a TTY.</dd>
   <dt><a class="permalink" href="#N"><code class="Fl" id="N">-N</code></a></dt>
   <dd>Disable color support.</dd>
   <dt><a class="permalink" href="#v"><code class="Fl" id="v">-v</code></a></dt>
@@ -101,35 +101,17 @@ The first argument to <code class="Nm">poudriere</code> must be a
 </section>
 <section class="Sh">
 <h1 class="Sh" id="ENVIRONMENT"><a class="permalink" href="#ENVIRONMENT">ENVIRONMENT</a></h1>
-The <code class="Nm">poudriere</code> command may use the following environment
-  variables:
 <dl class="Bl-tag">
-  <dt><b class="Sy">POUDRIERE_ETC</b></dt>
+  <dt><a class="permalink" href="#POUDRIERE_ETC"><code class="Ev" id="POUDRIERE_ETC">POUDRIERE_ETC</code></a></dt>
   <dd>If specified, the path to poudriere's config directory. Defaults to
       <span class="Pa">/usr/local/etc</span>.</dd>
-  <dt><b class="Sy">UMASK</b></dt>
+  <dt><a class="permalink" href="#UMASK"><code class="Ev" id="UMASK">UMASK</code></a></dt>
   <dd>The umask for files created by <code class="Nm">poudriere</code>. Defaults
       to <b class="Sy">022.</b></dd>
 </dl>
-<p class="Pp">The <code class="Nm">jail</code> and <code class="Nm">ports</code>
-    subcommands may additionally use the following environment variables:</p>
-<dl class="Bl-tag">
-  <dt><b class="Sy">FETCH_BIND_ADDRESS</b></dt>
-  <dd>The bind address used by <a class="Xr" href="fetch.1-devel">fetch(1)</a>.
-      See <a class="Xr" href="fetch.3-devel">fetch(3)</a> for more details.</dd>
-  <dt><b class="Sy">HTTP_PROXY HTTP_* http_* FTP_PROXY FTP_* http_* SSL_*
-    NO_PROXY no_proxy</b></dt>
-  <dd>The proxy configuration for
-      <a class="Xr" href="fetch.1-devel">fetch(1)</a>. See
-      <a class="Xr" href="fetch.3-devel">fetch(3)</a> for other supported proxy
-      environment variables.</dd>
-</dl>
-<p class="Pp">The <code class="Nm">jail</code> subcommand may additionally use
-    the following environment variable:</p>
-<dl class="Bl-tag">
-  <dt><b class="Sy">MAKEOBJDIRPREFIX</b></dt>
-  <dd style="width: auto;">&#x00A0;</dd>
-</dl>
+<p class="Pp">See subcommand manpage
+    <a class="Sx" href="#ENVIRONMENT">ENVIRONMENT</a> sections for more
+    information.</p>
 </section>
 <section class="Sh">
 <h1 class="Sh" id="FILES"><a class="permalink" href="#FILES">FILES</a></h1>
@@ -271,7 +253,7 @@ This second example show how to use <code class="Nm">poudriere</code> for a
 </section>
 </section>
 <section class="Sh">
-<h1 class="Sh" id="CUSTOMISATION"><a class="permalink" href="#CUSTOMISATION">CUSTOMISATION</a></h1>
+<h1 class="Sh" id="CUSTOMIZATION"><a class="permalink" href="#CUSTOMIZATION">CUSTOMIZATION</a></h1>
 For bulk building, you can customize binary packages produced by
   <code class="Nm">poudriere</code> by changing build options port by port, and
   you can also specify building directives in a make.conf file.
@@ -463,6 +445,6 @@ In case of bugs, feel free to file a report:
 <table class="foot">
   <tr>
     <td class="foot-date">March 4, 2019</td>
-    <td class="foot-os">FreeBSD 13.0-CURRENT</td>
+    <td class="foot-os">FreeBSD 14.0-CURRENT</td>
   </tr>
 </table>

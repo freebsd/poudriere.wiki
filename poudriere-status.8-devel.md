@@ -1,4 +1,4 @@
-### This page is auto-generated from src/bin/poudriere-status.8
+### This page is auto-generated from src/man/poudriere-status.8
 <table class="head">
   <tr>
     <td class="head-ltitle">POUDRIERE-STATUS(8)</td>
@@ -9,24 +9,22 @@
 <div class="manual-text">
 <section class="Sh">
 <h1 class="Sh" id="NAME"><a class="permalink" href="#NAME">NAME</a></h1>
-<code class="Nm">poudriere-status</code> &#x2014;
+<code class="Nm">poudriere status</code> &#x2014;
 <div class="Nd">Show status of current and previous builds.</div>
 </section>
 <section class="Sh">
 <h1 class="Sh" id="SYNOPSIS"><a class="permalink" href="#SYNOPSIS">SYNOPSIS</a></h1>
 <table class="Nm">
   <tr>
-    <td><code class="Nm">poudriere</code></td>
-    <td>[<var class="Ar">poudriere-options</var>] <code class="Cm">status</code>
-      [<var class="Ar">options</var>]</td>
+    <td><code class="Nm">poudriere status</code></td>
+    <td>[<var class="Ar">options</var>]</td>
   </tr>
 </table>
 </section>
 <section class="Sh">
 <h1 class="Sh" id="DESCRIPTION"><a class="permalink" href="#DESCRIPTION">DESCRIPTION</a></h1>
-This command shows status of current and previous builds. The
-  <code class="Nm">status</code> command sorts by SETNAME, PORTSTREE, JAILNAME
-  and then BUILDNAME.
+This command shows status of current and previous builds. The output is sorted
+  by by SETNAME, PORTSTREE, JAILNAME and then BUILDNAME.
 </section>
 <section class="Sh">
 <h1 class="Sh" id="OPTIONS"><a class="permalink" href="#OPTIONS">OPTIONS</a></h1>
@@ -34,14 +32,14 @@ This command shows status of current and previous builds. The
   <dt><a class="permalink" href="#a"><code class="Fl" id="a">-a</code></a></dt>
   <dd>Show all builds, not just latest. This implies
     <code class="Fl">-f</code>.</dd>
-  <dt><a class="permalink" href="#b"><code class="Fl" id="b">-b</code></a></dt>
-  <dd>Show details about what each builder for the matched builds are
-    doing.</dd>
   <dt><a class="permalink" href="#B"><code class="Fl" id="B">-B</code></a>
     <var class="Ar">name</var></dt>
   <dd>Specifies which buildname to match on. This supports shell globbing.
       Defaults to &quot;latest&quot;. Specifying this implies the
       <code class="Fl">-f</code> flag.</dd>
+  <dt><a class="permalink" href="#b"><code class="Fl" id="b">-b</code></a></dt>
+  <dd>Show details about what each builder for the matched builds are
+    doing.</dd>
   <dt><a class="permalink" href="#c"><code class="Fl" id="c">-c</code></a></dt>
   <dd>Show a more compact output and do not include some columns.</dd>
   <dt><a class="permalink" href="#f"><code class="Fl" id="f">-f</code></a></dt>
@@ -94,6 +92,6 @@ This command shows status of current and previous builds. The
 <table class="foot">
   <tr>
     <td class="foot-date">March 8, 2018</td>
-    <td class="foot-os">FreeBSD 13.0-CURRENT</td>
+    <td class="foot-os">FreeBSD 14.0-CURRENT</td>
   </tr>
 </table>
