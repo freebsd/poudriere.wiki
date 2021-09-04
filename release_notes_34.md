@@ -41,6 +41,8 @@
 * pkgclean: Delete FORBIDDEN packages.
 * bulk: Delete corrupted packages like pkgclean does.
 * bulk -af: Delete unqueued packages like pkgclean.
+* bulk [-a] -f: Delete packages unknown/unqueued like pkgclean would.
+* bulk: Link to the build logs at PACKAGES/logs
 * Many test improvements
 * Many fixes for builtin helpers
 * jail -m http|ftp: freebsd-update(8) now uses -b rather than running inside of the jail.
@@ -59,3 +61,4 @@
 * CCACHE + BUILD_AS_NON_ROOT: Give detailed information on proper setup for this.
   See https://github.com/freebsd/poudriere/commit/8c36dfe5cca92
 * bulk: Rebuild packages with changed ABI
+* Show loginfo on error
