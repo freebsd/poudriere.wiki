@@ -84,11 +84,7 @@ Load the needed modules on the host:
 Fetch and install the latest poudriere:
 
     # jexec -U root poudriere sh
-    poudriere# fetch --no-verify-peer -o - https://github.com/freebsd/poudriere/archive/master.tar.gz | tar xf -
-    poudriere# cd poudriere-master
-    poudriere# ./configure
-    poudriere# make
-    poudriere# make install
+    poudriere# pkg install poudriere
 
 You can now play normally with poudriere:
 
