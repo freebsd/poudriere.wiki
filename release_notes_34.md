@@ -62,3 +62,9 @@
   See https://github.com/freebsd/poudriere/commit/8c36dfe5cca92
 * bulk: Rebuild packages with changed ABI
 * Show loginfo on error
+* image: Add support for zfs image types, including send streams 
+* image: Run the post-build script before the build target
+* bulk: Opportunistically start builders as needed
+* bulk: New SIGINFO output. Now with tmpfs space usage, cpu%/mem%(rss) from ps.
+* bulk: Add a mechanishm to avoid building rust in tmpfs.
+  See poudriere.conf.sample for `TMPFS_BLACKLIST` and `TMPFS_BLACKLIST_TMPDIR`.
