@@ -8,7 +8,7 @@ It is able to build the whole portstree like tinderbox does.
 
 poudriere is able to build packages for versions of FreeBSD that are different from the box on which it is installed, and also to build packages for i386 if the host is an amd64 box.
 
-Once the package building is done, the packages will be in a layout identical to the official mirrors. Therefore they will be usable by any package management tool (pkg_add, portmaster, and so on).
+Once the package building is done, the packages will be in a layout identical to the official mirrors. Therefore they will be usable by any package management tool (pkg, portmaster, and so on).
 # What does poudriere require?
 
 *     a recent FreeBSD (>= 8.3)
