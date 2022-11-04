@@ -9,8 +9,8 @@
 <div class="manual-text">
 <section class="Sh">
 <h1 class="Sh" id="NAME"><a class="permalink" href="#NAME">NAME</a></h1>
-<code class="Nm">poudriere-image</code> &#x2014;
-<div class="Nd">build OS filesystem images</div>
+<p class="Pp"><code class="Nm">poudriere-image</code> &#x2014;
+    <span class="Nd">build OS filesystem images</span></p>
 </section>
 <section class="Sh">
 <h1 class="Sh" id="SYNOPSIS"><a class="permalink" href="#SYNOPSIS">SYNOPSIS</a></h1>
@@ -24,45 +24,45 @@
 </section>
 <section class="Sh">
 <h1 class="Sh" id="DESCRIPTION"><a class="permalink" href="#DESCRIPTION">DESCRIPTION</a></h1>
-Builds a filesystem image per the specified options.
+<p class="Pp">Builds a filesystem image per the specified options.</p>
 <p class="Pp">WARNING: This feature is still considered ALPHA.</p>
 </section>
 <section class="Sh">
 <h1 class="Sh" id="OPTIONS"><a class="permalink" href="#OPTIONS">OPTIONS</a></h1>
 <dl class="Bl-tag">
-  <dt><a class="permalink" href="#c"><code class="Fl" id="c">-c</code></a>
+  <dt id="c"><a class="permalink" href="#c"><code class="Fl">-c</code></a>
     <var class="Ar">overlaydir</var></dt>
   <dd>This specifies an extra directory whose contents will be copied directly
       into the final image, starting from the root.</dd>
-  <dt><a class="permalink" href="#f"><code class="Fl" id="f">-f</code></a>
+  <dt id="f"><a class="permalink" href="#f"><code class="Fl">-f</code></a>
     <var class="Ar">packagelist</var></dt>
   <dd>This specifies a list of packages to be pre-installed in the final
     image.</dd>
-  <dt><a class="permalink" href="#h"><code class="Fl" id="h">-h</code></a>
+  <dt id="h"><a class="permalink" href="#h"><code class="Fl">-h</code></a>
     <var class="Ar">hostname</var></dt>
   <dd>This specifies the hostname used for the image. Defaults to
       <var class="Ar">poudriere-image</var>.</dd>
-  <dt><a class="permalink" href="#j"><code class="Fl" id="j">-j</code></a>
+  <dt id="j"><a class="permalink" href="#j"><code class="Fl">-j</code></a>
     <var class="Ar">name</var></dt>
   <dd>This argument specifies the name of the jail that is used.</dd>
-  <dt><a class="permalink" href="#m"><code class="Fl" id="m">-m</code></a>
+  <dt id="m"><a class="permalink" href="#m"><code class="Fl">-m</code></a>
     <var class="Ar">overlaydir</var></dt>
   <dd>Build a miniroot image as well (for tar type images), and copy this
       directory into the miniroot image.</dd>
-  <dt><a class="permalink" href="#n"><code class="Fl" id="n">-n</code></a>
+  <dt id="n"><a class="permalink" href="#n"><code class="Fl">-n</code></a>
     <var class="Ar">name</var></dt>
   <dd>This specifies the name of the resulting image.</dd>
-  <dt><a class="permalink" href="#o"><code class="Fl" id="o">-o</code></a>
+  <dt id="o"><a class="permalink" href="#o"><code class="Fl">-o</code></a>
     <var class="Ar">outputdir</var></dt>
   <dd>This argument specifies directory where the resulting image will be
       created.</dd>
-  <dt><a class="permalink" href="#p"><code class="Fl" id="p">-p</code></a>
+  <dt id="p"><a class="permalink" href="#p"><code class="Fl">-p</code></a>
     <var class="Ar">tree</var></dt>
   <dd>This argument specifies the name of the ports tree that is used.</dd>
-  <dt><a class="permalink" href="#s"><code class="Fl" id="s">-s</code></a>
+  <dt id="s"><a class="permalink" href="#s"><code class="Fl">-s</code></a>
     <var class="Ar">size</var></dt>
   <dd>This specifies the maximum size of the image that is built.</dd>
-  <dt><a class="permalink" href="#t"><code class="Fl" id="t">-t</code></a>
+  <dt id="t"><a class="permalink" href="#t"><code class="Fl">-t</code></a>
     <var class="Ar">type</var></dt>
   <dd>This specifies the type of image to create:
     <dl class="Bl-tag">
@@ -97,10 +97,10 @@ Builds a filesystem image per the specified options.
       <dd>Create a u-boot ready embedded image.</dd>
     </dl>
   </dd>
-  <dt><a class="permalink" href="#X"><code class="Fl" id="X">-X</code></a>
+  <dt id="X"><a class="permalink" href="#X"><code class="Fl">-X</code></a>
     <var class="Ar">excludefile</var></dt>
   <dd>This specifies a list of files to exclude from the final image.</dd>
-  <dt><a class="permalink" href="#z"><code class="Fl" id="z">-z</code></a>
+  <dt id="z"><a class="permalink" href="#z"><code class="Fl">-z</code></a>
     <var class="Ar">set</var></dt>
   <dd>This specifies which SET to use for the build.</dd>
 </dl>
@@ -108,29 +108,30 @@ Builds a filesystem image per the specified options.
 <section class="Sh">
 <h1 class="Sh" id="SEE_ALSO"><a class="permalink" href="#SEE_ALSO">SEE
   ALSO</a></h1>
-<a class="Xr" href="poudriere.8">poudriere(8)</a>,
-  <a class="Xr" href="poudriere-bulk.8">poudriere-bulk(8)</a>,
-  <a class="Xr" href="poudriere-distclean.8">poudriere-distclean(8)</a>,
-  <a class="Xr" href="poudriere-jail.8">poudriere-jail(8)</a>,
-  <a class="Xr" href="poudriere-logclean.8">poudriere-logclean(8)</a>,
-  <a class="Xr" href="poudriere-options.8">poudriere-options(8)</a>,
-  <a class="Xr" href="poudriere-pkgclean.8">poudriere-pkgclean(8)</a>,
-  <a class="Xr" href="poudriere-ports.8">poudriere-ports(8)</a>,
-  <a class="Xr" href="poudriere-queue.8">poudriere-queue(8)</a>,
-  <a class="Xr" href="poudriere-status.8">poudriere-status(8)</a>,
-  <a class="Xr" href="poudriere-testport.8">poudriere-testport(8)</a>,
-  <a class="Xr" href="poudriere-version.8">poudriere-version(8)</a>
+<p class="Pp"><a class="Xr" href="poudriere.8">poudriere(8)</a>,
+    <a class="Xr" href="poudriere-bulk.8">poudriere-bulk(8)</a>,
+    <a class="Xr" href="poudriere-distclean.8">poudriere-distclean(8)</a>,
+    <a class="Xr" href="poudriere-jail.8">poudriere-jail(8)</a>,
+    <a class="Xr" href="poudriere-logclean.8">poudriere-logclean(8)</a>,
+    <a class="Xr" href="poudriere-options.8">poudriere-options(8)</a>,
+    <a class="Xr" href="poudriere-pkgclean.8">poudriere-pkgclean(8)</a>,
+    <a class="Xr" href="poudriere-ports.8">poudriere-ports(8)</a>,
+    <a class="Xr" href="poudriere-queue.8">poudriere-queue(8)</a>,
+    <a class="Xr" href="poudriere-status.8">poudriere-status(8)</a>,
+    <a class="Xr" href="poudriere-testport.8">poudriere-testport(8)</a>,
+    <a class="Xr" href="poudriere-version.8">poudriere-version(8)</a></p>
 </section>
 <section class="Sh">
 <h1 class="Sh" id="AUTHORS"><a class="permalink" href="#AUTHORS">AUTHORS</a></h1>
-<span class="An">Baptiste Daroussin</span> &#x27E8;bapt@FreeBSD.org&#x27E9;
-<br/>
-<span class="An">Bryan Drewery</span> &#x27E8;bdrewery@FreeBSD.org&#x27E9;
+<p class="Pp"><span class="An">Baptiste Daroussin</span>
+    &#x27E8;bapt@FreeBSD.org&#x27E9;
+  <br/>
+  <span class="An">Bryan Drewery</span> &#x27E8;bdrewery@FreeBSD.org&#x27E9;</p>
 </section>
 </div>
 <table class="foot">
   <tr>
     <td class="foot-date">March 8, 2018</td>
-    <td class="foot-os">FreeBSD 13.0-CURRENT</td>
+    <td class="foot-os">FreeBSD 14.0-CURRENT</td>
   </tr>
 </table>
