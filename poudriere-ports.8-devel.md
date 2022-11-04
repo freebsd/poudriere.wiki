@@ -9,8 +9,8 @@
 <div class="manual-text">
 <section class="Sh">
 <h1 class="Sh" id="NAME"><a class="permalink" href="#NAME">NAME</a></h1>
-<code class="Nm">poudriere ports</code> &#x2014;
-<div class="Nd">manage ports trees</div>
+<p class="Pp"><code class="Nm">poudriere ports</code> &#x2014;
+    <span class="Nd">manage ports trees</span></p>
 </section>
 <section class="Sh">
 <h1 class="Sh" id="SYNOPSIS"><a class="permalink" href="#SYNOPSIS">SYNOPSIS</a></h1>
@@ -23,60 +23,60 @@
 </section>
 <section class="Sh">
 <h1 class="Sh" id="DESCRIPTION"><a class="permalink" href="#DESCRIPTION">DESCRIPTION</a></h1>
-This command provides management of different ports trees which will be used by
-  poudriere.
+<p class="Pp">This command provides management of different ports trees which
+    will be used by poudriere.</p>
 <p class="Pp">One subcommand must be supplied.</p>
 </section>
 <section class="Sh">
 <h1 class="Sh" id="SUBCOMMANDS"><a class="permalink" href="#SUBCOMMANDS">SUBCOMMANDS</a></h1>
 <dl class="Bl-tag">
-  <dt><a class="permalink" href="#c"><code class="Fl" id="c">-c</code></a></dt>
+  <dt id="c"><a class="permalink" href="#c"><code class="Fl">-c</code></a></dt>
   <dd>Creates a ports tree.</dd>
-  <dt><a class="permalink" href="#d"><code class="Fl" id="d">-d</code></a></dt>
+  <dt id="d"><a class="permalink" href="#d"><code class="Fl">-d</code></a></dt>
   <dd>Deletes a ports tree.</dd>
-  <dt><a class="permalink" href="#l"><code class="Fl" id="l">-l</code></a></dt>
+  <dt id="l"><a class="permalink" href="#l"><code class="Fl">-l</code></a></dt>
   <dd>List all available ports trees.</dd>
-  <dt><a class="permalink" href="#u"><code class="Fl" id="u">-u</code></a></dt>
+  <dt id="u"><a class="permalink" href="#u"><code class="Fl">-u</code></a></dt>
   <dd>Update a ports tree.</dd>
 </dl>
 </section>
 <section class="Sh">
 <h1 class="Sh" id="OPTIONS"><a class="permalink" href="#OPTIONS">OPTIONS</a></h1>
-Except for <code class="Fl">-l</code>, all of the subcommands require the
-  <code class="Fl">-p</code> switch (see below).
+<p class="Pp">Except for <code class="Fl">-l</code>, all of the subcommands
+    require the <code class="Fl">-p</code> switch (see below).</p>
 <dl class="Bl-tag">
-  <dt><a class="permalink" href="#B"><code class="Fl" id="B">-B</code></a>
+  <dt id="B"><a class="permalink" href="#B"><code class="Fl">-B</code></a>
     <var class="Ar">branch</var></dt>
   <dd>Specifies which <var class="Ar">branch</var> to checkout when using the
       <code class="Cm">git</code> or <code class="Cm">svn</code> methods.</dd>
-  <dt><a class="permalink" href="#F"><code class="Fl" id="F">-F</code></a></dt>
+  <dt id="F"><a class="permalink" href="#F"><code class="Fl">-F</code></a></dt>
   <dd>When used with <code class="Fl">-c</code>, only create the needed file
       systems (for ZFS) and directories, but do not populate them.</dd>
-  <dt><a class="permalink" href="#f"><code class="Fl" id="f">-f</code></a>
+  <dt id="f"><a class="permalink" href="#f"><code class="Fl">-f</code></a>
     <var class="Ar">filesystem</var></dt>
   <dd>The name of the <var class="Ar">filesystem</var> to create for the ports
       tree. If set to &#x201C;none&#x201D; then do not create a filesystem.
       Defaults to &#x201C;poudriere/ports/default&#x201D;.</dd>
-  <dt><a class="permalink" href="#k"><code class="Fl" id="k">-k</code></a></dt>
+  <dt id="k"><a class="permalink" href="#k"><code class="Fl">-k</code></a></dt>
   <dd>When used with <code class="Fl">-d</code>, only unregister the ports tree
       without removing the files.</dd>
-  <dt><a class="permalink" href="#M"><code class="Fl" id="M">-M</code></a>
+  <dt id="M"><a class="permalink" href="#M"><code class="Fl">-M</code></a>
     <var class="Ar">mountpoint</var></dt>
   <dd>Path to the source of a ports tree.</dd>
-  <dt><a class="permalink" href="#m"><code class="Fl" id="m">-m</code></a>
+  <dt id="m"><a class="permalink" href="#m"><code class="Fl">-m</code></a>
     <var class="Ar">method</var></dt>
   <dd>Specify which <var class="Ar">method</var> to use to create the ports
       tree. The default is <code class="Cm">git+https</code>.
     <dl class="Bl-tag">
-      <dt><a class="permalink" href="#portsnap"><code class="Cm" id="portsnap">portsnap</code></a></dt>
+      <dt id="portsnap"><a class="permalink" href="#portsnap"><code class="Cm">portsnap</code></a></dt>
       <dd>Uses <a class="Xr" href="portsnap.8-devel">portsnap(8)</a>
           (deprecated).</dd>
-      <dt><a class="permalink" href="#null"><code class="Cm" id="null">null</code></a></dt>
+      <dt id="null"><a class="permalink" href="#null"><code class="Cm">null</code></a></dt>
       <dd>This option can be used to import an existing directory that already
           contains a manually managed ports tree. The path must be specified
           with <code class="Fl">-M</code> <var class="Ar">path</var>. The path
           will be null-mounted during builds.</dd>
-      <dt><a class="permalink" href="#git"><code class="Cm" id="git">git</code></a>[<code class="Cm">+</code><var class="Ar">protocol</var>]</dt>
+      <dt id="git"><a class="permalink" href="#git"><code class="Cm">git</code></a>[<code class="Cm">+</code><var class="Ar">protocol</var>]</dt>
       <dd>Use Git to download the sources.
         <p class="Pp">Sources will be cloned shallowly unless
             <code class="Fl">-D</code> is specified.</p>
@@ -94,7 +94,7 @@ Except for <code class="Fl">-l</code>, all of the subcommands require the
             <code class="Cm">+http</code>, <code class="Cm">+https</code>,
             <code class="Cm">+file</code>, <code class="Cm">+ssh</code>.</p>
       </dd>
-      <dt><a class="permalink" href="#svn"><code class="Cm" id="svn">svn</code></a>[<code class="Cm">+</code><var class="Ar">protocol</var>]</dt>
+      <dt id="svn"><a class="permalink" href="#svn"><code class="Cm">svn</code></a>[<code class="Cm">+</code><var class="Ar">protocol</var>]</dt>
       <dd>Use SVN to download the sources.
         <p class="Pp">Output will mostly be hidden unless
             <code class="Cm">poudriere -v ports</code>, or
@@ -112,64 +112,52 @@ Except for <code class="Fl">-l</code>, all of the subcommands require the
       </dd>
     </dl>
   </dd>
-  <dt><a class="permalink" href="#n"><code class="Fl" id="n">-n</code></a></dt>
+  <dt id="n"><a class="permalink" href="#n"><code class="Fl">-n</code></a></dt>
   <dd>When combined with <code class="Fl">-l</code>, only display the name of
       the ports tree.</dd>
-  <dt><a class="permalink" href="#p"><code class="Fl" id="p">-p</code></a>
+  <dt id="p"><a class="permalink" href="#p"><code class="Fl">-p</code></a>
     <var class="Ar">name</var></dt>
   <dd>Specifies the <var class="Ar">name</var> of the ports tree to use.
       (Default: &#x201C;<code class="Li">default</code>&#x201D;)</dd>
-  <dt><a class="permalink" href="#q"><code class="Fl" id="q">-q</code></a></dt>
+  <dt id="q"><a class="permalink" href="#q"><code class="Fl">-q</code></a></dt>
   <dd>When used with <code class="Fl">-l</code>, remove the header in the list
       view.</dd>
-  <dt><a class="permalink" href="#U"><code class="Fl" id="U">-U</code></a>
+  <dt id="U"><a class="permalink" href="#U"><code class="Fl">-U</code></a>
     <var class="Ar">url</var></dt>
   <dd>Specifies which url to checkout from when using the
       <code class="Cm">git</code> or <code class="Cm">svn</code> methods.</dd>
-  <dt><a class="permalink" href="#v"><code class="Fl" id="v">-v</code></a></dt>
+  <dt id="v"><a class="permalink" href="#v"><code class="Fl">-v</code></a></dt>
   <dd>Show more verbose output.</dd>
 </dl>
 </section>
 <section class="Sh">
 <h1 class="Sh" id="EXAMPLES"><a class="permalink" href="#EXAMPLES">EXAMPLES</a></h1>
 <ul class="Bl-item">
-  <li>Creates a new checkout from Git called <b class="Sy">default</b> from
-      FreeBSD's official ports tree branch <b class="Sy">main</b>.
-    <div class="Bd Pp Bd-indent">
-    <pre>
-<code class="Li">#
-</code> <code class="Ic">poudriere ports -c
-</code>
-    </pre>
+  <li id="default">Creates a new checkout from Git called
+      <a class="permalink" href="#default"><b class="Sy">default</b></a> from
+      FreeBSD's official ports tree branch
+      <a class="permalink" href="#main"><b class="Sy" id="main">main</b></a>.
+    <div class="Bd Pp Bd-indent Li">
+    <pre><code class="Li">#</code> <code class="Ic">poudriere ports -c</code></pre>
     </div>
   </li>
-  <li>Creates a new checkout from Git called <b class="Sy">quarterly</b> from
-      FreeBSD's official ports tree branch <b class="Sy">2021Q1</b>.
-    <div class="Bd Pp Bd-indent">
-    <pre>
-<code class="Li">#
-</code> <code class="Ic">poudriere ports -c -p quarterly -B 2021Q1
-</code>
-    </pre>
+  <li id="2021Q1">Creates a new checkout from Git called
+      <b class="Sy">quarterly</b> from FreeBSD's official ports tree branch
+      <a class="permalink" href="#2021Q1"><b class="Sy">2021Q1</b></a>.
+    <div class="Bd Pp Bd-indent Li">
+    <pre><code class="Li">#</code> <code class="Ic">poudriere ports -c -p quarterly -B 2021Q1</code></pre>
     </div>
   </li>
   <li>Updates ports tree named <b class="Sy">quarterly</b>.
-    <div class="Bd Pp Bd-indent">
-    <pre>
-<code class="Li">#
-</code> <code class="Ic">poudriere ports -u -p quarterly
-</code>
-    </pre>
+    <div class="Bd Pp Bd-indent Li">
+    <pre><code class="Li">#</code> <code class="Ic">poudriere ports -u -p quarterly</code></pre>
     </div>
   </li>
-  <li>Import a local manually-managed ports tree named <b class="Sy">local</b>
-      from <span class="Pa">/usr/ports</span>.
-    <div class="Bd Pp Bd-indent">
-    <pre>
-<code class="Li">#
-</code> <code class="Ic">poudriere ports -c -p local -m null -M /usr/ports
-</code>
-    </pre>
+  <li id="local">Import a local manually-managed ports tree named
+      <a class="permalink" href="#local"><b class="Sy">local</b></a> from
+      <span class="Pa">/usr/ports</span>.
+    <div class="Bd Pp Bd-indent Li">
+    <pre><code class="Li">#</code> <code class="Ic">poudriere ports -c -p local -m null -M /usr/ports</code></pre>
     </div>
   </li>
 </ul>
@@ -177,10 +165,10 @@ Except for <code class="Fl">-l</code>, all of the subcommands require the
 <section class="Sh">
 <h1 class="Sh" id="ENVIRONMENT"><a class="permalink" href="#ENVIRONMENT">ENVIRONMENT</a></h1>
 <dl class="Bl-tag">
-  <dt><a class="permalink" href="#FETCH_BIND_ADDRESS"><code class="Ev" id="FETCH_BIND_ADDRESS">FETCH_BIND_ADDRESS</code></a></dt>
+  <dt id="FETCH_BIND_ADDRESS"><a class="permalink" href="#FETCH_BIND_ADDRESS"><code class="Ev">FETCH_BIND_ADDRESS</code></a></dt>
   <dd>The bind address used by <a class="Xr" href="fetch.1-devel">fetch(1)</a>.
       See <a class="Xr" href="fetch.3-devel">fetch(3)</a> for more details.</dd>
-  <dt><a class="permalink" href="#HTTP_PROXY_HTTP_*_http_*_FTP_PROXY_FTP_*_http_*_SSL_*_NO_PROXY_no_proxy"><code class="Ev" id="HTTP_PROXY_HTTP_*_http_*_FTP_PROXY_FTP_*_http_*_SSL_*_NO_PROXY_no_proxy">HTTP_PROXY
+  <dt id="HTTP_PROXY"><a class="permalink" href="#HTTP_PROXY"><code class="Ev">HTTP_PROXY
     HTTP_* http_* FTP_PROXY FTP_* http_* SSL_* NO_PROXY no_proxy</code></a></dt>
   <dd>The proxy configuration for
       <a class="Xr" href="fetch.1-devel">fetch(1)</a>. See
@@ -191,24 +179,25 @@ Except for <code class="Fl">-l</code>, all of the subcommands require the
 <section class="Sh">
 <h1 class="Sh" id="SEE_ALSO"><a class="permalink" href="#SEE_ALSO">SEE
   ALSO</a></h1>
-<a class="Xr" href="poudriere.8-devel">poudriere(8)</a>,
-  <a class="Xr" href="poudriere-bulk.8-devel">poudriere-bulk(8)</a>,
-  <a class="Xr" href="poudriere-distclean.8-devel">poudriere-distclean(8)</a>,
-  <a class="Xr" href="poudriere-image.8-devel">poudriere-image(8)</a>,
-  <a class="Xr" href="poudriere-jail.8-devel">poudriere-jail(8)</a>,
-  <a class="Xr" href="poudriere-logclean.8-devel">poudriere-logclean(8)</a>,
-  <a class="Xr" href="poudriere-options.8-devel">poudriere-options(8)</a>,
-  <a class="Xr" href="poudriere-pkgclean.8-devel">poudriere-pkgclean(8)</a>,
-  <a class="Xr" href="poudriere-queue.8-devel">poudriere-queue(8)</a>,
-  <a class="Xr" href="poudriere-status.8-devel">poudriere-status(8)</a>,
-  <a class="Xr" href="poudriere-testport.8-devel">poudriere-testport(8)</a>,
-  <a class="Xr" href="poudriere-version.8-devel">poudriere-version(8)</a>
+<p class="Pp"><a class="Xr" href="poudriere.8-devel">poudriere(8)</a>,
+    <a class="Xr" href="poudriere-bulk.8-devel">poudriere-bulk(8)</a>,
+    <a class="Xr" href="poudriere-distclean.8-devel">poudriere-distclean(8)</a>,
+    <a class="Xr" href="poudriere-image.8-devel">poudriere-image(8)</a>,
+    <a class="Xr" href="poudriere-jail.8-devel">poudriere-jail(8)</a>,
+    <a class="Xr" href="poudriere-logclean.8-devel">poudriere-logclean(8)</a>,
+    <a class="Xr" href="poudriere-options.8-devel">poudriere-options(8)</a>,
+    <a class="Xr" href="poudriere-pkgclean.8-devel">poudriere-pkgclean(8)</a>,
+    <a class="Xr" href="poudriere-queue.8-devel">poudriere-queue(8)</a>,
+    <a class="Xr" href="poudriere-status.8-devel">poudriere-status(8)</a>,
+    <a class="Xr" href="poudriere-testport.8-devel">poudriere-testport(8)</a>,
+    <a class="Xr" href="poudriere-version.8-devel">poudriere-version(8)</a></p>
 </section>
 <section class="Sh">
 <h1 class="Sh" id="AUTHORS"><a class="permalink" href="#AUTHORS">AUTHORS</a></h1>
-<span class="An">Baptiste Daroussin</span> &#x27E8;bapt@FreeBSD.org&#x27E9;
-<br/>
-<span class="An">Bryan Drewery</span> &#x27E8;bdrewery@FreeBSD.org&#x27E9;
+<p class="Pp"><span class="An">Baptiste Daroussin</span>
+    &#x27E8;bapt@FreeBSD.org&#x27E9;
+  <br/>
+  <span class="An">Bryan Drewery</span> &#x27E8;bdrewery@FreeBSD.org&#x27E9;</p>
 </section>
 </div>
 <table class="foot">
