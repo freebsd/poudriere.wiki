@@ -1,6 +1,6 @@
 # Release Notes
 
-## 3.4.0 [WIP]
+## 3.4.0
  
 * testport|bulk -b: New feature to fetch remote packages. See PACKAGE_FETCH options in poudriere.conf.sample.
 * bulk: IGNORED and BLACKLISTED ports are now trimmed before build. This reduces queue size
