@@ -1,6 +1,7 @@
 # Release Notes
 
 ## 3.4.0 [WIP]
+ 
 * testport|bulk -b: New feature to fetch remote packages. See PACKAGE_FETCH options in poudriere.conf.sample.
 * bulk: IGNORED and BLACKLISTED ports are now trimmed before build. This reduces queue size
   and avoids building dependencies that are not needed.
@@ -68,3 +69,22 @@
 * bulk: New SIGINFO output. Now with tmpfs space usage, cpu%/mem%(rss) from ps.
 * bulk: Add a mechanishm to avoid building rust in tmpfs.
   See poudriere.conf.sample for `TMPFS_BLACKLIST` and `TMPFS_BLACKLIST_TMPDIR`.
+* Remove obsolete test for vfs.mnt_free_list_batch
+* jail: -l sort properly by version
+* options: Error on mutually-exclusive command flags
+* sh: make stat a builtin
+* Use setsid(1) for port build phases
+* bulk/testport: Store bulk output in logs/{bulk,testport}.log
+* Adding pushover support for notification
+* image: document hybridiso
+* remove jexecd
+* remove unused libnv
+* umount: unconditionnaly use MNT_NONBUSY
+* options: supports both portconfig and dialog4ports
+* Adding pushover support for notification
+* Add support for subpackages
+* Add option to force rebuilding repo and signing.
+* Add hosts entry for jail (ref or builder) (needed for newer jdk)
+* reduce the amount of i/o and the number of call to fsync
+* image: regenerate pwd database to account for overlays
+
