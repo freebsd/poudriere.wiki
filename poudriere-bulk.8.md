@@ -1,4 +1,4 @@
-### This page is auto-generated from src/bin/poudriere-bulk.8
+### This page is auto-generated from src/man/poudriere-bulk.8
 <table class="head">
   <tr>
     <td class="head-ltitle">POUDRIERE-BULK(8)</td>
@@ -9,50 +9,60 @@
 <div class="manual-text">
 <section class="Sh">
 <h1 class="Sh" id="NAME"><a class="permalink" href="#NAME">NAME</a></h1>
-<p class="Pp"><code class="Nm">poudriere-bulk</code> &#x2014;
+<p class="Pp"><code class="Nm">poudriere bulk</code> &#x2014;
     <span class="Nd">build a ready-to-export package tree</span></p>
 </section>
 <section class="Sh">
 <h1 class="Sh" id="SYNOPSIS"><a class="permalink" href="#SYNOPSIS">SYNOPSIS</a></h1>
 <table class="Nm">
   <tr>
-    <td><code class="Nm">poudriere</code></td>
-    <td><code class="Cm">bulk</code> <code class="Fl">-a</code>
-      <code class="Fl">-j</code> <var class="Ar">name</var>
-      [<code class="Fl">-CcFIikNnRrSTtvw</code>] [<code class="Fl">-B</code>
-      <var class="Ar">name</var>] [<code class="Fl">-J</code>
-      <var class="Ar">maxjobs</var>[<code class="Cm">:</code><var class="Ar">prebuildmaxjobs</var>]]
-      [<code class="Fl">-p</code> <var class="Ar">tree</var>]
-      [<code class="Fl">-z</code> <var class="Ar">set</var>]</td>
-  </tr>
-</table>
-<br/>
-<table class="Nm">
-  <tr>
-    <td><code class="Nm">poudriere</code></td>
-    <td><code class="Cm">bulk</code> <code class="Fl">-f</code>
-      <var class="Ar">file</var> [[<code class="Fl">-f</code>
-      <var class="Ar">file2</var>] <var class="Ar">...</var>]
-      <code class="Fl">-j</code> <var class="Ar">name</var>
-      [<code class="Fl">-CcFIikNnRrSTtvw</code>] [<code class="Fl">-B</code>
-      <var class="Ar">name</var>] [<code class="Fl">-J</code>
-      <var class="Ar">maxjobs</var>[<code class="Cm">:</code><var class="Ar">prebuildmaxjobs</var>]]
-      [<code class="Fl">-p</code> <var class="Ar">tree</var>]
-      [<code class="Fl">-z</code> <var class="Ar">set</var>]</td>
-  </tr>
-</table>
-<br/>
-<table class="Nm">
-  <tr>
-    <td><code class="Nm">poudriere</code></td>
-    <td><code class="Cm">bulk</code> <code class="Fl">-j</code>
+    <td><code class="Nm">poudriere bulk</code></td>
+    <td><code class="Fl">-a</code> <code class="Fl">-j</code>
       <var class="Ar">name</var> [<code class="Fl">-CcFIikNnRrSTtvw</code>]
       [<code class="Fl">-B</code> <var class="Ar">name</var>]
+      [<code class="Fl">-b</code> <var class="Ar">branch</var>]
       [<code class="Fl">-J</code>
       <var class="Ar">maxjobs</var>[<code class="Cm">:</code><var class="Ar">prebuildmaxjobs</var>]]
-      [<code class="Fl">-p</code> <var class="Ar">tree</var>]
-      [<code class="Fl">-z</code> <var class="Ar">set</var>]
-      <var class="Ar">origin</var> [<var class="Ar">origin2 ...</var>]</td>
+      [<code class="Fl">-O</code> <var class="Ar">overlay</var>
+      [<code class="Fl">-O</code> <var class="Ar">overlay2</var>
+      <var class="Ar">...</var>]] [<code class="Fl">-p</code>
+      <var class="Ar">tree</var>] [<code class="Fl">-z</code>
+      <var class="Ar">set</var>]</td>
+  </tr>
+</table>
+<br/>
+<table class="Nm">
+  <tr>
+    <td><code class="Nm">poudriere bulk</code></td>
+    <td><code class="Fl">-f</code> <var class="Ar">file</var>
+      [<code class="Fl">-f</code> <var class="Ar">file2</var>
+      <var class="Ar">...</var>] <code class="Fl">-j</code>
+      <var class="Ar">name</var> [<code class="Fl">-CcFIikNnRrSTtvw</code>]
+      [<code class="Fl">-B</code> <var class="Ar">name</var>]
+      [<code class="Fl">-b</code> <var class="Ar">branch</var>]
+      [<code class="Fl">-J</code>
+      <var class="Ar">maxjobs</var>[<code class="Cm">:</code><var class="Ar">prebuildmaxjobs</var>]]
+      [<code class="Fl">-O</code> <var class="Ar">overlay</var>
+      [<code class="Fl">-O</code> <var class="Ar">overlay2</var>
+      <var class="Ar">...</var>]] [<code class="Fl">-p</code>
+      <var class="Ar">tree</var>] [<code class="Fl">-z</code>
+      <var class="Ar">set</var>]</td>
+  </tr>
+</table>
+<br/>
+<table class="Nm">
+  <tr>
+    <td><code class="Nm">poudriere bulk</code></td>
+    <td><code class="Fl">-j</code> <var class="Ar">name</var>
+      [<code class="Fl">-CcFIikNnRrSTtvw</code>] [<code class="Fl">-B</code>
+      <var class="Ar">name</var>] [<code class="Fl">-b</code>
+      <var class="Ar">branch</var>] [<code class="Fl">-J</code>
+      <var class="Ar">maxjobs</var>[<code class="Cm">:</code><var class="Ar">prebuildmaxjobs</var>]]
+      [<code class="Fl">-O</code> <var class="Ar">overlay</var>
+      [<code class="Fl">-O</code> <var class="Ar">overlay2</var>
+      <var class="Ar">...</var>]] [<code class="Fl">-p</code>
+      <var class="Ar">tree</var>] [<code class="Fl">-z</code>
+      <var class="Ar">set</var>] <var class="Ar">origin ...</var></td>
   </tr>
 </table>
 </section>
@@ -111,6 +121,55 @@
       <var class="Ar">YYYY-MM-DD_HH:MM:SS</var> will be used. This can be used
       to resume a previous build and use the same log and URL paths. Resuming a
       build will not retry built/failed/skipped/ignored packages.</dd>
+  <dt id="b"><a class="permalink" href="#b"><code class="Fl">-b</code></a>
+    <var class="Ar">branch</var></dt>
+  <dd>Fetch binary packages from a binary package repository instead of building
+      them. The <var class="Ar">branch</var> argument can be one of the
+      following: <code class="Cm">latest</code>,
+      <code class="Cm">quarterly</code>,
+      <code class="Cm">release_</code><var class="Ar">X</var> (where
+      <var class="Ar">X</var> is the minor version of a release, e.g.,
+      &#x201C;0&#x201D;), or <var class="Ar">url</var>.
+    <p class="Pp">With this option <code class="Nm">poudriere</code> will first
+        try to fetch a binary package from the specified binary package
+        repository.</p>
+    <p class="Pp"><code class="Nm">poudriere</code> will only use packages
+      that:</p>
+    <ul class="Bl-bullet Bl-compact">
+      <li id="pkg">come from a repository having the same or older version of
+          <a class="permalink" href="#pkg"><b class="Sy">pkg</b></a>.</li>
+      <li>do not have a locally fetched package already.</li>
+      <li>are not IGNORED.</li>
+      <li>match the expected local version.</li>
+      <li>match the expected ABI.</li>
+      <li>match the expected runtime and library dependencies.</li>
+      <li id="CHECK_CHANGED_OPTIONS">match the expected OPTIONS when
+          <a class="permalink" href="#CHECK_CHANGED_OPTIONS"><b class="Sy">CHECK_CHANGED_OPTIONS</b></a>
+          is enabled (default: on).</li>
+      <li>is NOT listed in <code class="Cm">PACKAGE_FETCH_BLACKLIST</code>.</li>
+      <li>is NOT listed with <code class="Fl">-C</code>, or
+          <code class="Fl">-c</code>, when <code class="Fl">-t</code> is
+        used.</li>
+    </ul>
+    The <code class="Fl">-v</code> flag can be used to show these decisions
+      during build. Specifing twice will show more details on why some are
+      skipped.
+    <p class="Pp" id="WARNING"><a class="permalink" href="#WARNING"><b class="Sy">WARNING</b></a>:
+        <code class="Nm">poudriere</code> has no way of determining differences
+        outside of the above list. That is, if the local ports framework, or
+        port, has custom patches or special
+        <a class="permalink" href="#WITH_FOO"><b class="Sy" id="WITH_FOO">WITH_FOO</b></a>
+        knobs (not OPTIONS) then it is required to add its name into
+        <b class="Sy">PACKAGE_FETCH_BLACKLIST</b>. Otherwise a package may be
+        fetched and used that lacks the custom patch or knob.</p>
+    <p class="Pp" id="PACKAGE_FETCH_BRANCH">See
+        <a class="permalink" href="#PACKAGE_FETCH_BRANCH"><b class="Sy">PACKAGE_FETCH_BRANCH</b></a>,
+        <a class="permalink" href="#PACKAGE_FETCH_URL"><b class="Sy" id="PACKAGE_FETCH_URL">PACKAGE_FETCH_URL</b></a>,
+        <b class="Sy">PACKAGE_FETCH_BLACKLIST</b>, and
+        <a class="permalink" href="#PACKAGE_FETCH_WHITELIST"><b class="Sy" id="PACKAGE_FETCH_WHITELIST">PACKAGE_FETCH_WHITELIST</b></a>
+        in <span class="Pa">poudriere.conf.sample</span>. The entries in the
+        lists will be matched against package names without versions.</p>
+  </dd>
   <dt id="C"><a class="permalink" href="#C"><code class="Fl">-C</code></a></dt>
   <dd>Clean only the packages specified on the command line or in the file given
       by <code class="Fl">-f</code> <var class="Ar">file</var>. Implies
@@ -121,6 +180,17 @@
   <dt id="F"><a class="permalink" href="#F"><code class="Fl">-F</code></a></dt>
   <dd>Fetch only from the original <var class="Va">MASTER_SITES</var>. Skip
       <span class="Ux">FreeBSD</span> mirrors.</dd>
+  <dt id="I"><a class="permalink" href="#I"><code class="Fl">-I</code></a></dt>
+  <dd>Advanced interactive mode.
+    <p class="Pp">Leave the jail running with ports installed after building and
+        testing. It is a convenient way to do some additional testing. See
+        <a class="Xr" href="poudriere-jail.8">poudriere-jail(8)</a> to learn how
+        to stop a running poudriere jail.</p>
+    <p class="Pp">Similarly to <code class="Fl">-i</code>, the
+        <code class="Fl">-I</code> flag will cause
+        <a class="Xr" href="pkg.conf.5">pkg.conf(5)</a> to be installed in the
+        jail.</p>
+  </dd>
   <dt id="i"><a class="permalink" href="#i"><code class="Fl">-i</code></a></dt>
   <dd>Interactive mode.
     <p class="Pp">Open an interactive shell session in the jail after the build
@@ -134,9 +204,6 @@
         <span class="Ux">FreeBSD</span> repository will be disabled by
       default.</p>
   </dd>
-  <dt id="j"><a class="permalink" href="#j"><code class="Fl">-j</code></a>
-    <var class="Ar">name</var></dt>
-  <dd>Run the bulk build on the jail named <var class="Ar">name</var>.</dd>
   <dt id="J"><a class="permalink" href="#J"><code class="Fl">-J</code></a>
     <var class="Ar">maxjobs</var>[<code class="Cm">:</code><var class="Ar">prebuildmaxjobs</var>]</dt>
   <dd>Specify the number of jobs that will run in parallel for a bulk build. The
@@ -144,30 +211,37 @@
       number of jobs used for the steps before the build, they are more IO bound
       than CPU bound, so you may want to use a different number. The default
       pre-build value is 1.25 times the value of the build value.</dd>
-  <dt id="I"><a class="permalink" href="#I"><code class="Fl">-I</code></a></dt>
-  <dd>Advanced interactive mode.
-    <p class="Pp">Leave the jail running with ports installed after building and
-        testing. It is a convenient way to do some additional testing. See
-        <a class="Xr" href="poudriere-jail.8">poudriere-jail(8)</a> to learn how
-        to stop a running poudriere jail.</p>
-    <p class="Pp">Similarly to <code class="Fl">-i</code>, the
-        <code class="Fl">-I</code> flag will cause
-        <a class="Xr" href="pkg.conf.5">pkg.conf(5)</a> to be installed in the
-        jail.</p>
-  </dd>
+  <dt id="j"><a class="permalink" href="#j"><code class="Fl">-j</code></a>
+    <var class="Ar">name</var></dt>
+  <dd>Run the bulk build on the jail named <var class="Ar">name</var>.</dd>
   <dt id="k"><a class="permalink" href="#k"><code class="Fl">-k</code></a></dt>
   <dd>Do not consider failures to be fatal when using
       <code class="Fl">-t</code>. Do not skip dependent ports on findings. This
       flag is automatically set when using <code class="Fl">-at</code>.</dd>
   <dt id="N"><a class="permalink" href="#N"><code class="Fl">-N</code></a></dt>
   <dd>Do not build a package repository when the build is completed.</dd>
+  <dt id="NN"><a class="permalink" href="#NN"><code class="Fl">-NN</code></a></dt>
+  <dd>Do not commit the package repository when the build is completed. This can
+      be used to do a full test build but have the opportunity to delete it all
+      rather than publish it. The packages will be stored in a
+      <span class="Pa">.building</span> directory that can be removed manually,
+      otherwise the next build will resume from that directory. Depends on
+      <code class="Cm">ATOMIC_PACKAGE_REPOSITORY</code> being set to
+      <a class="permalink" href="#yes"><b class="Sy" id="yes">yes</b></a>.</dd>
   <dt id="n"><a class="permalink" href="#n"><code class="Fl">-n</code></a></dt>
   <dd>Dry run. Show what would be done, but do not actually build or delete any
       packages.</dd>
+  <dt id="O"><a class="permalink" href="#O"><code class="Fl">-O</code></a>
+    <var class="Ar">overlay</var></dt>
+  <dd>Specify an extra
+      <a class="Xr" href="poudriere-ports.8">poudriere-ports(8)</a> tree to use
+      as an overlay. Multiple <code class="Fl">-O</code>
+      <var class="Ar">overlay</var> arguments may be specified to stack
+    them.</dd>
   <dt id="p"><a class="permalink" href="#p"><code class="Fl">-p</code></a>
     <var class="Ar">tree</var></dt>
   <dd>Specify on which ports <var class="Ar">tree</var> the bulk build will be
-      done.</dd>
+      done. (Default: &#x201C;<code class="Li">default</code>&#x201D;)</dd>
   <dt id="R"><a class="permalink" href="#R"><code class="Fl">-R</code></a></dt>
   <dd>Clean <var class="Va">RESTRICTED</var> packages after building.</dd>
   <dt id="r"><a class="permalink" href="#r"><code class="Fl">-r</code></a></dt>
@@ -199,6 +273,15 @@
       <i class="Em">CUSTOMIZATION</i> section in
       <a class="Xr" href="poudriere.8">poudriere(8)</a> for examples of how this
       is used.</dd>
+</dl>
+</section>
+<section class="Sh">
+<h1 class="Sh" id="ENVIRONMENT"><a class="permalink" href="#ENVIRONMENT">ENVIRONMENT</a></h1>
+<dl class="Bl-tag">
+  <dt id="POUDRIERE_INTERACTIVE_NO_INSTALL"><a class="permalink" href="#POUDRIERE_INTERACTIVE_NO_INSTALL"><code class="Ev">POUDRIERE_INTERACTIVE_NO_INSTALL</code></a></dt>
+  <dd>If specified, the package is not installed in interactive mode.</dd>
+  <dt id="TERM"><a class="permalink" href="#TERM"><code class="Ev">TERM</code></a></dt>
+  <dd>Passed through for interactive modes.</dd>
 </dl>
 </section>
 <section class="Sh">
@@ -240,7 +323,7 @@
 </div>
 <table class="foot">
   <tr>
-    <td class="foot-date">March 10, 2019</td>
-    <td class="foot-os">FreeBSD 14.0-CURRENT</td>
+    <td class="foot-date">July 5, 2022</td>
+    <td class="foot-os">FreeBSD 15.0-CURRENT</td>
   </tr>
 </table>

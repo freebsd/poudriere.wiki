@@ -1,4 +1,4 @@
-### This page is auto-generated from src/bin/poudriere-version.8
+### This page is auto-generated from src/man/poudriere-version.8
 <table class="head">
   <tr>
     <td class="head-ltitle">POUDRIERE-VERSION(8)</td>
@@ -9,16 +9,15 @@
 <div class="manual-text">
 <section class="Sh">
 <h1 class="Sh" id="NAME"><a class="permalink" href="#NAME">NAME</a></h1>
-<p class="Pp"><code class="Nm">poudriere-version</code> &#x2014;
+<p class="Pp"><code class="Nm">poudriere version</code> &#x2014;
     <span class="Nd">show the current version</span></p>
 </section>
 <section class="Sh">
 <h1 class="Sh" id="SYNOPSIS"><a class="permalink" href="#SYNOPSIS">SYNOPSIS</a></h1>
 <table class="Nm">
   <tr>
-    <td><code class="Nm">poudriere</code></td>
-    <td>[<var class="Ar">poudriere-options</var>]
-      <code class="Cm">version</code> [<var class="Ar">options</var>]</td>
+    <td><code class="Nm">poudriere version</code></td>
+    <td>[<var class="Ar">options</var>]</td>
   </tr>
 </table>
 </section>
@@ -53,6 +52,6 @@
 <table class="foot">
   <tr>
     <td class="foot-date">March 8, 2018</td>
-    <td class="foot-os">FreeBSD 14.0-CURRENT</td>
+    <td class="foot-os">FreeBSD 15.0-CURRENT</td>
   </tr>
 </table>

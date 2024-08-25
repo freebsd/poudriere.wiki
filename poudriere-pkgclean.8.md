@@ -1,4 +1,4 @@
-### This page is auto-generated from src/bin/poudriere-pkgclean.8
+### This page is auto-generated from src/man/poudriere-pkgclean.8
 <table class="head">
   <tr>
     <td class="head-ltitle">POUDRIERE-PKGCLEAN(8)</td>
@@ -9,34 +9,36 @@
 <div class="manual-text">
 <section class="Sh">
 <h1 class="Sh" id="NAME"><a class="permalink" href="#NAME">NAME</a></h1>
-<p class="Pp"><code class="Nm">poudriere-pkgclean</code> &#x2014;
+<p class="Pp"><code class="Nm">poudriere pkgclean</code> &#x2014;
     <span class="Nd">cleanup old or unwanted packages</span></p>
 </section>
 <section class="Sh">
 <h1 class="Sh" id="SYNOPSIS"><a class="permalink" href="#SYNOPSIS">SYNOPSIS</a></h1>
 <table class="Nm">
   <tr>
-    <td><code class="Nm">poudriere</code></td>
-    <td>[<var class="Ar">poudriere-options</var>]
-      <code class="Cm">pkgclean</code> <var class="Ar">subcommand</var>
-      [<var class="Ar">options</var>]</td>
+    <td><code class="Nm">poudriere pkgclean</code></td>
+    <td><var class="Ar">subcommand</var> [<var class="Ar">options</var>]</td>
   </tr>
 </table>
 <br/>
 <table class="Nm">
   <tr>
-    <td><code class="Nm">poudriere</code></td>
-    <td>[<var class="Ar">poudriere-options</var>]
-      <code class="Cm">pkgclean</code> [<var class="Ar">options</var>]
-      <var class="Ar">origin</var> [<var class="Ar">origin2</var>
-      [<var class="Ar">...</var>]]</td>
+    <td><code class="Nm">poudriere pkgclean</code></td>
+    <td>[<var class="Ar">options</var>] <var class="Ar">origin</var>
+      [<var class="Ar">origin2</var> [<var class="Ar">...</var>]]</td>
   </tr>
 </table>
 </section>
 <section class="Sh">
 <h1 class="Sh" id="DESCRIPTION"><a class="permalink" href="#DESCRIPTION">DESCRIPTION</a></h1>
 <p class="Pp">This command is used to delete all packages not specified to
-    build.</p>
+    build. By default packages
+    <a class="permalink" href="#not"><i class="Em" id="not">not listed</i></a>
+    will be deleted; Listed packages, and their dependencies, will be kept.</p>
+<p class="Pp">If <code class="Fl">-C</code> is specified then packages listed on
+    the command line will be deleted rather than kept. Their orphaned
+    dependencies will not be deleted. A second run with a full list of wanted
+    packages is needed to cleanup orphaned dependencies.</p>
 <p class="Pp">Either a subcommand or a list of port origins must be
   supplied.</p>
 </section>
@@ -58,27 +60,47 @@
 <section class="Sh">
 <h1 class="Sh" id="OPTIONS"><a class="permalink" href="#OPTIONS">OPTIONS</a></h1>
 <dl class="Bl-tag">
-  <dt id="j"><a class="permalink" href="#j"><code class="Fl">-j</code></a>
-    <var class="Ar">name</var></dt>
-  <dd>Jail to use for the packages to inspect.</dd>
+  <dt id="C"><a class="permalink" href="#C"><code class="Fl">-C</code></a></dt>
+  <dd>Delete the listed packages rather than keep them. This can be used to
+      delete specific packages that need to be rebuilt while keeping them in the
+      port list file. <code class="Fl">-r</code> can be specified to delete
+      reverse dependencies as well.</dd>
   <dt id="J"><a class="permalink" href="#J"><code class="Fl">-J</code></a>
     <var class="Ar">number</var></dt>
   <dd>This argument specifies how many <var class="Ar">number</var> jobs will
       run in parallel for gathering package information.</dd>
-  <dt id="n"><a class="permalink" href="#n"><code class="Fl">-n</code></a></dt>
-  <dd>Dry run, do not actually delete anything.</dd>
+  <dt id="j"><a class="permalink" href="#j"><code class="Fl">-j</code></a>
+    <var class="Ar">name</var></dt>
+  <dd>Jail to use for the packages to inspect.</dd>
   <dt id="N"><a class="permalink" href="#N"><code class="Fl">-N</code></a></dt>
   <dd>Do not build package repository when done cleaning.</dd>
+  <dt id="n"><a class="permalink" href="#n"><code class="Fl">-n</code></a></dt>
+  <dd>Dry run, do not actually delete anything.</dd>
+  <dt id="O"><a class="permalink" href="#O"><code class="Fl">-O</code></a>
+    <var class="Ar">overlay</var></dt>
+  <dd>Specify an extra ports tree to use as an overlay. Multiple
+      <code class="Fl">-O</code> <var class="Ar">overlay</var> arguments may be
+      specified to stack them.
+    <p class="Pp">These overlays should be setup with
+        <a class="Xr" href="poudriere-ports.8">poudriere-ports(8)</a>.</p>
+  </dd>
   <dt id="p"><a class="permalink" href="#p"><code class="Fl">-p</code></a>
     <var class="Ar">tree</var></dt>
-  <dd>Specifies which ports <var class="Ar">tree</var> to use.</dd>
+  <dd>Specifies which ports <var class="Ar">tree</var> to use. (Default:
+      &#x201C;<code class="Li">default</code>&#x201D;)</dd>
+  <dt id="r"><a class="permalink" href="#r"><code class="Fl">-r</code></a></dt>
+  <dd>When <code class="Fl">-C</code> is specified then all reverse dependencies
+      will be deleted as well. This can be used to later force rebuild anything
+      depending on the listed packages.</dd>
   <dt id="R"><a class="permalink" href="#R"><code class="Fl">-R</code></a></dt>
   <dd>Also clean restricted packages.</dd>
-  <dt id="y"><a class="permalink" href="#y"><code class="Fl">-y</code></a></dt>
-  <dd>Assume yes, do not confirm and just delete the files.</dd>
+  <dt id="u"><a class="permalink" href="#u"><code class="Fl">-u</code></a></dt>
+  <dd>Force rebuilding and signing the repo, even if no change was made.</dd>
   <dt id="v"><a class="permalink" href="#v"><code class="Fl">-v</code></a></dt>
   <dd>This will show more information during the build. Specify twice to enable
       debug output.</dd>
+  <dt id="y"><a class="permalink" href="#y"><code class="Fl">-y</code></a></dt>
+  <dd>Assume yes, do not confirm and just delete the files.</dd>
   <dt id="z"><a class="permalink" href="#z"><code class="Fl">-z</code></a>
     <var class="Ar">set</var></dt>
   <dd>SET to use for the packages to inspect.</dd>
@@ -109,7 +131,7 @@
 </div>
 <table class="foot">
   <tr>
-    <td class="foot-date">March 14, 2018</td>
-    <td class="foot-os">FreeBSD 14.0-CURRENT</td>
+    <td class="foot-date">June 6, 2022</td>
+    <td class="foot-os">FreeBSD 15.0-CURRENT</td>
   </tr>
 </table>

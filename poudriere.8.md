@@ -1,4 +1,4 @@
-### This page is auto-generated from src/bin/poudriere.8
+### This page is auto-generated from src/man/poudriere.8
 <table class="head">
   <tr>
     <td class="head-ltitle">POUDRIERE(8)</td>
@@ -33,14 +33,14 @@
 <p class="Pp"><code class="Nm">poudriere</code> accepts the following global
     options.</p>
 <dl class="Bl-tag">
+  <dt id="A"><a class="permalink" href="#A"><code class="Fl">-A</code></a></dt>
+  <dd>Force color support, even if not in a TTY.</dd>
   <dt id="e"><a class="permalink" href="#e"><code class="Fl">-e</code></a>
     <var class="Ar">etcdir</var></dt>
   <dd>Path to the directory where <code class="Nm">poudriere</code> will find
       its configuration data. See <a class="Sx" href="#FILES">FILES</a> and
       <a class="Sx" href="#ENVIRONMENT">ENVIRONMENT</a> for more
     information.</dd>
-  <dt id="A"><a class="permalink" href="#A"><code class="Fl">-A</code></a></dt>
-  <dd>Force color support, even if not in a TTY.</dd>
   <dt id="N"><a class="permalink" href="#N"><code class="Fl">-N</code></a></dt>
   <dd>Disable color support.</dd>
   <dt id="v"><a class="permalink" href="#v"><code class="Fl">-v</code></a></dt>
@@ -104,35 +104,18 @@
 </section>
 <section class="Sh">
 <h1 class="Sh" id="ENVIRONMENT"><a class="permalink" href="#ENVIRONMENT">ENVIRONMENT</a></h1>
-<p class="Pp">The <code class="Nm">poudriere</code> command may use the
-    following environment variables:</p>
 <dl class="Bl-tag">
-  <dt id="POUDRIERE_ETC"><a class="permalink" href="#POUDRIERE_ETC"><b class="Sy">POUDRIERE_ETC</b></a></dt>
+  <dt id="POUDRIERE_ETC"><a class="permalink" href="#POUDRIERE_ETC"><code class="Ev">POUDRIERE_ETC</code></a></dt>
   <dd>If specified, the path to poudriere's config directory. Defaults to
       <span class="Pa">/usr/local/etc</span>.</dd>
-  <dt id="UMASK"><a class="permalink" href="#UMASK"><b class="Sy">UMASK</b></a></dt>
+  <dt id="UMASK"><a class="permalink" href="#UMASK"><code class="Ev">UMASK</code></a></dt>
   <dd>The umask for files created by <code class="Nm">poudriere</code>. Defaults
       to
     <a class="permalink" href="#022."><b class="Sy" id="022.">022.</b></a></dd>
 </dl>
-<p class="Pp">The <code class="Nm">jail</code> and <code class="Nm">ports</code>
-    subcommands may additionally use the following environment variables:</p>
-<dl class="Bl-tag">
-  <dt id="FETCH_BIND_ADDRESS"><a class="permalink" href="#FETCH_BIND_ADDRESS"><b class="Sy">FETCH_BIND_ADDRESS</b></a></dt>
-  <dd>The bind address used by <a class="Xr" href="fetch.1">fetch(1)</a>. See
-      <a class="Xr" href="fetch.3">fetch(3)</a> for more details.</dd>
-  <dt id="HTTP_PROXY"><a class="permalink" href="#HTTP_PROXY"><b class="Sy">HTTP_PROXY
-    HTTP_* http_* FTP_PROXY FTP_* http_* SSL_* NO_PROXY no_proxy</b></a></dt>
-  <dd>The proxy configuration for <a class="Xr" href="fetch.1">fetch(1)</a>. See
-      <a class="Xr" href="fetch.3">fetch(3)</a> for other supported proxy
-      environment variables.</dd>
-</dl>
-<p class="Pp">The <code class="Nm">jail</code> subcommand may additionally use
-    the following environment variable:</p>
-<dl class="Bl-tag">
-  <dt id="MAKEOBJDIRPREFIX"><a class="permalink" href="#MAKEOBJDIRPREFIX"><b class="Sy">MAKEOBJDIRPREFIX</b></a></dt>
-  <dd style="width: auto;">&#x00A0;</dd>
-</dl>
+<p class="Pp">See subcommand manpage
+    <a class="Sx" href="#ENVIRONMENT">ENVIRONMENT</a> sections for more
+    information.</p>
 </section>
 <section class="Sh">
 <h1 class="Sh" id="FILES"><a class="permalink" href="#FILES">FILES</a></h1>
@@ -165,15 +148,15 @@
 <p class="Pp">First you have to create a jail, which will hold all the building
     infrastructure needs.</p>
 <p class="Pp"></p>
-<div class="Bd Bd-indent"><code class="Li">poudriere jail -c -v 8.2-RELEASE -a
-  amd64 -j 82amd64</code></div>
+<div class="Bd Bd-indent"><code class="Li">poudriere jail -c -v 13.1-RELEASE -a
+  amd64 -j 131amd64</code></div>
 <p class="Pp">A jail will take approximately 3GB of space.</p>
 <p class="Pp">Of course you can use another version of
     <span class="Ux">FreeBSD</span>, regardless of what version you are running.
     amd64 users can choose i386 arch like in this example:</p>
 <p class="Pp"></p>
-<div class="Bd Bd-indent"><code class="Li">poudriere jail -c -v 8.1-RELEASE -a
-  i386 -j 81i386</code></div>
+<div class="Bd Bd-indent"><code class="Li">poudriere jail -c -v 13.0-RELEASE -a
+  i386 -j 130i386</code></div>
 <p class="Pp">This command will fetch and install a minimal jail, small (~400MB)
     so you can create a lot of them. It will install the jail under the pool you
     have chosen, at poudriere/jailname.</p>
@@ -197,14 +180,14 @@
     packages to build must be specified.</p>
 <p class="Pp"></p>
 <div class="Bd Bd-indent"><code class="Li">poudriere bulk -f ~/pkglist -j
-  81i386</code></div>
+  130i386</code></div>
 <p class="Pp">[Find your packages]</p>
 <p class="Pp">Once the bulk build is over, you can meet your shiny new packages
     here:</p>
 <p class="Pp"></p>
 <div class="Bd
-  Bd-indent"><code class="Li"><span class="Pa">/usr/local/poudriere/data/packages/81i386</span></code></div>
-<p class="Pp">with 81i386 as the name of the jail.</p>
+  Bd-indent"><code class="Li"><span class="Pa">/usr/local/poudriere/data/packages/130i386</span></code></div>
+<p class="Pp">with 130i386 as the name of the jail.</p>
 </section>
 <section class="Ss">
 <h2 class="Ss" id="Test_a_single_port"><a class="permalink" href="#Test_a_single_port">Test
@@ -474,6 +457,6 @@
 <table class="foot">
   <tr>
     <td class="foot-date">March 4, 2019</td>
-    <td class="foot-os">FreeBSD 14.0-CURRENT</td>
+    <td class="foot-os">FreeBSD 15.0-CURRENT</td>
   </tr>
 </table>

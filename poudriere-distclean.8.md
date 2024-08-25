@@ -1,4 +1,4 @@
-### This page is auto-generated from src/bin/poudriere-distclean.8
+### This page is auto-generated from src/man/poudriere-distclean.8
 <table class="head">
   <tr>
     <td class="head-ltitle">POUDRIERE-DISTCLEAN(8)</td>
@@ -9,26 +9,23 @@
 <div class="manual-text">
 <section class="Sh">
 <h1 class="Sh" id="NAME"><a class="permalink" href="#NAME">NAME</a></h1>
-<p class="Pp"><code class="Nm">poudriere-distclean</code> &#x2014;
+<p class="Pp"><code class="Nm">poudriere distclean</code> &#x2014;
     <span class="Nd">cleanup old distfiles</span></p>
 </section>
 <section class="Sh">
 <h1 class="Sh" id="SYNOPSIS"><a class="permalink" href="#SYNOPSIS">SYNOPSIS</a></h1>
 <table class="Nm">
   <tr>
-    <td><code class="Nm">poudriere</code></td>
-    <td>[<var class="Ar">poudriere-options</var>]
-      <code class="Cm">distclean</code> <var class="Ar">subcommand</var>
-      [<var class="Ar">options</var>]</td>
+    <td><code class="Nm">poudriere distclean</code></td>
+    <td><var class="Ar">subcommand</var> [<var class="Ar">options</var>]</td>
   </tr>
 </table>
 <br/>
 <table class="Nm">
   <tr>
-    <td><code class="Nm">poudriere</code></td>
-    <td>[<var class="Ar">poudriere-options</var>]
-      <code class="Cm">distclean</code> [<var class="Ar">options</var>]
-      <var class="Ar">origin</var> [<var class="Ar">origin2 ...</var>]</td>
+    <td><code class="Nm">poudriere distclean</code></td>
+    <td>[<var class="Ar">options</var>] <var class="Ar">origin</var>
+      [<var class="Ar">origin2 ...</var>]</td>
   </tr>
 </table>
 </section>
@@ -63,7 +60,8 @@
   <dt id="p"><a class="permalink" href="#p"><code class="Fl">-p</code></a>
     <var class="Ar">tree</var></dt>
   <dd>Specifies which ports <var class="Ar">tree</var> to use. This can be
-      specified multiple times to consider multiple tress.</dd>
+      specified multiple times to consider multiple tress. The default ports
+      tree is &#x201C;<code class="Li">default</code>&#x201D;.</dd>
   <dt id="y"><a class="permalink" href="#y"><code class="Fl">-y</code></a></dt>
   <dd>Assume yes, do not confirm and just delete the files.</dd>
   <dt id="v"><a class="permalink" href="#v"><code class="Fl">-v</code></a></dt>
@@ -97,7 +95,7 @@
 </div>
 <table class="foot">
   <tr>
-    <td class="foot-date">March 8, 2018</td>
-    <td class="foot-os">FreeBSD 14.0-CURRENT</td>
+    <td class="foot-date">April 26, 2021</td>
+    <td class="foot-os">FreeBSD 15.0-CURRENT</td>
   </tr>
 </table>

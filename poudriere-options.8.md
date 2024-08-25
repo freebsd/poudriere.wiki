@@ -1,4 +1,4 @@
-### This page is auto-generated from src/bin/poudriere-options.8
+### This page is auto-generated from src/man/poudriere-options.8
 <table class="head">
   <tr>
     <td class="head-ltitle">POUDRIERE-OPTIONS(8)</td>
@@ -9,27 +9,24 @@
 <div class="manual-text">
 <section class="Sh">
 <h1 class="Sh" id="NAME"><a class="permalink" href="#NAME">NAME</a></h1>
-<p class="Pp"><code class="Nm">poudriere-options</code> &#x2014;
+<p class="Pp"><code class="Nm">poudriere options</code> &#x2014;
     <span class="Nd">configure the options for a given port</span></p>
 </section>
 <section class="Sh">
 <h1 class="Sh" id="SYNOPSIS"><a class="permalink" href="#SYNOPSIS">SYNOPSIS</a></h1>
 <table class="Nm">
   <tr>
-    <td><code class="Nm">poudriere</code></td>
-    <td>[<var class="Ar">poudriere-options</var>]
-      <code class="Cm">options</code> [<var class="Ar">options</var>]
-      <code class="Fl">-f</code> <var class="Ar">file</var></td>
+    <td><code class="Nm">poudriere options</code></td>
+    <td>[<var class="Ar">options</var>] <code class="Fl">-f</code>
+      <var class="Ar">file</var></td>
   </tr>
 </table>
 <br/>
 <table class="Nm">
   <tr>
-    <td><code class="Nm">poudriere</code></td>
-    <td>[<var class="Ar">poudriere-options</var>]
-      <code class="Cm">options</code> [<var class="Ar">options</var>]
-      <var class="Ar">origin</var> [<var class="Ar">origin2</var>
-      [<var class="Ar">...</var>]]</td>
+    <td><code class="Nm">poudriere options</code></td>
+    <td>[<var class="Ar">options</var>] <var class="Ar">origin</var>
+      [<var class="Ar">origin2</var> [<var class="Ar">...</var>]]</td>
   </tr>
 </table>
 </section>
@@ -47,14 +44,14 @@
   <dt id="a"><a class="permalink" href="#a"><code class="Fl">-a</code></a>
     <var class="Ar">architecture</var></dt>
   <dd>Specifies which <var class="Ar">architecture</var> of FreeBSD to use to
-      show options. (Default: the one of jail <var class="Ar">jailname</var>
-    )</dd>
-  <dt id="c"><a class="permalink" href="#c"><code class="Fl">-c</code></a></dt>
-  <dd>Use 'config' target, which will always show the dialog for the given
-      ports.</dd>
+      show options. (Default: the one of jail
+    <var class="Ar">jailname</var>)</dd>
   <dt id="C"><a class="permalink" href="#C"><code class="Fl">-C</code></a></dt>
   <dd>Use 'config-conditional' target, which will only bring up the dialog on
       new options for the given ports. (This is the default)</dd>
+  <dt id="c"><a class="permalink" href="#c"><code class="Fl">-c</code></a></dt>
+  <dd>Use 'config' target, which will always show the dialog for the given
+      ports.</dd>
   <dt id="f"><a class="permalink" href="#f"><code class="Fl">-f</code></a>
     <var class="Ar">file</var></dt>
   <dd>Absolute path to a file which contains the list of ports to configure.
@@ -63,12 +60,19 @@
   <dt id="j"><a class="permalink" href="#j"><code class="Fl">-j</code></a>
     <var class="Ar">jailname</var></dt>
   <dd>If given, configure the options only for the given jail.</dd>
-  <dt id="p"><a class="permalink" href="#p"><code class="Fl">-p</code></a>
-    <var class="Ar">portstree</var></dt>
-  <dd>Run the configuration inside the given ports tree (by default uses
-      default)</dd>
   <dt id="n"><a class="permalink" href="#n"><code class="Fl">-n</code></a></dt>
   <dd>Do not be recursive</dd>
+  <dt id="o"><a class="permalink" href="#o"><code class="Fl">-o</code></a>
+    <var class="Ar">port_dbdirname</var></dt>
+  <dd>Use the specified directory name to write the options to. This name will
+      expand to <span class="Pa">$POUDRIERE_ETC/$port_dbdirname</span>. This can
+      be used to write options to a different directory than
+      <code class="Fl">-jpz</code> specify. The <code class="Fl">-jpz</code>
+      flags will be used for the make.conf, poudriere.conf, and ports dir.</dd>
+  <dt id="p"><a class="permalink" href="#p"><code class="Fl">-p</code></a>
+    <var class="Ar">portstree</var></dt>
+  <dd>Run the configuration inside the given ports tree. (Default:
+      &#x201C;<code class="Li">default</code>&#x201D;)</dd>
   <dt id="r"><a class="permalink" href="#r"><code class="Fl">-r</code></a></dt>
   <dd>Remove port options instead of configuring them</dd>
   <dt id="s"><a class="permalink" href="#s"><code class="Fl">-s</code></a></dt>
@@ -79,6 +83,13 @@
       <a class="Sx" href="#CUSTOMIZATION">CUSTOMIZATION</a> in
       <a class="Xr" href="poudriere.8">poudriere(8)</a> for examples of how this
       is used.</dd>
+</dl>
+</section>
+<section class="Sh">
+<h1 class="Sh" id="ENVIRONMENT"><a class="permalink" href="#ENVIRONMENT">ENVIRONMENT</a></h1>
+<dl class="Bl-tag">
+  <dt id="TERM"><a class="permalink" href="#TERM"><code class="Ev">TERM</code></a></dt>
+  <dd>Passed through for interactive config editing.</dd>
 </dl>
 </section>
 <section class="Sh">
@@ -107,7 +118,7 @@
 </div>
 <table class="foot">
   <tr>
-    <td class="foot-date">March 8, 2018</td>
-    <td class="foot-os">FreeBSD 14.0-CURRENT</td>
+    <td class="foot-date">May 28, 2022</td>
+    <td class="foot-os">FreeBSD 15.0-CURRENT</td>
   </tr>
 </table>

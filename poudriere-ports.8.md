@@ -1,4 +1,4 @@
-### This page is auto-generated from src/bin/poudriere-ports.8
+### This page is auto-generated from src/man/poudriere-ports.8
 <table class="head">
   <tr>
     <td class="head-ltitle">POUDRIERE-PORTS(8)</td>
@@ -9,23 +9,22 @@
 <div class="manual-text">
 <section class="Sh">
 <h1 class="Sh" id="NAME"><a class="permalink" href="#NAME">NAME</a></h1>
-<p class="Pp"><code class="Nm">poudriere-ports</code> &#x2014;
+<p class="Pp"><code class="Nm">poudriere ports</code> &#x2014;
     <span class="Nd">manage ports trees</span></p>
 </section>
 <section class="Sh">
 <h1 class="Sh" id="SYNOPSIS"><a class="permalink" href="#SYNOPSIS">SYNOPSIS</a></h1>
 <table class="Nm">
   <tr>
-    <td><code class="Nm">poudriere</code></td>
-    <td>[<var class="Ar">poudriere-options</var>] <code class="Cm">ports</code>
-      <var class="Ar">subcommand</var> [<var class="Ar">options</var>]</td>
+    <td><code class="Nm">poudriere ports</code></td>
+    <td><var class="Ar">subcommand</var> [<var class="Ar">options</var>]</td>
   </tr>
 </table>
 </section>
 <section class="Sh">
 <h1 class="Sh" id="DESCRIPTION"><a class="permalink" href="#DESCRIPTION">DESCRIPTION</a></h1>
 <p class="Pp">This command provides management of different ports trees which
-    will be used by <code class="Nm">poudriere</code>.</p>
+    will be used by poudriere.</p>
 <p class="Pp">One subcommand must be supplied.</p>
 </section>
 <section class="Sh">
@@ -53,9 +52,6 @@
   <dt id="F"><a class="permalink" href="#F"><code class="Fl">-F</code></a></dt>
   <dd>When used with <code class="Fl">-c</code>, only create the needed file
       systems (for ZFS) and directories, but do not populate them.</dd>
-  <dt id="M"><a class="permalink" href="#M"><code class="Fl">-M</code></a>
-    <var class="Ar">mountpoint</var></dt>
-  <dd>Path to the source of a ports tree.</dd>
   <dt id="f"><a class="permalink" href="#f"><code class="Fl">-f</code></a>
     <var class="Ar">filesystem</var></dt>
   <dd>The name of the <var class="Ar">filesystem</var> to create for the ports
@@ -64,6 +60,9 @@
   <dt id="k"><a class="permalink" href="#k"><code class="Fl">-k</code></a></dt>
   <dd>When used with <code class="Fl">-d</code>, only unregister the ports tree
       without removing the files.</dd>
+  <dt id="M"><a class="permalink" href="#M"><code class="Fl">-M</code></a>
+    <var class="Ar">mountpoint</var></dt>
+  <dd>Path to the source of a ports tree.</dd>
   <dt id="m"><a class="permalink" href="#m"><code class="Fl">-m</code></a>
     <var class="Ar">method</var></dt>
   <dd>Specify which <var class="Ar">method</var> to use to create the ports
@@ -118,7 +117,8 @@
       the ports tree.</dd>
   <dt id="p"><a class="permalink" href="#p"><code class="Fl">-p</code></a>
     <var class="Ar">name</var></dt>
-  <dd>Specifies the <var class="Ar">name</var> of the ports tree to use.</dd>
+  <dd>Specifies the <var class="Ar">name</var> of the ports tree to use.
+      (Default: &#x201C;<code class="Li">default</code>&#x201D;)</dd>
   <dt id="q"><a class="permalink" href="#q"><code class="Fl">-q</code></a></dt>
   <dd>When used with <code class="Fl">-l</code>, remove the header in the list
       view.</dd>
@@ -164,14 +164,12 @@
 </section>
 <section class="Sh">
 <h1 class="Sh" id="ENVIRONMENT"><a class="permalink" href="#ENVIRONMENT">ENVIRONMENT</a></h1>
-<p class="Pp">The <code class="Nm">port</code> subcommand may use the following
-    environment variables:</p>
 <dl class="Bl-tag">
-  <dt id="FETCH_BIND_ADDRESS"><a class="permalink" href="#FETCH_BIND_ADDRESS"><b class="Sy">FETCH_BIND_ADDRESS</b></a></dt>
+  <dt id="FETCH_BIND_ADDRESS"><a class="permalink" href="#FETCH_BIND_ADDRESS"><code class="Ev">FETCH_BIND_ADDRESS</code></a></dt>
   <dd>The bind address used by <a class="Xr" href="fetch.1">fetch(1)</a>. See
       <a class="Xr" href="fetch.3">fetch(3)</a> for more details.</dd>
-  <dt id="HTTP_PROXY"><a class="permalink" href="#HTTP_PROXY"><b class="Sy">HTTP_PROXY
-    HTTP_* http_* FTP_PROXY FTP_* http_* SSL_* NO_PROXY no_proxy</b></a></dt>
+  <dt id="HTTP_PROXY"><a class="permalink" href="#HTTP_PROXY"><code class="Ev">HTTP_PROXY
+    HTTP_* http_* FTP_PROXY FTP_* http_* SSL_* NO_PROXY no_proxy</code></a></dt>
   <dd>The proxy configuration for <a class="Xr" href="fetch.1">fetch(1)</a>. See
       <a class="Xr" href="fetch.3">fetch(3)</a> for other supported proxy
       environment variables.</dd>
@@ -203,7 +201,7 @@
 </div>
 <table class="foot">
   <tr>
-    <td class="foot-date">April 9, 2021</td>
-    <td class="foot-os">FreeBSD 14.0-CURRENT</td>
+    <td class="foot-date">April 26, 2021</td>
+    <td class="foot-os">FreeBSD 15.0-CURRENT</td>
   </tr>
 </table>
