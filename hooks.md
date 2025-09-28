@@ -1,6 +1,11 @@
 Hooks should be installed to _/usr/local/etc/poudriere.d/hooks/HOOKNAME.sh_
 
-  Each hook is called with the following environment:
+Each hook has the following expanded variables passed into the positional parameters before any hook-specific ones listed later.
+```
+$hook_name $event $build_url $log_url $logdir ...
+```
+
+Each hook is called with the following environment:
 
 | Name                 | Description
 |----------------------|------------
