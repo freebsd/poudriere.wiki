@@ -23,6 +23,12 @@ Version | Name                 | Description |
 | | PACKAGES             | Path to the packages directory for this build. |
 | 3.5+ | VERBOSE              | 0 or greater to note how many `-v` were used. |
 
+Adding to the environment via _poudriere.conf_ requires using `export`:
+```
+# poudriere.conf
+export MY_HOOK_VALUE=someval
+```
+
 The following hooks currently exist:
 
 | Version | Hook name | Event   | Description                             | Arguments
