@@ -7,20 +7,21 @@ $hook_name $event $build_url $log_url $logdir ...
 
 Each hook is called with the following environment:
 
-| Name                 | Description
-|----------------------|------------
-| BUILD_URL            | URL for the build.
-| BUILDNAME            | The configured build name.
-| LOG_URL              | URL for the logs.
-| POUDRIERE_BUILD_TYPE | Currently always **bulk**
-| POUDRIERE_DATA       | Path to configured _/usr/local/poudriere/data_.
-| POUDRIERED           | Path to configured _/usr/local/etc/poudriere.d_.
-| JAILNAME             | The configured jail name.
-| PTNAME               | The configured ports tree name.
-| SETNAME              | The configured set name (from -z)
-| MASTERNAME           | Master Jail name, i.e. *JAILNAME-PTNAME-SETNAME*
-| MASTERMNT            | Path to the master reference jail. This is cloned for each builder.
-| PACKAGES             | Path to the packages directory for this build.
+| Name                 | Description | Version
+|----------------------|------------ | -------
+| BUILD_URL            | URL for the build. |
+| BUILDNAME            | The configured build name. |
+| LOG_URL              | URL for the logs. |
+| POUDRIERE_BUILD_TYPE | Currently always **bulk** |
+| POUDRIERE_DATA       | Path to configured _/usr/local/poudriere/data_. |
+| POUDRIERED           | Path to configured _/usr/local/etc/poudriere.d_. |
+| JAILNAME             | The configured jail name. |
+| PTNAME               | The configured ports tree name. |
+| SETNAME              | The configured set name (from -z) |
+| MASTERNAME           | Master Jail name, i.e. *JAILNAME-PTNAME-SETNAME* |
+| MASTERMNT            | Path to the master reference jail. This is cloned for each builder. |
+| PACKAGES             | Path to the packages directory for this build. |
+| VERBOSE              | 0 or greater to note how many `-v` were used. | 3.5+
 
 The following hooks currently exist:
 
