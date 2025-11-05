@@ -1,10 +1,10 @@
 Hooks should be installed to _/usr/local/etc/poudriere.d/hooks/$hookname.sh_
 
-Hooks will be called with /bin/sh, not the shebang listed in the hook.
+Hooks will be called with `/bin/sh`, not the shebang listed in the hook.
 
 Each hook has the following expanded variables passed into the positional parameters before any hook-specific ones listed later.
 ```
-$hook_name $event $build_url $log_url $logdir ...
+$event $build_url $log_url $logdir ...
 ```
 
 Each hook is called with the following environment:
