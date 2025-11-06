@@ -12,8 +12,9 @@ Each hook is called with the following environment:
 Version | Name                 | Description |
 ------- |----------------------|------------ |
 | | BUILD_URL            | URL for the build. |
-| | BUILDNAME            | The configured build name. |
+| | BUILDNAME            | The configured (`${BUILDNAME_FORMAT}`) build name. |
 | | LOG_URL              | URL for the logs. |
+| | LOG                  | Path to log directory for the build. |
 | | POUDRIERE_BUILD_TYPE | Currently always **bulk** |
 | | POUDRIERE_DATA       | Path to configured _/usr/local/poudriere/data_. |
 | | POUDRIERED           | Path to configured _/usr/local/etc/poudriere.d_. |
@@ -23,7 +24,9 @@ Version | Name                 | Description |
 | | MASTERNAME           | Master Jail name, i.e. *JAILNAME-PTNAME-SETNAME* |
 | | MASTERMNT            | Path to the master reference jail. This is cloned for each builder. |
 | | PACKAGES             | Path to the packages directory for this build. |
-| 3.5+ | VERBOSE              | 0 or greater to note how many `-v` were used. |
+| | PACKAGES_ROOT        | Path to the packages directory for ? |
+| | MY_JOBID             | The job id of the current builder. |
+| 3.5+ | VERBOSE         | 0 or greater to note how many `-v` were used. |
 
 Adding to the environment via _poudriere.conf_ requires using `export`:
 ```
