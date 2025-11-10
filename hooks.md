@@ -46,7 +46,7 @@ The following hooks currently exist:
 | 3.1+    | pkgbuild  | success | Called for successful port builds.      | port pkgname
 | 3.2+    | pkgclean  | done    | Called when pkgclean is done.           | deleted_packages (0\|1) built_repository (0\|1)
 | 3.2+    | pkgrepo   | sign    | Called right before `pkg repo` is called. | PACKAGES PKG_REPO_SIGNING_KEY PKG_REPO_FROM_HOST PKG_REPO_META_FILE  
-| 3.5+    | pkgrepo   | publish | Called after `pkg repo` is called. It will be skipped if the build failed. | PACKAGES |
+| 3.5+    | pkgrepo   | publish | Called after `pkg repo` is called. It will be skipped if the build failed unless `COMMIT_PACKAGES_ON_FAILURE` is not set to `no`. | PACKAGES |
 | 3.1+    | bulk      | start   | Called when bulk starts.                |
 | 3.1+    | bulk      | done    | Called when bulk stops.                 | #built #failed #ignored #skipped
 | 3.4+    | ports_update | done  | Called when ports -u stops.            |
