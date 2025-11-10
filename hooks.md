@@ -20,7 +20,8 @@ Version | Name                 | Description |
 | | MASTERMNT            | Path to the master reference jail. This is cloned for each builder. |
 | | PACKAGES             | Path to the packages directory for _this_ build. If `ATOMIC_PACKAGE_REPOSITORY` is enabled then this will be a symlinked subdir of `PACKAGES_ROOT`. |
 | | PACKAGES_ROOT        | Path to the packages top-level directory. |
-| | MY_JOBID             | The job id of the current builder. |
+| | MY_JOBID             | The job id of the current builder. In 3.5+ this is deprecated in favor of `MY_BUILDER_ID`. |
+| 3.5+ | MY_BUILDER_ID   | The builder id of the current builder. |
 | 3.5+ | VERBOSE         | 0 or greater to note how many `-v` were used. |
 
 Adding to the environment via _poudriere.conf_ requires using `export`:
