@@ -52,6 +52,7 @@
   * [3.4.2](./release_notes_342)
   * [3.4.3](./release_notes_343)
   * [3.4.4](./release_notes_344)
+  * [3.4.5](./release_notes_345)
 
 ## Devel
   * [3.5.0](./release_notes_35)
