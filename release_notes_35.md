@@ -9,7 +9,7 @@
 - bulk: Enable IMMUTABLE_BASE by default.
 - poudriere: Include both etc/poudriere.conf and poudriere.d/poudriere.conf
 
-# AI Summary
+# AI Summary of ports-mgmt/poudriere-devel log
 
 # poudriere-devel Release Notes (Unreleased)
 
@@ -61,6 +61,7 @@ been merged into a `ports-mgmt/poudriere` release (latest 3.4.8).
 - timestamp: Support sub-second resolution/units.
 - Add fallback-compat for `nproc` and `date -I`.
 - testport: Default to not forcing TRYBROKEN; require -T.
+- bulk/testport: Show jail id in build log
 
 ### Fixes
 
@@ -102,7 +103,6 @@ been merged into a `ports-mgmt/poudriere` release (latest 3.4.8).
 - testport: Don't fetch package being tested
 - testport/bulk -i: If suing to nobody don't land in /root.
 - bulk/testport SIGINFO: Avoid error if trap starts with set -u.
-- bulk/testport: Show jail id in build log
 - fetch: only update FreeBSD repo
 - auto_lib_depends: stop considering LIB_DEPENDS as RUN_DEPENDS
 
@@ -114,12 +114,14 @@ been merged into a `ports-mgmt/poudriere` release (latest 3.4.8).
 - jail: Use the real path
 - jail: Do not run make in jails without src
 - jail: commands using make will use `make -s` if not running in
-  verbose mode
+  verbose mode.
 - jail -d -C: Allow rerunning and fix much of -C handling.
 - jail -d: Properly pass -C argument
 - jail -d: Properly delete '-C logs'
 - jail -c: Properly cleanup files as expected
 - jail -c: ensure JAILMNT is set when cleaning up
+- Use system ruleset 4 for creating jail and allow override with
+  DEVFS_RULESET in poudriere.conf
 - shlib: Fix 32-bit handling with pkg-2
 - pkg signing: Add support for non-rsa PUBKEY signatures
 - jail pkgbase: Recreate clean snapshot after upgrade
@@ -154,7 +156,6 @@ been merged into a `ports-mgmt/poudriere` release (latest 3.4.8).
   the overlay directory.
 - image: Skip pmbr or gptboot bootloaders on architectures that
   don't generate them.
-- image: Fix setting hostname when crossbuilding images
 - poudriere-image.8: Document ZFS compat -C options
 - destroyfs: Cleanup tmpfs mountpoints. (such as image cleanup)
 
@@ -181,28 +182,15 @@ been merged into a `ports-mgmt/poudriere` release (latest 3.4.8).
 - Web: Fix color of "inspected" in "loading bar"
 - html: Avoid numeric error during SIGTERM.
 - bulk: Fix web ui not showing full IGNORE reason for Queued ports
-- bulk/testport: Show jail id in build log
-
----
-
-## Hooks / Audit / Repo
-
-- Add a 'pkgrepo publish' hook.
-  Called from bulk, testport, pkgclean, repo.
-- Add poudriere-repo(8) to rebuild repo.
-- Add new poudriere audit command to check repositories for
-  vulnerable packages
-- Hooks: Remove example.org from hook examples
-
----
-
-## Internals & Subsystems
-
-- write_atomic: Add a C implementation
 - Fix 'Z' randomly showing in various places and breaking
   functionality
-- Use system ruleset 4 for creating jail and allow override with
-  devfs_ruleset in poudriere.conf
+
+---
+
+## Miscellaneous Fixes
+
+- write_atomic: Add a C implementation
+- Hooks: Remove example.org
 
 ---
 
